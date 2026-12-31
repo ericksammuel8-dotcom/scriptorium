@@ -213,6 +213,189 @@
   background: var(--bg-elevated);
 }
 
+/* Hero Editorial de Abertura (v3.0) */
+.hero-banner {
+  background: var(--hero-bg);
+  color: var(--hero-ink);
+  border-radius: var(--radius-lg);
+  padding: 1.9rem 2.1rem;
+  margin-bottom: 1.65rem;
+  box-shadow: var(--shadow-md);
+  position: relative;
+  overflow: hidden;
+  border: 1px solid rgba(232, 201, 138, 0.22);
+}
+
+.hero-banner::after {
+  content: "";
+  position: absolute;
+  top: -40%;
+  right: -10%;
+  width: 340px;
+  height: 340px;
+  background: radial-gradient(circle, rgba(232, 201, 138, 0.16) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.hero-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: #E8C98A;
+  margin-bottom: 0.5rem;
+}
+
+.hero-banner h2 {
+  font-family: var(--font-display);
+  font-size: clamp(1.7rem, 2.5vw, 2.25rem);
+  color: #FAF6EE;
+  margin: 0 0 0.55rem 0;
+}
+
+.hero-banner p {
+  color: var(--hero-muted);
+  font-family: var(--font-reading);
+  font-size: 0.98rem;
+  max-width: 66ch;
+  margin: 0 0 1.2rem 0;
+}
+
+.hero-weeks {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.65rem;
+  margin-bottom: 1.3rem;
+}
+
+.hero-week-card {
+  display: block;
+  padding: 0.7rem 0.85rem;
+  border-radius: var(--radius-sm);
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: #FAF6EE;
+  text-decoration: none;
+  transition: background 0.15s ease, transform 0.15s ease, border-color 0.15s ease;
+}
+
+.hero-week-card:hover {
+  background: rgba(232, 201, 138, 0.16);
+  border-color: rgba(232, 201, 138, 0.45);
+  transform: translateY(-2px);
+  text-decoration: none;
+}
+
+.hero-week-num {
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  color: #E8C98A;
+  font-weight: 600;
+}
+
+.hero-week-ref {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin: 0.1rem 0;
+}
+
+.hero-week-topic {
+  font-size: 0.76rem;
+  color: var(--hero-muted);
+  line-height: 1.35;
+}
+
+.hero-btn-gold {
+  background: #E8C98A;
+  color: #1D1814;
+  border-color: #E8C98A;
+  font-weight: 600;
+}
+
+.hero-btn-gold:hover {
+  background: #F3D9A4;
+  border-color: #F3D9A4;
+  color: #1D1814;
+}
+
+.hero-btn-ghost {
+  background: rgba(255, 255, 255, 0.08);
+  color: #FAF6EE;
+  border-color: rgba(255, 255, 255, 0.22);
+}
+
+.hero-btn-ghost:hover {
+  background: rgba(255, 255, 255, 0.16);
+  color: #FFFFFF;
+}
+
+/* Cards de Acesso Rápido com Ícones */
+.quick-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 1.05rem 1.15rem;
+  color: var(--ink);
+  text-decoration: none;
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+}
+
+.quick-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--gold);
+  text-decoration: none;
+}
+
+.quick-card-title {
+  font-family: var(--font-display);
+  font-size: 1.16rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.quick-card-sub {
+  font-size: 0.8rem;
+  color: var(--ink-muted);
+  line-height: 1.4;
+}
+
+.wisdom-card {
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--gold);
+  border-radius: var(--radius-md);
+  padding: 1.3rem 1.55rem;
+  margin-bottom: 1.5rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.wisdom-quote {
+  font-family: var(--font-reading);
+  font-style: italic;
+  font-size: 1.06rem;
+  line-height: 1.72;
+  color: var(--ink);
+  margin: 0.35rem 0 0.65rem;
+}
+
+@media (max-width: 900px) {
+  .hero-weeks { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 540px) {
+  .hero-banner { padding: 1.35rem 1.25rem; }
+  .hero-weeks { grid-template-columns: 1fr; }
+}
+
 /* Botões */
 .btn {
   display: inline-flex;
