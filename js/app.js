@@ -29,7 +29,7 @@ const ROUTE_TITLES = {
 };
 
 async function loadStaticCatalogs() {
-  const [booksRes, modRes, themeRes, libRes, primaryRes, prayersRes, comRes, c21Res] = await Promise.all([
+  const [booksRes, modRes, themeRes, libRes, primaryRes, prayersRes, comRes, acadRes, c21Res] = await Promise.all([
     fetch('./data/bible/books-66.json').then((r) => r.json()),
     fetch('./data/theology/modules-12.json').then((r) => r.json()),
     fetch('./data/encyclopedia/spiritual-themes.json').then((r) => r.json()),
@@ -37,6 +37,7 @@ async function loadStaticCatalogs() {
     fetch('./data/theology/primary-sources.json').then((r) => r.json()),
     fetch('./data/prayers/historical-prayers.json').then((r) => r.json()),
     fetch('./data/bible/commentaries.json').then((r) => r.json()),
+    fetch('./data/bible/academic-commentaries-guide.json').then((r) => r.json()),
     fetch('./data/theology/century-21.json').then((r) => r.json())
   ]);
   return {
@@ -48,6 +49,7 @@ async function loadStaticCatalogs() {
     primarySources: primaryRes.works || [],
     historicalPrayers: prayersRes.prayers || [],
     biblicalCommentaries: comRes.commentaries || [],
+    academicCommentariesGuide: acadRes.entries || [],
     century21Movements: c21Res.movements || []
   };
 }

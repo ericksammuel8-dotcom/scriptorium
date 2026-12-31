@@ -143,8 +143,61 @@ export async function renderTheologyLibrary(container, ctx) {
         `).join('') : `<div class="empty-state"><h3>Nenhum comentário corresponde ao filtro</h3></div>`;
       }
 
+      const acadGuide = ctx.academicCommentariesGuide || [];
+
       [sEl, bEl, aEl].forEach((el) => el.addEventListener('input', paintCommentaries));
       paintCommentaries();
+
+      const acadSection = document.createElement('section');
+      acadSection.style.marginTop = '2rem';
+      acadSection.innerHTML = `
+        <div class="card-header" style="margin-bottom:1rem;">
+          <div>
+            <h2>Guia de Comentários Acadêmicos Contemporâneos (${acadGuide.length})</h2>
+            <div class="field-hint">
+              Obras protegidas por direitos autorais (ex.: Linha Acadêmica — Edições Vida Nova). Apenas ficha bibliográfica e critério técnico de aquisição, sem reprodução de texto protegido.
+            </div>
+          </div>
+          <a href="https://www.vidanova.com.br/livros/linha-academica/comentario-biblico" target="_blank" rel="noopener noreferrer" class="btn btn-sm">Catálogo Vida Nova ↗</a>
+        </div>
+        <div class="grid-2">
+          ${acadGuide.map((item) => `
+            <article class="card" data-acad-id="${esc(item.id)}">
+              <div class="row-between" style="margin-bottom:0.35rem;">
+                <span class="badge badge-academic">${esc(item.level)}</span>
+                <span class="badge badge-neutral">${esc(item.license)}</span>
+              </div>
+              <h3>${esc(item.title)}</h3>
+              <div class="field-hint" style="margin-bottom:0.55rem;">
+                <strong>${esc(item.author)}</strong> · ${esc(item.series)} · ${esc(item.publisher)}
+              </div>
+              <p style="font-size:0.86rem; margin-bottom:0.75rem;"><strong>Por que acrescenta valor:</strong> ${esc(item.whyAcquire)}</p>
+              <div class="row">
+                <button type="button" class="btn btn-sm btn-primary add-acad-gap-btn">+ Salvar em Lacunas / Aquisição</button>
+                ${item.bookId && item.bookId !== 'ALL' ? `<a href="#/book/${esc(item.bookId)}" class="btn btn-sm">Abrir ${esc(item.bookName)} →</a>` : ''}
+              </div>
+            </article>
+          `).join('')}
+        </div>
+      `;
+      panel.appendChild(acadSection);
+
+      acadSection.querySelectorAll('.add-acad-gap-btn').forEach((btn) => {
+        btn.addEventListener('click', async () => {
+          const aid = btn.closest('[data-acad-id]').dataset.acadId;
+          const item = acadGuide.find((x) => x.id === aid);
+          if (!item) return;
+          await dbPut('bibliographicGaps', {
+            id: `gap_${item.id}`,
+            topic: `Comentário exegético acadêmico — ${item.bookName}`,
+            freeAlternativesChecked: 'Comentários clássicos em Domínio Público (Calvino / Matthew Henry / Patrística)',
+            recommendedPaidWork: `${item.author} — ${item.title} (${item.series}, ${item.publisher})`,
+            justification: item.whyAcquire
+          });
+          showToast(`"${item.title}" salvo no Inventário de Lacunas Bibliográficas.`);
+          render();
+        });
+      });
     } else if (tab === 'catalog') {
       const filtered = works.filter((w) => selectedModule === 'ALL' || w.traditionModuleId === selectedModule);
       panel.innerHTML = `

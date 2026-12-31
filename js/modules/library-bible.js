@@ -285,9 +285,10 @@ export async function renderBookStudy(container, ctx, bookId) {
         });
       });
     } else if (activeTab === 'commentaries') {
-      panel.innerHTML = bookCommentaries.length ? `
+      const bookAcad = (ctx.academicCommentariesGuide || []).filter((a) => a.bookId === book.id || a.bookId === 'ALL');
+      panel.innerHTML = `
         <div class="stack">
-          ${bookCommentaries.map((c) => `
+          ${bookCommentaries.length ? bookCommentaries.map((c) => `
             <article class="card">
               <div class="row-between" style="margin-bottom:0.4rem;">
                 <div class="row">
@@ -307,15 +308,48 @@ export async function renderBookStudy(container, ctx, bookId) {
                 <div class="study-section-body reading-text" style="white-space:pre-wrap;">${esc(c.originalText)}</div>
               </details>
             </article>
-          `).join('')}
-        </div>
-      ` : `
-        <div class="empty-state">
-          <h3>Nenhum comentário clássico embutido para ${esc(book.name)} ainda</h3>
-          <p>Você pode registrar suas fontes na Seção 17 ou importar comentários em Domínio Público pela Biblioteca Teológica.</p>
-          <a href="#/theology" class="btn btn-sm">Abrir Biblioteca &amp; Comentários</a>
+          `).join('') : `
+            <div class="card-subtle">
+              <strong>Domínio Público:</strong> Ainda não há comentário clássico embutido para ${esc(book.name)}. Use a Seção 17 ou a aba Biblioteca &amp; Comentários para catalogar fontes.
+            </div>
+          `}
+
+          ${bookAcad.length ? `
+            <div style="margin-top:0.75rem;">
+              <h3 style="margin-bottom:0.65rem;">Referências Acadêmicas Recomendadas para ${esc(book.name)} (Obras Protegidas)</h3>
+              <div class="stack">
+                ${bookAcad.map((item) => `
+                  <article class="card" data-book-acad="${esc(item.id)}">
+                    <div class="row-between" style="margin-bottom:0.3rem;">
+                      <span class="badge badge-academic">${esc(item.level)}</span>
+                      <span class="badge badge-neutral">${esc(item.publisher)}</span>
+                    </div>
+                    <strong>${esc(item.title)}</strong> — ${esc(item.author)} <span class="field-hint">(${esc(item.series)})</span>
+                    <p style="font-size:0.86rem; margin:0.45rem 0 0.65rem;">${esc(item.whyAcquire)}</p>
+                    <button type="button" class="btn btn-sm save-book-acad-gap">+ Adicionar às Lacunas / Lista de Aquisição</button>
+                  </article>
+                `).join('')}
+              </div>
+            </div>
+          ` : ''}
         </div>
       `;
+
+      panel.querySelectorAll('.save-book-acad-gap').forEach((btn) => {
+        btn.addEventListener('click', async () => {
+          const aid = btn.closest('[data-book-acad]').dataset.bookAcad;
+          const item = bookAcad.find((x) => x.id === aid);
+          if (!item) return;
+          await dbPut('bibliographicGaps', {
+            id: `gap_${item.id}`,
+            topic: `Comentário exegético acadêmico — ${book.name}`,
+            freeAlternativesChecked: 'Comentários clássicos em Domínio Público',
+            recommendedPaidWork: `${item.author} — ${item.title} (${item.series}, ${item.publisher})`,
+            justification: item.whyAcquire
+          });
+          showToast(`"${item.title}" salvo no Inventário de Lacunas.`);
+        });
+      });
     } else {
       panel.innerHTML = `
         <div class="card">
