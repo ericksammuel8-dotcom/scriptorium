@@ -62,6 +62,8 @@ export function esc(str = '') {
     .replaceAll("'", '&#39;');
 }
 
+export const escapeHtml = esc;
+
 export function formatDateBR(iso) {
   if (!iso) return '—';
   const d = new Date(iso);
