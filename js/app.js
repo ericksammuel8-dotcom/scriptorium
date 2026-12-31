@@ -113,6 +113,41 @@ async function seedVerifiedPrimarySources(catalogs) {
   await setMeta('primarySourcesSeededV2', true);
 }
 
+async function seedJanuary2027Starter() {
+  const already = await getMeta('jan2027StarterSeeded', false);
+  if (already) return;
+
+  const existingPlans = await dbGetAll('plans');
+  if (existingPlans.length === 0) {
+    await dbPut('plans', {
+      id: 'plan_jan_2027_romans',
+      title: 'Janeiro 2027 — Epístola aos Romanos (Capítulos 1 a 8)',
+      targetType: 'book',
+      bookId: 'rom',
+      startDate: '2027-01-01',
+      endDate: '2027-01-31',
+      paceNote: '2 capítulos/semana · Bíblia Offline + Calvino lado a lado + Léxico + SM-2',
+      notes: 'Semana 1 (Rm 1–2): O Evangelho como poder de Deus (1.16–17) e a universalidade do pecado.\nSemana 2 (Rm 3–4): Justiça de Deus sem a Lei (3.21–26), propiciação (hilastērion) e a fé de Abraão.\nSemana 3 (Rm 5–6): Paz com Deus, Adão vs. Cristo e união com Cristo na santificação.\nSemana 4 (Rm 7–8): Nenhuma condenação em Cristo, vida no Espírito e segurança eterna (8.1–39).',
+      status: 'ativo',
+      sessions: []
+    });
+  }
+
+  const existingRom = await dbGet('bookStudies', 'rom');
+  if (!existingRom) {
+    await dbPut('bookStudies', {
+      id: 'rom',
+      status: 'em_estudo',
+      sections: {},
+      pericopes: [],
+      lexicon: [],
+      crossRefs: []
+    });
+  }
+
+  await setMeta('jan2027StarterSeeded', true);
+}
+
 function applyTheme(theme) {
   const valid = ['light', 'reading', 'dark'].includes(theme) ? theme : 'light';
   document.documentElement.setAttribute('data-theme', valid);
@@ -135,6 +170,7 @@ async function init() {
   await openDB();
   const catalogs = await loadStaticCatalogs();
   await seedVerifiedPrimarySources(catalogs);
+  await seedJanuary2027Starter();
   const savedTheme = await getMeta('theme', 'light');
   applyTheme(savedTheme);
 

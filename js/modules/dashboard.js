@@ -39,8 +39,28 @@ export async function renderDashboard(container, ctx) {
         </p>
       </div>
       <div class="row">
-        <a href="#/bible" class="btn btn-primary">Abrir 66 Livros</a>
+        <a href="#/reader/rom/1" class="btn btn-primary">Ler Romanos 1</a>
+        <a href="#/bible" class="btn">66 Livros</a>
         <a href="#/flashcards" class="btn">Revisões (${dueCards.length})</a>
+      </div>
+    </section>
+
+    <section class="card" style="margin-bottom: 1.5rem; border-left: 3px solid var(--accent-primary);">
+      <div class="card-header" style="margin-bottom: 0.4rem;">
+        <div>
+          <span class="badge accent" style="margin-bottom:0.35rem;">Roteiro de Janeiro 2027 · Livro de Abertura</span>
+          <h2 style="margin:0.15rem 0 0;">Epístola aos Romanos (Capítulos 1 a 8)</h2>
+        </div>
+        <a href="#/planner" class="btn btn-ghost btn-sm">Ver cronograma completo →</a>
+      </div>
+      <p style="font-size:0.92rem; color:var(--text-secondary); margin:0.35rem 0 0.85rem;">
+        Escolhido como porta de entrada da formação 2027 por estruturar todo o Evangelho (justificação, propiciação, união com Cristo e vida no Espírito). Já está equipado no Scriptorium com os 16 capítulos offline (BLIVRE), 3 comentários bilíngues de João Calvino (Rm 1, 3 e 8), léxico grego (<em>dikaiosynē</em>, <em>charis</em>, <em>hilastērion</em>) e mapa de Roma.
+      </p>
+      <div class="row" style="flex-wrap:wrap; gap:0.5rem;">
+        <a href="#/reader/rom/1" class="btn btn-primary btn-sm">1. Ler Romanos 1 (Bíblia + Calvino)</a>
+        <a href="#/book/rom" class="btn btn-sm">2. Estudo de Romanos (20 Seções)</a>
+        <a href="#/lexicon" class="btn btn-sm">3. Consultar Léxico Grego</a>
+        <a href="#/atlas" class="btn btn-sm">4. Ver Roma no Atlas</a>
       </div>
     </section>
 
