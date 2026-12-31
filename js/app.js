@@ -1,0 +1,224 @@
+// Scriptorium — Bootstrap, Roteador Hash, Temas e Registro PWA
+import { openDB, dbGet, dbGetAll, dbPut, getMeta, setMeta } from './core/db.js';
+import { isDue } from './core/sm2.js';
+import { renderDashboard } from './modules/dashboard.js';
+import { renderPlanner } from './modules/planner.js';
+import { renderBibleLibrary, renderBookStudy } from './modules/library-bible.js';
+import { renderNotebook } from './modules/notebook.js';
+import { renderFlashcards } from './modules/flashcards.js';
+import { renderActiveLearning } from './modules/active-learning.js';
+import { renderTheologyLibrary } from './modules/theology-library.js';
+import { renderEncyclopedia } from './modules/encyclopedia.js';
+import { renderKnowledgeGraph } from './modules/knowledge-graph.js';
+import { renderSettingsBackup } from './modules/settings-backup.js';
+
+const ROUTE_TITLES = {
+  dashboard: 'Painel Pessoal',
+  planner: 'Planejamento Anual 2027',
+  bible: 'Biblioteca dos 66 Livros',
+  book: 'Estudo Aprofundado do Livro',
+  notebook: 'Caderno Exegético',
+  flashcards: 'Revisão Espaçada & Flashcards',
+  active: 'Dúvidas, Discursivas, Memória & Diário',
+  theology: 'Biblioteca Teológica Histórica (Coram Deo)',
+  encyclopedia: 'Enciclopédia Espiritual & Orações',
+  graph: 'Grafo de Conhecimento',
+  settings: 'Backup, Importação & IA'
+};
+
+async function loadStaticCatalogs() {
+  const [booksRes, modRes, themeRes, libRes, primaryRes, prayersRes] = await Promise.all([
+    fetch('./data/bible/books-66.json').then((r) => r.json()),
+    fetch('./data/theology/modules-12.json').then((r) => r.json()),
+    fetch('./data/encyclopedia/spiritual-themes.json').then((r) => r.json()),
+    fetch('./data/sources/digital-libraries.json').then((r) => r.json()),
+    fetch('./data/theology/primary-sources.json').then((r) => r.json()),
+    fetch('./data/prayers/historical-prayers.json').then((r) => r.json())
+  ]);
+  return {
+    books: booksRes.books,
+    studySectionsSchema: booksRes.studySectionsSchema,
+    theologyModules: modRes.modules,
+    spiritualThemes: themeRes.themes,
+    digitalLibraries: libRes.libraries,
+    primarySources: primaryRes.works || [],
+    historicalPrayers: prayersRes.prayers || []
+  };
+}
+
+async function seedVerifiedPrimarySources(catalogs) {
+  const alreadySeeded = await getMeta('primarySourcesSeededV1', false);
+  if (alreadySeeded) return;
+
+  for (const work of catalogs.primarySources) {
+    const existing = await dbGet('theologicalWorks', work.id);
+    if (!existing) {
+      await dbPut('theologicalWorks', work);
+    }
+  }
+
+  for (const prayer of catalogs.historicalPrayers) {
+    const existing = await dbGet('prayers', prayer.id);
+    if (!existing) {
+      await dbPut('prayers', prayer);
+    }
+  }
+
+  // Conecta obras primárias aos temas da Enciclopédia Espiritual no Grafo de Conhecimento
+  const themeNameToId = new Map(
+    catalogs.spiritualThemes.map((t) => [t.name.toLowerCase(), `theme:${t.id}`])
+  );
+  for (const work of catalogs.primarySources) {
+    for (const themeLabel of work.themes || []) {
+      const targetId = themeNameToId.get(themeLabel.toLowerCase());
+      if (targetId) {
+        const edgeId = `edge_${work.id}_${targetId.replace(':', '_')}`;
+        const existingEdge = await dbGet('graphEdges', edgeId);
+        if (!existingEdge) {
+          await dbPut('graphEdges', {
+            id: edgeId,
+            sourceId: `work:${work.id}`,
+            targetId,
+            relation: 'aborda'
+          });
+        }
+      }
+    }
+  }
+
+  await setMeta('primarySourcesSeededV1', true);
+}
+
+function applyTheme(theme) {
+  const valid = ['light', 'reading', 'dark'].includes(theme) ? theme : 'light';
+  document.documentElement.setAttribute('data-theme', valid);
+  document.querySelectorAll('[data-set-theme]').forEach((btn) => {
+    btn.classList.toggle('active', btn.dataset.setTheme === valid);
+  });
+}
+
+function updateDueBadge(count) {
+  const el = document.getElementById('nav-due-count');
+  if (el) el.textContent = String(count);
+}
+
+async function refreshDueBadge() {
+  const cards = await dbGetAll('flashcards');
+  updateDueBadge(cards.filter((c) => isDue(c)).length);
+}
+
+async function init() {
+  await openDB();
+  const catalogs = await loadStaticCatalogs();
+  await seedVerifiedPrimarySources(catalogs);
+  const savedTheme = await getMeta('theme', 'light');
+  applyTheme(savedTheme);
+
+  const ctx = {
+    ...catalogs,
+    updateDueBadge
+  };
+
+  // Seletor de tema
+  document.querySelectorAll('[data-set-theme]').forEach((btn) => {
+    btn.addEventListener('click', async () => {
+      const t = btn.dataset.setTheme;
+      applyTheme(t);
+      await setMeta('theme', t);
+    });
+  });
+
+  // Drawer mobile
+  const sidebar = document.getElementById('sidebar');
+  const backdrop = document.getElementById('sidebar-backdrop');
+  const closeDrawer = () => {
+    sidebar.classList.remove('open');
+    backdrop.classList.remove('open');
+  };
+  document.getElementById('menu-toggle').addEventListener('click', () => {
+    sidebar.classList.toggle('open');
+    backdrop.classList.toggle('open');
+  });
+  backdrop.addEventListener('click', closeDrawer);
+  sidebar.querySelectorAll('.nav-link').forEach((link) => link.addEventListener('click', closeDrawer));
+
+  // Status online/offline
+  const statusEl = document.getElementById('offline-status');
+  const syncOnline = () => {
+    statusEl.textContent = navigator.onLine ? 'Local-First · Online' : 'Modo Offline Ativo';
+  };
+  window.addEventListener('online', syncOnline);
+  window.addEventListener('offline', syncOnline);
+  syncOnline();
+
+  // Roteador
+  const viewEl = document.getElementById('app-view');
+  const breadcrumbEl = document.getElementById('topbar-breadcrumb');
+
+  async function route() {
+    const hash = window.location.hash.replace(/^#\/?/, '') || 'dashboard';
+    const [section, param] = hash.split('/');
+
+    document.querySelectorAll('.nav-link').forEach((a) => {
+      const activeKey = section === 'book' ? 'bible' : section;
+      a.classList.toggle('active', a.dataset.route === activeKey);
+    });
+
+    breadcrumbEl.textContent = `Scriptorium / ${ROUTE_TITLES[section] || 'Painel Pessoal'}`;
+    await refreshDueBadge();
+
+    try {
+      switch (section) {
+        case 'dashboard':
+          await renderDashboard(viewEl, ctx);
+          break;
+        case 'planner':
+          await renderPlanner(viewEl, ctx);
+          break;
+        case 'bible':
+          await renderBibleLibrary(viewEl, ctx);
+          break;
+        case 'book':
+          await renderBookStudy(viewEl, ctx, param);
+          break;
+        case 'notebook':
+          await renderNotebook(viewEl, ctx);
+          break;
+        case 'flashcards':
+          await renderFlashcards(viewEl, ctx);
+          break;
+        case 'active':
+          await renderActiveLearning(viewEl, ctx);
+          break;
+        case 'theology':
+          await renderTheologyLibrary(viewEl, ctx);
+          break;
+        case 'encyclopedia':
+          await renderEncyclopedia(viewEl, ctx);
+          break;
+        case 'graph':
+          await renderKnowledgeGraph(viewEl, ctx);
+          break;
+        case 'settings':
+          await renderSettingsBackup(viewEl, ctx);
+          break;
+        default:
+          window.location.hash = '#/dashboard';
+      }
+      window.scrollTo({ top: 0, behavior: 'instant' });
+    } catch (err) {
+      console.error(err);
+      viewEl.innerHTML = `<div class="empty-state"><h3>Erro ao carregar módulo</h3><p>${err.message}</p></div>`;
+    }
+  }
+
+  window.addEventListener('hashchange', route);
+  await route();
+
+  // Registro do Service Worker PWA
+  if ('serviceWorker' in navigator && window.location.protocol.startsWith('http')) {
+    navigator.serviceWorker.register('./sw.js').catch(() => {});
+  }
+}
+
+init();

@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "policy": "Importar integralmente apenas textos em Domínio Público ou sob licenças abertas compatíveis (ex.: CC0, CC BY, CC BY-SA). Registrar sempre edição, tradutor, fonte e licença.",
+  "libraries": [
+    {
+      "id": "ccel",
+      "name": "Christian Classics Ethereal Library (CCEL)",
+      "url": "https://www.ccel.org/",
+      "coverage": "Patrística (Ante-Nicene, Nicene & Post-Nicene Fathers), Reformadores, Puritanos e clássicos devocionais.",
+      "licenseProfile": "Majoritariamente Domínio Público (edições históricas); verificar aviso de direitos em cada obra.",
+      "languages": ["en", "la", "grc"]
+    },
+    {
+      "id": "prdl",
+      "name": "Post-Reformation Digital Library (PRDL)",
+      "url": "https://www.prdl.org/",
+      "coverage": "Fontes primárias da Reforma, Ortodoxia Reformada, Puritanismo e escolasticismo pós-reforma.",
+      "licenseProfile": "Links para digitalizações em Domínio Público (Google Books, Internet Archive, bibliotecas europeias).",
+      "languages": ["la", "en", "fr", "de", "nl"]
+    },
+    {
+      "id": "archive-org",
+      "name": "Internet Archive",
+      "url": "https://archive.org/",
+      "coverage": "Edições históricas digitalizadas, comentários clássicos, teologia histórica e traduções antigas em português.",
+      "licenseProfile": "Misto: filtrar estritamente por obras em Domínio Público ou licenças Creative Commons abertas.",
+      "languages": ["pt", "en", "la", "de", "fr"]
+    },
+    {
+      "id": "wikisource-pt",
+      "name": "Wikisource (Português e Latim)",
+      "url": "https://pt.wikisource.org/",
+      "coverage": "Textos históricos em português e latim (confissões antigas, traduções bíblicas históricas, sermões).",
+      "licenseProfile": "Domínio Público / CC BY-SA 4.0.",
+      "languages": ["pt", "la"]
+    },
+    {
+      "id": "perseus",
+      "name": "Perseus Digital Library",
+      "url": "https://www.perseus.tufts.edu/",
+      "coverage": "Textos clássicos gregos e latinos, ferramentas morfológicas e léxicos históricos (ex.: LSJ, Lewis & Short).",
+      "licenseProfile": "Majoritariamente CC BY-SA 3.0 US / Domínio Público.",
+      "languages": ["grc", "la", "en"]
+    },
+    {
+      "id": "oshb",
+      "name": "Open Scriptures Hebrew Bible (OSHB)",
+      "url": "https://hb.openscriptures.org/",
+      "coverage": "Texto massorético (Westminster Leningrad Codex) com análise morfológica aberta.",
+      "licenseProfile": "Texto WLC em Domínio Público; morfologia sob CC BY 4.0.",
+      "languages": ["he", "arc"]
+    },
+    {
+      "id": "sblgnt",
+      "name": "SBL Greek New Testament (SBLGNT)",
+      "url": "https://sblgnt.com/",
+      "coverage": "Texto crítico do Novo Testamento Grego editado por Michael W. Holmes.",
+      "licenseProfile": "CC BY 4.0 (verificar termos da Society of Biblical Literature e Logos).",
+      "languages": ["grc"]
+    },
+    {
+      "id": "newadvent",
+      "name": "New Advent — Church Fathers",
+      "url": "https://www.newadvent.org/fathers/",
+      "coverage": "Coleção dos Pais da Igreja (traduções de Philip Schaff et al.).",
+      "licenseProfile": "Traduções originais do século XIX em Domínio Público; respeitar termos da edição digital do site.",
+      "languages": ["en"]
+    }
+  ]
+}

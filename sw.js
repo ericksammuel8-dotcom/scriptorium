@@ -1,0 +1,68 @@
+// Scriptorium Service Worker — Cache Offline Versionado
+const CACHE_NAME = 'scriptorium-v1.1.0';
+const CORE_ASSETS = [
+  './',
+  './index.html',
+  './manifest.webmanifest',
+  './assets/icon.svg',
+  './css/tokens.css',
+  './css/layout.css',
+  './css/components.css',
+  './data/bible/books-66.json',
+  './data/theology/modules-12.json',
+  './data/theology/primary-sources.json',
+  './data/prayers/historical-prayers.json',
+  './data/encyclopedia/spiritual-themes.json',
+  './data/sources/digital-libraries.json',
+  './js/app.js',
+  './js/core/db.js',
+  './js/core/sm2.js',
+  './js/core/backup.js',
+  './js/core/ai-adapter.js',
+  './js/core/utils.js',
+  './js/modules/dashboard.js',
+  './js/modules/planner.js',
+  './js/modules/library-bible.js',
+  './js/modules/notebook.js',
+  './js/modules/flashcards.js',
+  './js/modules/active-learning.js',
+  './js/modules/theology-library.js',
+  './js/modules/encyclopedia.js',
+  './js/modules/knowledge-graph.js',
+  './js/modules/settings-backup.js'
+];
+
+self.addEventListener('install', (event) => {
+  event.waitUntil(
+    caches.open(CACHE_NAME).then((cache) => cache.addAll(CORE_ASSETS)).then(() => self.skipWaiting())
+  );
+});
+
+self.addEventListener('activate', (event) => {
+  event.waitUntil(
+    caches.keys().then((keys) =>
+      Promise.all(keys.filter((k) => k !== CACHE_NAME).map((k) => caches.delete(k)))
+    ).then(() => self.clients.claim())
+  );
+});
+
+self.addEventListener('fetch', (event) => {
+  if (event.request.method !== 'GET') return;
+  const url = new URL(event.request.url);
+  if (url.origin !== self.location.origin) return;
+
+  event.respondWith(
+    caches.match(event.request).then((cached) => {
+      const networkFetch = fetch(event.request)
+        .then((response) => {
+          if (response && response.status === 200) {
+            const clone = response.clone();
+            caches.open(CACHE_NAME).then((cache) => cache.put(event.request, clone));
+          }
+          return response;
+        })
+        .catch(() => cached);
+      return cached || networkFetch;
+    })
+  );
+});

@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "projectOrigin": "Expansão Coram Deo — Biblioteca Teológica e Espiritual Histórica",
+  "editorialOrientation": "Tradição cristã reformada, com a Escritura como norma normans, preservando a integridade histórica e as diferenças doutrinárias de cada tradição.",
+  "modules": [
+    {
+      "id": "patristica",
+      "name": "Patrística e Pais Apostólicos",
+      "period": "séc. I – VIII",
+      "scope": "Pais Apostólicos, apologistas, controvérsias trinitárias e cristológicas, exegese patrística (oriental e ocidental)."
+    },
+    {
+      "id": "deserto",
+      "name": "Pais e Mães do Deserto",
+      "period": "séc. III – V",
+      "scope": "Apotegmas, ascese, vigilância do coração (nepsis), combate aos pensamentos (logismoi) e discernimento espiritual."
+    },
+    {
+      "id": "monastica",
+      "name": "Espiritualidade Monástica Antiga e Medieval",
+      "period": "séc. V – XV",
+      "scope": "Regras monásticas, lectio divina, mística beneditina, cisterciense e escolástica devocional."
+    },
+    {
+      "id": "reforma",
+      "name": "Reforma Protestante",
+      "period": "séc. XVI",
+      "scope": "Sola Scriptura, justificação pela fé, confissões, catecismos, comentários exegéticos e tratados dos reformadores."
+    },
+    {
+      "id": "puritanismo",
+      "name": "Puritanismo",
+      "period": "séc. XVI – XVII",
+      "scope": "Teologia experiencial, mortificação do pecado, casuística pastoral, teologia do pacto e piedade doméstica."
+    },
+    {
+      "id": "pietismo",
+      "name": "Pietismo Alemão",
+      "period": "séc. XVII – XVIII",
+      "scope": "Renovação da piedade pessoal, estudo bíblico em pequenos grupos, missão e análise crítica à luz da ortodoxia confessional."
+    },
+    {
+      "id": "historia-igreja",
+      "name": "História da Igreja e da Interpretação Bíblica",
+      "period": "séc. I – XXI",
+      "scope": "Concílios ecumênicos, desenvolvimento doutrinário, história da exegese e movimentos de avivamento."
+    },
+    {
+      "id": "teologia-reformada",
+      "name": "Teologia Reformada Clássica e Contemporânea",
+      "period": "séc. XVI – XXI",
+      "scope": "Ortodoxia reformada, escolasticismo reformado, neocalvinismo, teologia bíblica e sistemática."
+    },
+    {
+      "id": "filosofia-literatura",
+      "name": "Filosofia e Literatura Cristã",
+      "period": "Antiguidade – XXI",
+      "scope": "Apologética filosófica, epistemologia, estética cristã e obras literárias de formação moral e imaginativa."
+    },
+    {
+      "id": "enciclopedia-espiritual",
+      "name": "Enciclopédia Temática da Vida Espiritual",
+      "period": "Transversal",
+      "scope": "Navegação temática cruzando Escritura, autores históricos, obras primárias e exame pessoal."
+    },
+    {
+      "id": "oracoes-historicas",
+      "name": "Biblioteca de Orações Históricas",
+      "period": "séc. I – XXI",
+      "scope": "Liturgias, salmódia, coletâneas puritanas e orações clássicas preservadas com fonte, edição e tradução."
+    },
+    {
+      "id": "formacao-progressiva",
+      "name": "Formação Teológica Progressiva",
+      "period": "Currículo Contínuo",
+      "scope": "Trilhas graduais de estudo combinando exegese, teologia histórica, sistemática e disciplina espiritual."
+    }
+  ]
+}

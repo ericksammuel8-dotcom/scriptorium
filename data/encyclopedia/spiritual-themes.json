@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "title": "Enciclopédia Temática da Vida Espiritual",
+  "note": "Cada tema funciona como um nó estrutural do grafo de conhecimento. Preencha com passagens bíblicas verificadas, citações de fontes primárias com edição/licença e reflexões próprias.",
+  "themes": [
+    { "id": "oracao", "name": "Oração", "latinOrGreek": "proseuchē / oratio", "focus": "Comunhão com Deus, adoração, confissão, intercessão e perseverança." },
+    { "id": "acedia", "name": "Acédia", "latinOrGreek": "akēdia", "focus": "Tédio espiritual, dispersão, torpor da alma e vigilância diante da indolência." },
+    { "id": "orgulho", "name": "Orgulho", "latinOrGreek": "hyperēphania / superbia", "focus": "Raiz da autonomia diante de Deus, vanglória e soberba intelectual ou espiritual." },
+    { "id": "contentamento", "name": "Contentamento", "latinOrGreek": "autarkeia", "focus": "Repouso na providência divina em abundância e escassez." },
+    { "id": "humildade", "name": "Humildade", "latinOrGreek": "tapeinophrosynē / humilitas", "focus": "Verdadeiro conhecimento de Deus e de si mesmo; mansidão e dependência." },
+    { "id": "pecado", "name": "Pecado", "latinOrGreek": "hamartia", "focus": "Natureza, corrupção, culpa, mortificação e arrependimento contínuo." },
+    { "id": "tentacao", "name": "Tentação", "latinOrGreek": "peirasmos", "focus": "Provação, sedução do coração, discernimento e resistência pela Palavra." },
+    { "id": "sofrimento", "name": "Sofrimento", "latinOrGreek": "pathēma", "focus": "Aflição, providência, lamento bíblico, cruz e consolação escatológica." },
+    { "id": "santificacao", "name": "Santificação", "latinOrGreek": "hagiasmos", "focus": "União com Cristo, obra do Espírito, meios de graça e conformação à imagem do Filho." },
+    { "id": "afeicoes", "name": "Afeições", "latinOrGreek": "affectus", "focus": "Ordenação do coração, amor a Deus, temor reverente e discernimento das afeições religiosas." }
+  ]
+}

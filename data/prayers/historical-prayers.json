@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "policy": "Orações históricas extraídas exclusivamente de fontes primárias verificadas em Domínio Público, preservando texto original/inglês de referência e tradução fiel para o português.",
+  "prayers": [
+    {
+      "id": "pry_augustine_confessions_1",
+      "title": "Oração de Abertura das Confissões (Inquieto está o nosso coração)",
+      "author": "Agostinho de Hipona",
+      "era": "397–400 d.C.",
+      "tradition": "Patrística",
+      "sourceEdition": "Confissões, Livro I, Cap. 1 — Trad. E. B. Pusey (CCEL)",
+      "sourceUrl": "https://www.ccel.org/ccel/augustine/confess.ii.i.html",
+      "license": "Domínio Público",
+      "themes": ["oração", "humildade", "afeições"],
+      "originalText": "Great art Thou, O Lord, and greatly to be praised; great is Thy power, and Thy wisdom infinite. Thou awakest us to delight in Thy praise; for Thou madest us for Thyself, and our heart is restless, until it repose in Thee. I will seek Thee, Lord, by calling on Thee; and will call on Thee, believing in Thee; for to us hast Thou been preached. My faith, Lord, shall call on Thee, which Thou hast given me, wherewith Thou hast inspired me, through the Incarnation of Thy Son, through the ministry of the Preacher.",
+      "translationText": "Grande és Tu, ó Senhor, e muito digno de louvor; grande é o Teu poder, e a Tua sabedoria é infinita. Tu nos despertas para que nos deleitemos em Teu louvor; porque nos fizeste para Ti, e o nosso coração está inquieto enquanto não repousa em Ti. Buscar-Te-ei, Senhor, invocando-Te; e invocar-Te-ei crendo em Ti, porque a nós foste anunciado. Invoca-Te, Senhor, a minha fé, que Tu me deste, que me inspiraste pela Encarnação do Teu Filho e pelo ministério do Teu pregador."
+    },
+    {
+      "id": "pry_didache_eucharist",
+      "title": "Orações de Ação de Graças da Igreja Primitiva (Didaquê 9–10)",
+      "author": "Pais Apostólicos (Didaquê)",
+      "era": "séc. I – II",
+      "tradition": "Pais Apostólicos",
+      "sourceEdition": "Didache, Caps. 9–10 — Cyril C. Richardson, Early Christian Fathers (CCEL)",
+      "sourceUrl": "https://www.ccel.org/ccel/richardson/fathers.viii.i.iii.html",
+      "license": "Domínio Público",
+      "themes": ["oração", "santificação"],
+      "originalText": "We thank you, our Father, for the life and knowledge which you have revealed through Jesus, your child. To you be glory forever. As this piece of bread was scattered over the hills and then was brought together and made one, so let your Church be brought together from the ends of the earth into your Kingdom. For yours is the glory and the power through Jesus Christ forever.\n\nRemember, Lord, your Church, to save it from all evil and to make it perfect by your love. Make it holy, and gather it together from the four winds into your Kingdom which you have made ready for it. For yours is the power and the glory forever.",
+      "translationText": "Damos-Te graças, Pai nosso, pela vida e pelo conhecimento que nos revelaste por meio de Jesus, Teu Servo. A Ti seja a glória para sempre. Assim como este pão partido estava espalhado sobre os montes e, reunido, tornou-se um só, assim também seja reunida a Tua Igreja desde os confins da terra no Teu Reino. Porque Tua é a glória e o poder por meio de Jesus Cristo para sempre.\n\nLembra-Te, Senhor, da Tua Igreja, para livrá-la de todo mal e aperfeiçoá-la no Teu amor; santifica-a e reúne-a dos quatro ventos no Teu Reino que para ela preparaste. Porque Teu é o poder e a glória para sempre."
+    }
+  ]
+}
