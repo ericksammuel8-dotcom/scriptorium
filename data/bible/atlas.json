@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "maps": [
+    {
+      "id": "ane",
+      "title": "Antigo Oriente Próximo, Patriarcas e Êxodo",
+      "subtitle": "Crescente Fértil, Mesopotâmia, Canaã e Egito — do chamado de Abraão ao Exílio e Retorno.",
+      "viewBox": "0 0 800 460",
+      "waterRegions": [
+        { "label": "Mar Mediterrâneo", "path": "M 0,60 L 210,60 Q 220,160 195,250 Q 150,275 80,280 L 0,280 Z", "labelX": 95, "labelY": 175 },
+        { "label": "Mar Vermelho", "path": "M 155,340 L 185,330 L 235,460 L 195,460 Z", "labelX": 195, "labelY": 420 },
+        { "label": "Golfo Pérsico", "path": "M 675,355 Q 730,360 800,415 L 800,460 L 700,460 Z", "labelX": 745, "labelY": 425 }
+      ],
+      "rivers": [
+        { "name": "Nilo", "d": "M 95,280 Q 100,350 92,455" },
+        { "name": "Eufrates", "d": "M 415,70 Q 470,150 560,255 Q 630,315 685,360" },
+        { "name": "Tigre", "d": "M 480,65 Q 550,145 615,245 Q 660,310 690,360" }
+      ],
+      "routes": [
+        { "name": "Rota de Abraão", "d": "M 650,330 Q 560,245 435,115 Q 345,165 245,265", "dashed": true },
+        { "name": "Êxodo (rota tradicional)", "d": "M 125,295 Q 170,320 205,375 Q 230,330 245,265", "dashed": false }
+      ],
+      "sites": [
+        { "id": "ur", "name": "Ur dos Caldeus", "x": 650, "y": 330, "bookId": "gen", "refs": ["Gn 11.31", "Gn 15.7"], "desc": "Antiga cidade suméria no baixo Eufrates, ponto de partida da família de Terá e Abrão em obediência ao chamado de Deus." },
+        { "id": "babylon", "name": "Babilônia", "x": 585, "y": 265, "bookId": "dan", "refs": ["Gn 11.1–9", "2Rs 25", "Sl 137", "Dn 1–6"], "desc": "Capital imperial às margens do Eufrates; centro do cativeiro de Judá (586–538 a.C.) e símbolo bíblico do poder humano autossuficiente." },
+        { "id": "nineveh", "name": "Nínive", "x": 540, "y": 145, "bookId": "jon", "refs": ["Jn 1–4", "Na 1–3"], "desc": "Capital do Império Assírio às margens do Tigre, alvo da pregação de Jonas e da profecia de juízo em Naum." },
+        { "id": "haran", "name": "Harã", "x": 435, "y": 115, "bookId": "gen", "refs": ["Gn 11.31–12.5", "Gn 28–29"], "desc": "Entroncamento comercial na Alta Mesopotâmia onde Abrão recebeu a renovação do chamado para ir a Canaã." },
+        { "id": "damascus", "name": "Damasco", "x": 295, "y": 205, "bookId": "act", "refs": ["Gn 15.2", "Is 7.8", "At 9.1–19"], "desc": "Uma das cidades continuamente habitadas mais antigas do mundo; capital da Síria (Arã) e local da conversão de Paulo." },
+        { "id": "jerusalem_ane", "name": "Jerusalém", "x": 245, "y": 265, "bookId": "psa", "refs": ["2Sm 5", "1Rs 8", "Sl 48", "Is 2.2–4"], "desc": "Cidade de Davi e Monte Sião, local do Templo de Salomão e centro do culto pactual de Israel." },
+        { "id": "goshen", "name": "Egito / Gósen", "x": 125, "y": 295, "bookId": "exo", "refs": ["Gn 47.6", "Êx 1–12"], "desc": "Região fértil no delta oriental do Nilo onde os filhos de Jacó habitaram até a libertação no Êxodo." },
+        { "id": "sinai", "name": "Monte Sinai (Horebe)", "x": 205, "y": 375, "bookId": "exo", "refs": ["Êx 19–24", "Dt 5", "1Rs 19.8"], "desc": "Local da teofania, entrega dos Dez Mandamentos e ratificação da Aliança Mosaica." }
+      ]
+    },
+    {
+      "id": "palestine",
+      "title": "Palestina do 1º Século — Ministério de Jesus",
+      "subtitle": "Galileia, Samaria e Judeia nos Evangelhos Sinóticos e no Evangelho de João.",
+      "viewBox": "0 0 800 460",
+      "waterRegions": [
+        { "label": "Mar Mediterrâneo", "path": "M 0,0 L 285,0 Q 255,150 225,280 Q 195,380 155,460 L 0,460 Z", "labelX": 115, "labelY": 210 },
+        { "label": "Mar da Galileia", "path": "M 470,95 Q 498,95 495,125 Q 485,152 468,145 Q 456,120 470,95 Z", "labelX": 555, "labelY": 122 },
+        { "label": "Mar Morto", "path": "M 460,295 Q 492,295 492,360 Q 488,425 462,425 Q 448,370 460,295 Z", "labelX": 545, "labelY": 360 }
+      ],
+      "rivers": [
+        { "name": "Rio Jordão", "d": "M 478,145 Q 472,220 475,295" }
+      ],
+      "routes": [
+        { "name": "Subida da Galileia a Jerusalém", "d": "M 472,98 Q 420,125 390,210 Q 415,285 385,310", "dashed": true }
+      ],
+      "sites": [
+        { "id": "capernaum", "name": "Cafarnaum", "x": 476, "y": 96, "bookId": "mat", "refs": ["Mt 4.13", "Mc 2.1–12", "Jo 6.59"], "desc": "Base principal do ministério de Jesus na Galileia, às margens norte do Mar da Galileia." },
+        { "id": "nazareth", "name": "Nazaré", "x": 398, "y": 132, "bookId": "luk", "refs": ["Lc 1.26", "Lc 4.16–30", "Jo 1.46"], "desc": "Pequena vila na Baixa Galileia onde Jesus cresceu e anunciou o cumprimento de Isaías 61 na sinagoga." },
+        { "id": "caesarea", "name": "Cesareia Marítima", "x": 265, "y": 172, "bookId": "act", "refs": ["At 10.1–48", "At 23–26"], "desc": "Sede administrativa romana na Judeia; casa de Cornélio (abertura aos gentios) e local da prisão de Paulo por dois anos." },
+        { "id": "sychar", "name": "Samaria / Sicar", "x": 388, "y": 218, "bookId": "jhn", "refs": ["Jo 4.1–42", "At 8.5–17"], "desc": "Junto ao poço de Jacó, Jesus revela-se à mulher samaritana como o Messias e ensina sobre a adoração em espírito e em verdade." },
+        { "id": "jericho", "name": "Jericó", "x": 452, "y": 288, "bookId": "luk", "refs": ["Js 6", "Lc 10.30", "Lc 19.1–10"], "desc": "Cidade-oásis no vale do Jordão, parada final dos peregrinos antes da subida íngreme até Jerusalém." },
+        { "id": "jerusalem_nt", "name": "Jerusalém", "x": 382, "y": 312, "bookId": "jhn", "refs": ["Mt 21–28", "Jo 12–20", "At 1–2"], "desc": "Local do Segundo Templo, da Última Ceia, Getsêmani, Gólgota, Túmulo Vazio e derramamento do Espírito no Pentecostes." },
+        { "id": "bethany", "name": "Betânia", "x": 408, "y": 322, "bookId": "jhn", "refs": ["Jo 11.1–44", "Lc 24.50"], "desc": "Aldeia a leste do Monte das Oliveiras, lar de Marta, Maria e Lázaro, onde Jesus ressuscitou Lázaro." },
+        { "id": "bethlehem", "name": "Belém", "x": 374, "y": 344, "bookId": "mat", "refs": ["Mq 5.2", "Mt 2.1–6", "Lc 2.4–16"], "desc": "Cidade de Davi na Judeia, local do nascimento de Jesus em cumprimento de Miqueias 5.2." }
+      ]
+    },
+    {
+      "id": "paul",
+      "title": "Viagens Missionárias de Paulo e Igrejas das Epístolas",
+      "subtitle": "Da Antioquia da Síria até Roma — contexto geográfico de Atos e das Epístolas Paulinas.",
+      "viewBox": "0 0 800 460",
+      "waterRegions": [
+        { "label": "Mar Mediterrâneo", "path": "M 0,210 Q 170,225 280,265 Q 420,300 660,300 L 660,460 L 0,460 Z", "labelX": 330, "labelY": 385 },
+        { "label": "Mar Egeu", "path": "M 350,150 L 455,150 L 455,285 L 350,285 Z", "labelX": 405, "labelY": 230 }
+      ],
+      "rivers": [],
+      "routes": [
+        { "name": "Expansão Missionária (Antioquia → Ásia → Grécia → Roma)", "d": "M 675,280 Q 620,230 475,220 Q 380,145 345,155 Q 315,215 305,245 Q 200,265 115,175", "dashed": false }
+      ],
+      "sites": [
+        { "id": "jerusalem_p", "name": "Jerusalém", "x": 685, "y": 385, "bookId": "act", "refs": ["At 15", "Gl 2.1–10"], "desc": "Igreja-mãe e sede do Concílio de Jerusalém (c. 48–49 d.C.), que confirmou a liberdade dos gentios no evangelho." },
+        { "id": "antioch", "name": "Antioquia da Síria", "x": 675, "y": 280, "bookId": "act", "refs": ["At 11.19–26", "At 13.1–3", "Gl 2.11"], "desc": "Base missionária de Paulo e Barnabé; local onde os discípulos foram pela primeira vez chamados cristãos." },
+        { "id": "tarsus", "name": "Tarso", "x": 635, "y": 245, "bookId": "act", "refs": ["At 9.11", "At 21.39"], "desc": "Cidade natal do apóstolo Paulo na Cilícia, importante centro universitário e cidadania romana." },
+        { "id": "ephesus", "name": "Éfeso", "x": 475, "y": 220, "bookId": "eph", "refs": ["At 19", "Ef 1–6", "Ap 2.1–7"], "desc": "Metrópole da província da Ásia onde Paulo ministrou por cerca de três anos; destinatária da carta aos Efésios e primeira igreja de Apocalipse 2." },
+        { "id": "philippi", "name": "Filipos", "x": 385, "y": 145, "bookId": "php", "refs": ["At 16.12–40", "Fp 1–4"], "desc": "Colônia romana na Macedônia e primeira igreja plantada por Paulo na Europa (Lídia e o carcereiro)." },
+        { "id": "thessalonica", "name": "Tessalônica", "x": 345, "y": 158, "bookId": "1th", "refs": ["At 17.1–9", "1Ts 1–5", "2Ts 1–3"], "desc": "Capital da Macedônia na Via Egnácia; destinatária de duas das primeiras cartas escritas por Paulo." },
+        { "id": "athens", "name": "Atenas", "x": 338, "y": 235, "bookId": "act", "refs": ["At 17.16–34"], "desc": "Centro filosófico grego onde Paulo proferiu o discurso no Areópago diante de epicureus e estoicos." },
+        { "id": "corinth", "name": "Corinto", "x": 305, "y": 248, "bookId": "1co", "refs": ["At 18.1–18", "1Co 1–16", "2Co 1–13"], "desc": "Porto cosmopolita no istmo da Acaia; igreja marcada por dons, conflitos éticos e profunda instrução paulina sobre a cruz e a ressurreição." },
+        { "id": "rome", "name": "Roma", "x": 115, "y": 175, "bookId": "rom", "refs": ["Rm 1.7–15", "At 28.14–31", "Fp 1.13"], "desc": "Capital do Império Romano, destinatária da Epístola aos Romanos e local da prisão domiciliar e martírio de Paulo." }
+      ]
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 // Scriptorium Service Worker — Cache Offline Versionado
-const CACHE_NAME = 'scriptorium-v1.2.3';
+const CACHE_NAME = 'scriptorium-v2.0.0';
 const CORE_ASSETS = [
   './',
   './index.html',
@@ -11,6 +11,9 @@ const CORE_ASSETS = [
   './data/bible/books-66.json',
   './data/bible/commentaries.json',
   './data/bible/academic-commentaries-guide.json',
+  './data/bible/lexicon.json',
+  './data/bible/atlas.json',
+  './data/history/timeline.json',
   './data/theology/modules-12.json',
   './data/theology/primary-sources.json',
   './data/theology/century-21.json',
@@ -26,6 +29,11 @@ const CORE_ASSETS = [
   './js/modules/dashboard.js',
   './js/modules/planner.js',
   './js/modules/library-bible.js',
+  './js/modules/bible-reader.js',
+  './js/modules/lexicon.js',
+  './js/modules/atlas.js',
+  './js/modules/timeline.js',
+  './js/modules/reports.js',
   './js/modules/notebook.js',
   './js/modules/flashcards.js',
   './js/modules/active-learning.js',

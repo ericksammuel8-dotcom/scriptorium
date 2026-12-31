@@ -1,0 +1,270 @@
+{
+  "schemaVersion": 1,
+  "description": "Léxico bíblico verificado (Hebraico do AT e Grego Koiné do NT) com numeração Strong, transliteração, campo semântico e passagens-chave.",
+  "entries": [
+    {
+      "id": "lex_h1254",
+      "strong": "H1254",
+      "language": "hebraico",
+      "lemma": "בָּרָא",
+      "transliteration": "bārāʾ",
+      "gloss": "criar (exclusivamente por Deus)",
+      "semanticRange": "No Antigo Testamento, o sujeito do verbo bārāʾ (no Qal) é exclusivamente Deus; designa ação criadora soberana que traz à existência algo radicalmente novo.",
+      "keyPassages": ["Gn 1.1", "Gn 1.27", "Sl 51.10", "Is 45.7"],
+      "theologicalNote": "Em Gn 1.1 fundamenta a criação ex nihilo; em Sl 51.10 ('cria em mim um coração puro') revela que a regeneração é obra soberana equivalente à criação."
+    },
+    {
+      "id": "lex_h2617",
+      "strong": "H2617",
+      "language": "hebraico",
+      "lemma": "חֶסֶד",
+      "transliteration": "ḥesed",
+      "gloss": "amor leal, misericórdia pactual, benignidade fiel",
+      "semanticRange": "Fidelidade compassiva e perseverante enraizada em compromisso pactual; vai muito além de sentimento passageiro.",
+      "keyPassages": ["Êx 34.6–7", "Sl 23.6", "Sl 136", "Lm 3.22", "Os 6.6"],
+      "theologicalNote": "Palavra central da teologia da aliança no AT; na Septuaginta é frequentemente vertida por éleos (misericórdia)."
+    },
+    {
+      "id": "lex_h1285",
+      "strong": "H1285",
+      "language": "hebraico",
+      "lemma": "בְּרִית",
+      "transliteration": "berît",
+      "gloss": "aliança, pacto solene",
+      "semanticRange": "Vínculo formal e vinculante estabelecido por juramento (frequentemente associado à expressão kārat berît, 'cortar uma aliança').",
+      "keyPassages": ["Gn 15.18", "Êx 19.5", "2Sm 23.5", "Jr 31.31"],
+      "theologicalNote": "Eixo estruturante da teologia reformada: Deus se relaciona com Seu povo por meio de alianças históricas que culminam na Nova Aliança em Cristo."
+    },
+    {
+      "id": "lex_h6666",
+      "strong": "H6666",
+      "language": "hebraico",
+      "lemma": "צְדָקָה",
+      "transliteration": "ṣedāqāh",
+      "gloss": "justiça, retidão, fidelidade salvífica",
+      "semanticRange": "Conformidade com o padrão moral e pactual de Deus; nos Salmos e em Isaías, frequentemente expressa a fidelidade salvadora de Deus em defesa do Seu povo.",
+      "keyPassages": ["Gn 15.6", "Sl 98.2", "Is 45.24", "Am 5.24"],
+      "theologicalNote": "Em Gn 15.6 ('foi-lhe imputado por justiça'), prepara diretamente o vocabulário paulino de dikaiosynē em Romanos 4."
+    },
+    {
+      "id": "lex_h3519",
+      "strong": "H3519",
+      "language": "hebraico",
+      "lemma": "כָּבוֹד",
+      "transliteration": "kāḇôḏ",
+      "gloss": "glória, peso, majestade manifesta",
+      "semanticRange": "Da raiz ligada a 'peso/importância'; refere-se à majestade intrínseca de Deus e à Sua presença luminosa revelada (ex.: no Tabernáculo e no Templo).",
+      "keyPassages": ["Êx 33.18", "Êx 40.34", "Sl 19.1", "Is 6.3"],
+      "theologicalNote": "Na LXX é traduzida por dóxa; no NT, a glória de Deus manifesta-se plenamente no Filho encarnado (Jo 1.14; Hb 1.3)."
+    },
+    {
+      "id": "lex_h7965",
+      "strong": "H7965",
+      "language": "hebraico",
+      "lemma": "שָׁלוֹם",
+      "transliteration": "šālôm",
+      "gloss": "paz, integridade, plenitude, bem-estar restaurado",
+      "semanticRange": "Não apenas ausência de conflito, mas harmonia integral com Deus, consigo mesmo, com o próximo e com a criação.",
+      "keyPassages": ["Nm 6.26", "Is 9.6", "Is 53.5", "Jr 29.11"],
+      "theologicalNote": "Em Is 53.5 ('o castigo que nos traz a paz estava sobre ele'), aponta para a reconciliação conquistada pelo Servo Sofredor."
+    },
+    {
+      "id": "lex_h6918",
+      "strong": "H6918",
+      "language": "hebraico",
+      "lemma": "קָדוֹשׁ",
+      "transliteration": "qāḏôš",
+      "gloss": "santo, separado, transcendente em pureza",
+      "semanticRange": "Expressa a alteridade absoluta de Deus (transcendência majestosa) e Sua pureza moral impecável, bem como a consagração de pessoas e objetos ao Seu serviço.",
+      "keyPassages": ["Êx 15.11", "Lv 19.2", "Is 6.3", "Sl 99.9"],
+      "theologicalNote": "O triságio ('Santo, santo, santo' em Is 6.3) emprega a repetição hebraica como superlativo supremo da majestade divina."
+    },
+    {
+      "id": "lex_h7307",
+      "strong": "H7307",
+      "language": "hebraico",
+      "lemma": "רוּחַ",
+      "transliteration": "rûaḥ",
+      "gloss": "espírito, vento, sopro vital",
+      "semanticRange": "Sopro criador e vivificador de Deus, vento atmosférico, espírito humano ou o próprio Espírito Santo agindo na criação, profecia e renovação.",
+      "keyPassages": ["Gn 1.2", "Sl 51.11", "Ez 37.9–14", "Jl 2.28"],
+      "theologicalNote": "Paralelo direto ao grego pneuma (G4151); conecta a criação original (Gn 1.2) à recriação escatológica (Ez 37)."
+    },
+    {
+      "id": "lex_h3722",
+      "strong": "H3722",
+      "language": "hebraico",
+      "lemma": "כָּפַר",
+      "transliteration": "kāfar",
+      "gloss": "fazer expiação, cobrir, purificar, resgatar",
+      "semanticRange": "No sistema sacrificial de Levítico, designa o rito ordenado por Deus para remover a culpa/impureza e aplacar a ira divina mediante substituição sacrificial.",
+      "keyPassages": ["Lv 16.30", "Lv 17.11", "Sl 78.38", "Is 6.7"],
+      "theologicalNote": "Raiz de kappōret (propiciatório, Êx 25.17), vertido na LXX por hilastērion (Rm 3.25)."
+    },
+    {
+      "id": "lex_h7725",
+      "strong": "H7725",
+      "language": "hebraico",
+      "lemma": "שׁוּב",
+      "transliteration": "šûḇ",
+      "gloss": "voltar, retornar, arrepender-se",
+      "semanticRange": "Verbo de movimento físico ('retornar') amplamente usado pelos profetas para o retorno pactual a Deus em arrependimento genuíno.",
+      "keyPassages": ["Dt 30.2", "Is 55.7", "Jr 3.12", "Jl 2.12–13"],
+      "theologicalNote": "Mostra que o arrependimento bíblico não é mero remorso emocional, mas mudança concreta de direção de volta à aliança."
+    },
+    {
+      "id": "lex_g3056",
+      "strong": "G3056",
+      "language": "grego",
+      "lemma": "λόγος",
+      "transliteration": "logos",
+      "gloss": "palavra, verbo, mensagem, razão revelada",
+      "semanticRange": "Palavra proferida, discurso, mensagem do evangelho e, no prólogo joanino, título cristológico do Filho eterno como autoexpressão pessoal de Deus.",
+      "keyPassages": ["Jo 1.1", "Jo 1.14", "1Jo 1.1", "Ap 19.13"],
+      "theologicalNote": "João une o pano de fundo do AT (a Palavra criadora de Gn 1 e Sl 33.6) ao horizonte grego, afirmando que o Logos é eterno, pessoal e plenamente Deus."
+    },
+    {
+      "id": "lex_g5485",
+      "strong": "G5485",
+      "language": "grego",
+      "lemma": "χάρις",
+      "transliteration": "charis",
+      "gloss": "graça, favor imerecido, dádiva soberana",
+      "semanticRange": "Favor gratuito e eficaz de Deus concedido a pecadores que mereciam juízo; também designa o poder capacitador de Deus no crente e ação de graças.",
+      "keyPassages": ["Jo 1.16–17", "Rm 3.24", "Rm 5.20", "Ef 2.8–9"],
+      "theologicalNote": "Na teologia paulina, charis contrasta radicalmente com mérito ou salário (Rm 4.4; 11.6)."
+    },
+    {
+      "id": "lex_g1343",
+      "strong": "G1343",
+      "language": "grego",
+      "lemma": "δικαιοσύνη",
+      "transliteration": "dikaiosynē",
+      "gloss": "justiça, retidão, condição de justificado",
+      "semanticRange": "Retidão moral, justiça forense declarada no tribunal divino e fidelidade salvífica de Deus ao cumprir Suas promessas.",
+      "keyPassages": ["Mt 5.6", "Rm 1.17", "Rm 3.21–26", "2Co 5.21"],
+      "theologicalNote": "No debate clássico da Reforma e contemporâneo (Nova Perspectiva), a tradição reformada mantém que dikaiosynē Theou inclui a justiça imputada em Cristo."
+    },
+    {
+      "id": "lex_g4102",
+      "strong": "G4102",
+      "language": "grego",
+      "lemma": "πίστις",
+      "transliteration": "pistis",
+      "gloss": "fé, confiança, fidelidade",
+      "semanticRange": "Confiança pessoal e entrega confiante em Cristo e em Suas promessas; também pode significar 'fidelidade' (Rm 3.3; Gl 5.22) ou o corpo de doutrina ('a fé', Jd 3).",
+      "keyPassages": ["Rm 1.17", "Gl 2.16", "Ef 2.8", "Hb 11.1"],
+      "theologicalNote": "A teologia reformada clássica distingue três elementos da fé salvífica: notitia (conhecimento), assensus (assentimento) e fiducia (confiança pessoal)."
+    },
+    {
+      "id": "lex_g2435",
+      "strong": "G2435",
+      "language": "grego",
+      "lemma": "ἱλαστήριον",
+      "transliteration": "hilastērion",
+      "gloss": "propiciação, propiciatório (lugar de expiação)",
+      "semanticRange": "Usado na LXX para a tampa da Arca da Aliança (kappōret, Êx 25.17; Lv 16) onde o sangue era aspergido no Dia da Expiação; em Rm 3.25 designa Cristo como sacrifício propiciatório.",
+      "keyPassages": ["Rm 3.25", "Hb 9.5"],
+      "theologicalNote": "Termo-chave para a expiação penal substitutiva: envolve tanto a remoção da culpa (expiação) quanto o aplacamento da justa ira de Deus (propiciação)."
+    },
+    {
+      "id": "lex_g3341",
+      "strong": "G3341",
+      "language": "grego",
+      "lemma": "μετάνοια",
+      "transliteration": "metanoia",
+      "gloss": "arrependimento, mudança radical de mente e direção",
+      "semanticRange": "Transformação interior de mente, juízo e afeições que produz abandono do pecado e retorno a Deus.",
+      "keyPassages": ["Mt 3.8", "Mc 1.15", "At 2.38", "2Co 7.10"],
+      "theologicalNote": "Na primeira das 95 Teses (1517), Lutero destacou que metanoia refere-se a toda a vida do crente, não a um rito externo de penitência."
+    },
+    {
+      "id": "lex_g26",
+      "strong": "G26",
+      "language": "grego",
+      "lemma": "ἀγάπη",
+      "transliteration": "agapē",
+      "gloss": "amor sacrificial, benevolência pactual",
+      "semanticRange": "No NT, termo privilegiado para o amor soberano e sacrificial de Deus revelado na cruz e para o amor cristão que busca o bem do próximo.",
+      "keyPassages": ["Jo 3.16", "Rm 5.8", "1Co 13", "1Jo 4.8–10"],
+      "theologicalNote": "Não é definido pelo mérito do objeto amado, mas pela entrega graciosa do sujeito que ama (Rm 5.8)."
+    },
+    {
+      "id": "lex_g3444",
+      "strong": "G3444",
+      "language": "grego",
+      "lemma": "μορφή",
+      "transliteration": "morphē",
+      "gloss": "forma, expressão fiel da natureza essencial",
+      "semanticRange": "Forma externa que corresponde autenticamente à realidade interna e essencial — contrastando com schēma (aparência transitória).",
+      "keyPassages": ["Fp 2.6", "Fp 2.7"],
+      "theologicalNote": "Em Fp 2.6–7, Cristo subsistia em morphē Theou (plenitude divina) e assumiu morphē doulou (verdadeira humanidade servil) sem deixar de ser Deus."
+    },
+    {
+      "id": "lex_g2758",
+      "strong": "G2758",
+      "language": "grego",
+      "lemma": "κενόω",
+      "transliteration": "kenoō",
+      "gloss": "esvaziar-se, anular-se, despojar-se de privilégio",
+      "semanticRange": "Tornar-se sem reputação ou abrir mão do exercício ostensivo de prerrogativas; em Fp 2.7 é explicado pelas cláusulas participiais seguintes ('assumindo a forma de servo').",
+      "keyPassages": ["Fp 2.7", "Rm 4.14", "1Co 1.17"],
+      "theologicalNote": "A ortodoxia calcedoniana e reformada ensina que a kenosis ocorreu por adição (assunção da natureza humana), nunca por subtração de atributos divinos."
+    },
+    {
+      "id": "lex_g5287",
+      "strong": "G5287",
+      "language": "grego",
+      "lemma": "ὑπόστασις",
+      "transliteration": "hypostasis",
+      "gloss": "substância, fundamento firme, realidade subsistente (e na Patrística: Pessoa)",
+      "semanticRange": "No NT significa fundamento/certeza firme (Hb 11.1) e essência/ser exato (Hb 1.3). Na teologia patrística (Capadócios e Calcedônia), passou a designar tecnicamente cada Pessoa distinta da Trindade.",
+      "keyPassages": ["Hb 1.3", "Hb 3.14", "Hb 11.1"],
+      "theologicalNote": "Calvino traduz hypostasis em Hb 11.1 como o 'sustentáculo sobre o qual firmamos o pé' diante das promessas ainda invisíveis."
+    },
+    {
+      "id": "lex_g1577",
+      "strong": "G1577",
+      "language": "grego",
+      "lemma": "ἐκκλησία",
+      "transliteration": "ekklēsia",
+      "gloss": "assembleia, congregação convocada, Igreja",
+      "semanticRange": "No grego cívico, assembleia convocada; na LXX traduz qāhāl (a congregação de Israel reunida diante de Deus). No NT designa tanto a igreja local quanto a Igreja universal de Cristo.",
+      "keyPassages": ["Mt 16.18", "At 20.28", "Ef 1.22–23", "Ef 5.25"],
+      "theologicalNote": "A eclesiologia reformada distingue a igreja visível (comunidade histórica local) da igreja invisível (totalidade dos eleitos de todas as épocas)."
+    },
+    {
+      "id": "lex_g3875",
+      "strong": "G3875",
+      "language": "grego",
+      "lemma": "παράκλητος",
+      "transliteration": "paraklētos",
+      "gloss": "advogado, consolador, auxiliador chamado para estar ao lado",
+      "semanticRange": "Aquele que é chamado para ficar ao lado de alguém em juízo ou necessidade — defensor legal, conselheiro e confortador.",
+      "keyPassages": ["Jo 14.16", "Jo 14.26", "Jo 16.7", "1Jo 2.1"],
+      "theologicalNote": "Aplicado tanto ao Espírito Santo (outro Paracleto, Jo 14.16) quanto a Cristo junto ao Pai (1Jo 2.1)."
+    },
+    {
+      "id": "lex_g4151",
+      "strong": "G4151",
+      "language": "grego",
+      "lemma": "πνεῦμα",
+      "transliteration": "pneuma",
+      "gloss": "espírito, sopro, vento",
+      "semanticRange": "Equivalente grego de rûaḥ (H7307); designa o Espírito Santo, o espírito humano ou seres espirituais.",
+      "keyPassages": ["Jo 3.5–8", "Rm 8.9–16", "Gl 5.22–25"],
+      "theologicalNote": "Em Rm 8, viver 'no Espírito' não é uma segunda bênção elitista, mas a marca de todo crente unido a Cristo."
+    },
+    {
+      "id": "lex_g2643",
+      "strong": "G2643",
+      "language": "grego",
+      "lemma": "καταλλαγή",
+      "transliteration": "katallagē",
+      "gloss": "reconciliação, restauração de paz",
+      "semanticRange": "Fim da inimizade e restauração de comunhão; em Paulo, é sempre Deus quem toma a iniciativa de reconciliar pecadores consigo mesmo por meio de Cristo.",
+      "keyPassages": ["Rm 5.10–11", "2Co 5.18–20", "Cl 1.20"],
+      "theologicalNote": "Em Cl 1.20 aparece o composto apokatallassō ('reconciliar plenamente'), que Crisóstomo destaca como reconciliação definitiva pelo sangue da cruz."
+    }
+  ]
+}

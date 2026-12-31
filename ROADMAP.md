@@ -22,12 +22,12 @@ O desenvolvimento segue estratégia incremental, preservando integralmente os da
 
 ---
 
-## Fase 2 — Aprofundamento Exegético, Histórico e Cartográfico (Próximo ciclo)
-- [ ] **Módulo 6 — Atlas Bíblico Interativo**: mapas históricos em SVG/GeoJSON offline (Antigo Oriente Próximo, Palestina do 1º século, viagens missionárias) vinculados a perícopes.
-- [ ] **Módulo 7 — Linha do Tempo Histórica e Intelectual**: cronologia sincronizada entre História Bíblica, História da Igreja, Concílios, Pais da Igreja, Reforma e Puritanismo.
-- [ ] **Módulo 9 — Dicionário e Léxico Integrado**: suporte à importação de léxicos de domínio público/licença aberta (ex.: Strong / OpenScriptures / Abbott-Smith) com busca por lema e transliteração.
-- [ ] **Leitura Bíblica Offline Licenciada**: importador de módulos bíblicos em domínio público ou licença aberta (ex.: Almeida 1914 / SBLGNT / OSHB) com exibição paralela.
-- [ ] **Módulo 20 — Relatórios Analíticos de Aprendizado**: visão longitudinal de retenção SM-2, horas por livro/tradição, cobertura de perícopes e evolução das dúvidas interpretativas.
+## Fase 2 — Aprofundamento Exegético, Histórico e Cartográfico (Entregue na v2.0)
+- [x] **Módulo 6 — Atlas Bíblico Interativo**: mapas históricos em SVG offline (Antigo Oriente Próximo, Palestina do 1º século, viagens missionárias de Paulo) vinculados a livros e capítulos.
+- [x] **Módulo 7 — Linha do Tempo Histórica e Intelectual**: cronologia sincronizada entre História Bíblica, História da Igreja, Concílios, Pais da Igreja, Reforma, Confissões e Século XXI.
+- [x] **Módulo 9 — Dicionário e Léxico Integrado**: léxico verificado Hebraico/Grego com numeração Strong, transliteração, campo semântico e cadastro de verbetes pessoais em IndexedDB.
+- [x] **Leitura Bíblica Offline Licenciada**: 66 livros da **Bíblia Livre (BLIVRE — Domínio Público)** integrados offline lado a lado com Comentários Clássicos e Caderno Exegético.
+- [x] **Módulo 20 — Relatórios Analíticos de Aprendizado**: visão longitudinal de retenção SM-2, horas registradas, cobertura dos 66 livros por gênero e exportação em Markdown.
 
 ---
 

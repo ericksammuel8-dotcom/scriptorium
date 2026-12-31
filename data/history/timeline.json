@@ -1,0 +1,254 @@
+{
+  "schemaVersion": 1,
+  "description": "Cronologia sincronizada entre História Bíblica, História da Igreja, Concílios Ecumênicos, Confissões Reformadas e Teologia Contemporânea.",
+  "eras": [
+    { "id": "biblica_at", "name": "Antigo Testamento" },
+    { "id": "biblica_nt", "name": "Novo Testamento & Era Apostólica" },
+    { "id": "patristica", "name": "Patrística & Concílios (100–600)" },
+    { "id": "medieval", "name": "Idade Média & Escolástica (600–1500)" },
+    { "id": "reforma", "name": "Reforma, Confissões & Puritanismo (1500–1750)" },
+    { "id": "moderna", "name": "Era Moderna & Século XXI (1750–Hoje)" }
+  ],
+  "events": [
+    {
+      "id": "tl_patr",
+      "year": "c. 2000–1800 a.C.",
+      "era": "biblica_at",
+      "category": "História Bíblica",
+      "title": "Chamado de Abraão e Aliança Patriarcal",
+      "summary": "Deus chama Abrão de Ur dos Caldeus e estabelece a aliança da promessa (terra, descendência e bênção a todas as famílias da terra), fundamento da história da redenção.",
+      "references": ["Gn 12.1–3", "Gn 15", "Gl 3.6–18"],
+      "bookId": "gen"
+    },
+    {
+      "id": "tl_exodus",
+      "year": "c. 1446 ou 1260 a.C.",
+      "era": "biblica_at",
+      "category": "História Bíblica",
+      "title": "Êxodo do Egito e Aliança no Sinai",
+      "summary": "Libertação de Israel da escravidão no Egito, instituição da Páscoa, entrega do Decálogo e construção do Tabernáculo (há duas datações acadêmicas principais: datação recuada c. 1446 a.C. e tardia c. 1260 a.C.).",
+      "references": ["Êx 12", "Êx 19–20", "Êx 40"],
+      "bookId": "exo"
+    },
+    {
+      "id": "tl_david",
+      "year": "c. 1010–970 a.C.",
+      "era": "biblica_at",
+      "category": "História Bíblica",
+      "title": "Reinado de Davi e Aliança Davídica",
+      "summary": "Conquista de Jerusalém, centralização do culto e promessa do trono eterno (2Sm 7), base da esperança messiânica nos Salmos e nos Profetas.",
+      "references": ["2Sm 7.12–16", "Sl 2", "Sl 110"],
+      "bookId": "psa"
+    },
+    {
+      "id": "tl_exile",
+      "year": "586 a.C.",
+      "era": "biblica_at",
+      "category": "História Bíblica",
+      "title": "Queda de Jerusalém e Exílio Babilônico",
+      "summary": "Destruição do Primeiro Templo por Nabucodonosor II. Profetas como Jeremias, Ezequiel e Daniel interpretam o juízo e anunciam a Nova Aliança.",
+      "references": ["2Rs 25", "Jr 31.31–34", "Ez 36.26–27"],
+      "bookId": "isa"
+    },
+    {
+      "id": "tl_return",
+      "year": "538–516 a.C.",
+      "era": "biblica_at",
+      "category": "História Bíblica",
+      "title": "Decreto de Ciro e Reconstrução do Segundo Templo",
+      "summary": "Retorno dos exilados sob Zorobabel, Esdras e Neemias; restauração do culto e consolidação do ensino da Lei.",
+      "references": ["Ed 1.1–4", "Ag 2", "Ne 8"],
+      "bookId": "ezr"
+    },
+    {
+      "id": "tl_incarnation",
+      "year": "c. 6–4 a.C. a 30/33 d.C.",
+      "era": "biblica_nt",
+      "category": "História Bíblica",
+      "title": "Encarnação, Ministério, Cruz e Ressurreição de Jesus Cristo",
+      "summary": "Plenitude dos tempos: o Verbo eterno se faz carne, inaugura o Reino de Deus, realiza a expiação na cruz, ressuscita ao terceiro dia e derrama o Espírito no Pentecostes.",
+      "references": ["Jo 1.1–14", "Mt 5–7", "1Co 15.3–8", "At 2"],
+      "bookId": "jhn"
+    },
+    {
+      "id": "tl_jerusalem_council",
+      "year": "c. 48–49 d.C.",
+      "era": "biblica_nt",
+      "category": "Concílios",
+      "title": "Concílio de Jerusalém (Atos 15)",
+      "summary": "Os apóstolos e presbíteros reafirmam que os gentios são salvos pela graça do Senhor Jesus mediante a fé, sem imposição da circuncisão mosaica.",
+      "references": ["At 15.1–29", "Gl 2.1–10"],
+      "bookId": "act"
+    },
+    {
+      "id": "tl_paul_letters",
+      "year": "c. 48–67 d.C.",
+      "era": "biblica_nt",
+      "category": "História Bíblica",
+      "title": "Missões Paulinas e Epístolas do Novo Testamento",
+      "summary": "Expansão do evangelho pela Ásia Menor, Grécia e Roma; redação de Gálatas, Tessalonicenses, Coríntios, Romanos e Epístolas da Prisão.",
+      "references": ["Rm 1.16–17", "Ef 2.8–10", "Fp 2.5–11"],
+      "bookId": "rom"
+    },
+    {
+      "id": "tl_didache",
+      "year": "c. 70–110 d.C.",
+      "era": "patristica",
+      "category": "Teologia & Espiritualidade",
+      "title": "Pais Apostólicos e a Didaquê",
+      "summary": "Primeiros escritos pós-apostólicos (Clemente de Roma, Inácio de Antioquia, Policarpo e Didaquê), testemunhando a liturgia, catequese dos Dois Caminhos e governo eclesiástico primitivo.",
+      "references": ["Didaquê 1–10", "1 Clemente"],
+      "route": "#/theology"
+    },
+    {
+      "id": "tl_nicaea",
+      "year": "325 d.C.",
+      "era": "patristica",
+      "category": "Concílios",
+      "title": "Primeiro Concílio Ecumênico de Niceia",
+      "summary": "Condena o arianismo e confessa que o Filho é 'gerado, não criado, consubstancial (homoousios) ao Pai'. Atanásio de Alexandria torna-se o principal defensor da ortodoxia nicena.",
+      "references": ["Jo 1.1", "Cl 1.15–17", "Credo Niceno"],
+      "route": "#/theology"
+    },
+    {
+      "id": "tl_constantinople",
+      "year": "381 d.C.",
+      "era": "patristica",
+      "category": "Concílios",
+      "title": "Concílio de Constantinopla I e os Pais Capadócios",
+      "summary": "Afirma a plena divindade do Espírito Santo ('Senhor e Doador da Vida') com base na teologia trinitária de Basílio de Cesareia, Gregório de Nazianzo e Gregório de Nissa.",
+      "references": ["Credo Niceno-Constantinopolitano", "2Co 3.17–18"],
+      "route": "#/theology"
+    },
+    {
+      "id": "tl_augustine",
+      "year": "397–430 d.C.",
+      "era": "patristica",
+      "category": "Teologia & Espiritualidade",
+      "title": "Agostinho de Hipona: Confissões, Cidade de Deus e Controvérsia Pelagiana",
+      "summary": "Formula profundamente a doutrina do pecado original, da graça soberana e da perseverança, exercendo influência decisiva sobre toda a teologia ocidental e os Reformadores.",
+      "references": ["Confissões", "Rm 5.12–21", "Rm 9"],
+      "route": "#/theology"
+    },
+    {
+      "id": "tl_cassian",
+      "year": "c. 420–429 d.C.",
+      "era": "patristica",
+      "category": "Teologia & Espiritualidade",
+      "title": "Pais do Deserto e João Cassiano (Institutas e Conferências)",
+      "summary": "Sistematiza para o Ocidente a sabedoria ascética do deserto egípcio sobre o combate aos oito vícios (incluindo acédia e orgulho) e a vigilância do coração.",
+      "references": ["Institutas X (Acédia)", "Sl 91.6"],
+      "route": "#/encyclopedia"
+    },
+    {
+      "id": "tl_chalcedon",
+      "year": "451 d.C.",
+      "era": "patristica",
+      "category": "Concílios",
+      "title": "Concílio de Calcedônia — Definição Cristológica",
+      "summary": "Confessa Cristo como uma única Pessoa (hypostasis) em duas naturezas — verdadeiramente Deus e verdadeiramente homem — 'sem confusão, sem mudança, sem divisão, sem separação'.",
+      "references": ["Fp 2.5–11", "Hb 2.14–18", "Definição de Calcedônia"],
+      "route": "#/theology"
+    },
+    {
+      "id": "tl_orange",
+      "year": "529 d.C.",
+      "era": "patristica",
+      "category": "Concílios",
+      "title": "Segundo Concílio de Orange",
+      "summary": "Condena o semipelagianismo e afirma que até o início da fé e o desejo de crer são dons da graça preveniente de Deus.",
+      "references": ["Ef 2.8–9", "Fp 1.29"],
+      "route": "#/theology"
+    },
+    {
+      "id": "tl_anselm",
+      "year": "1078–1098",
+      "era": "medieval",
+      "category": "Teologia & Espiritualidade",
+      "title": "Anselmo de Cantuária — Proslogion e Cur Deus Homo",
+      "summary": "Une rigor filosófico e devoção contemplativa ('fé em busca de entendimento') e elabora a teologia da satisfação na obra redentora de Cristo.",
+      "references": ["Proslogion I", "Cur Deus Homo"],
+      "route": "#/theology"
+    },
+    {
+      "id": "tl_aquinas",
+      "year": "1265–1274",
+      "era": "medieval",
+      "category": "Teologia & Espiritualidade",
+      "title": "Tomás de Aquino e a Suma Teológica",
+      "summary": "Auge da escolástica medieval, articulando revelação, metafísica clássica, teologia natural e ética das virtudes; fonte dialogada criticamente pela ortodoxia reformada.",
+      "references": ["Summa Theologiae"],
+      "route": "#/theology"
+    },
+    {
+      "id": "tl_luther_1517",
+      "year": "1517–1520",
+      "era": "reforma",
+      "category": "Teologia & Espiritualidade",
+      "title": "95 Teses de Martinho Lutero e os Tratados de 1520",
+      "summary": "Início da Reforma Protestante: recuperação da justificação somente pela fé (Sola Fide), da autoridade suprema da Escritura (Sola Scriptura) e da liberdade cristã.",
+      "references": ["Rm 1.16–17", "Gl 2.16–20", "Da Liberdade Cristã"],
+      "route": "#/theology"
+    },
+    {
+      "id": "tl_calvin_institutes",
+      "year": "1536–1559",
+      "era": "reforma",
+      "category": "Teologia & Espiritualidade",
+      "title": "João Calvino — Institutas da Religião Cristã e Comentários Bíblicos",
+      "summary": "Exposição sistemática e exegética da fé reformada em Genebra, articulando o conhecimento de Deus e de nós mesmos, união com Cristo, soberania divina e piedade.",
+      "references": ["Institutas I.1", "Comentários sobre Romanos e Gênesis"],
+      "route": "#/theology"
+    },
+    {
+      "id": "tl_heidelberg",
+      "year": "1563",
+      "era": "reforma",
+      "category": "Confissões",
+      "title": "Catecismo de Heidelberg",
+      "summary": "Redigido por Zacarias Ursino e Gaspar Oleviano; estrutura a vida cristã em Culpa, Graça e Gratidão, abrindo com o célebre 'único consolo na vida e na morte'.",
+      "references": ["Catecismo de Heidelberg Q. 1", "Rm 14.7–8"],
+      "route": "#/theology"
+    },
+    {
+      "id": "tl_dort",
+      "year": "1618–1619",
+      "era": "reforma",
+      "category": "Confissões",
+      "title": "Sínodo de Dort",
+      "summary": "Resposta confessional internacional ao arminianismo remonstrante, formulando os Cinco Pontos da Graça Soberana.",
+      "references": ["Cânones de Dort", "Ef 1.3–14", "Jo 6.37–44"],
+      "route": "#/theology"
+    },
+    {
+      "id": "tl_westminster",
+      "year": "1643–1648",
+      "era": "reforma",
+      "category": "Confissões",
+      "title": "Assembleia de Westminster (Confissão e Catecismos)",
+      "summary": "Expressão madura da teologia reformada e puritana de língua inglesa: Confissão de Fé, Catecismo Maior e Breve Catecismo ('glorificar a Deus e gozá-lo para sempre').",
+      "references": ["Breve Catecismo Q. 1", "1Co 10.31"],
+      "route": "#/theology"
+    },
+    {
+      "id": "tl_owen_edwards",
+      "year": "1656–1746",
+      "era": "reforma",
+      "category": "Teologia & Espiritualidade",
+      "title": "Puritanismo (John Owen) e Grande Despertamento (Jonathan Edwards)",
+      "summary": "Profundidade experimental sobre a mortificação do pecado (Owen, 1656) e o discernimento das verdadeiras afeições religiosas (Edwards, 1746).",
+      "references": ["Rm 8.13", "Afeições Religiosas"],
+      "route": "#/encyclopedia"
+    },
+    {
+      "id": "tl_modern_challenges",
+      "year": "Séc. XX–XXI",
+      "era": "moderna",
+      "category": "Teologia & Espiritualidade",
+      "title": "Desafios Teológicos Contemporâneos e Recuperação Reformada",
+      "summary": "Ascensão da teologia da prosperidade, teologia do domínio (NAR), teologia liberal/progressista e desconstrução; em contraponto, renovação da exegese bíblica e recuperação confessional (retrieval).",
+      "references": ["Aba Teologia do Século XXI"],
+      "route": "#/century21"
+    }
+  ]
+}

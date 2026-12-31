@@ -12,16 +12,26 @@ import { renderCentury21 } from './modules/century-21.js';
 import { renderEncyclopedia } from './modules/encyclopedia.js';
 import { renderKnowledgeGraph } from './modules/knowledge-graph.js';
 import { renderSettingsBackup } from './modules/settings-backup.js';
+import { renderTimeline } from './modules/timeline.js';
+import { renderLexicon } from './modules/lexicon.js';
+import { renderAtlas } from './modules/atlas.js';
+import { renderReports } from './modules/reports.js';
+import { renderBibleReader } from './modules/bible-reader.js';
 
 const ROUTE_TITLES = {
   dashboard: 'Painel Pessoal',
   planner: 'Planejamento Anual 2027',
   bible: 'Biblioteca dos 66 Livros',
   book: 'Estudo Aprofundado do Livro',
+  reader: 'Bíblia Offline (BLIVRE)',
+  lexicon: 'Dicionário & Léxico Bíblico',
+  atlas: 'Atlas Bíblico Interativo',
   notebook: 'Caderno Exegético',
   flashcards: 'Revisão Espaçada & Flashcards',
   active: 'Dúvidas, Discursivas, Memória & Diário',
+  reports: 'Relatórios Analíticos de Aprendizado',
   theology: 'Biblioteca Teológica & Comentários Bíblicos',
+  timeline: 'Linha do Tempo Histórica e Intelectual',
   century21: 'Teologia e Movimentos do Século XXI',
   encyclopedia: 'Enciclopédia Espiritual & Orações',
   graph: 'Grafo de Conhecimento',
@@ -29,7 +39,7 @@ const ROUTE_TITLES = {
 };
 
 async function loadStaticCatalogs() {
-  const [booksRes, modRes, themeRes, libRes, primaryRes, prayersRes, comRes, acadRes, c21Res] = await Promise.all([
+  const [booksRes, modRes, themeRes, libRes, primaryRes, prayersRes, comRes, acadRes, c21Res, tlRes, lexRes, atlasRes] = await Promise.all([
     fetch('./data/bible/books-66.json').then((r) => r.json()),
     fetch('./data/theology/modules-12.json').then((r) => r.json()),
     fetch('./data/encyclopedia/spiritual-themes.json').then((r) => r.json()),
@@ -38,7 +48,10 @@ async function loadStaticCatalogs() {
     fetch('./data/prayers/historical-prayers.json').then((r) => r.json()),
     fetch('./data/bible/commentaries.json').then((r) => r.json()),
     fetch('./data/bible/academic-commentaries-guide.json').then((r) => r.json()),
-    fetch('./data/theology/century-21.json').then((r) => r.json())
+    fetch('./data/theology/century-21.json').then((r) => r.json()),
+    fetch('./data/history/timeline.json').then((r) => r.json()),
+    fetch('./data/bible/lexicon.json').then((r) => r.json()),
+    fetch('./data/bible/atlas.json').then((r) => r.json())
   ]);
   return {
     books: booksRes.books,
@@ -50,7 +63,10 @@ async function loadStaticCatalogs() {
     historicalPrayers: prayersRes.prayers || [],
     biblicalCommentaries: comRes.commentaries || [],
     academicCommentariesGuide: acadRes.entries || [],
-    century21Movements: c21Res.movements || []
+    century21Movements: c21Res.movements || [],
+    timeline: tlRes,
+    lexicon: lexRes,
+    atlas: atlasRes
   };
 }
 
@@ -165,7 +181,7 @@ async function init() {
 
   async function route() {
     const hash = window.location.hash.replace(/^#\/?/, '') || 'dashboard';
-    const [section, param] = hash.split('/');
+    const [section, param, param2] = hash.split('/');
 
     document.querySelectorAll('.nav-link').forEach((a) => {
       const activeKey = section === 'book' ? 'bible' : section;
@@ -189,6 +205,15 @@ async function init() {
         case 'book':
           await renderBookStudy(viewEl, ctx, param);
           break;
+        case 'reader':
+          await renderBibleReader(viewEl, ctx, param, param2);
+          break;
+        case 'lexicon':
+          await renderLexicon(viewEl, ctx);
+          break;
+        case 'atlas':
+          await renderAtlas(viewEl, ctx);
+          break;
         case 'notebook':
           await renderNotebook(viewEl, ctx);
           break;
@@ -198,8 +223,14 @@ async function init() {
         case 'active':
           await renderActiveLearning(viewEl, ctx);
           break;
+        case 'reports':
+          await renderReports(viewEl, ctx);
+          break;
         case 'theology':
           await renderTheologyLibrary(viewEl, ctx);
+          break;
+        case 'timeline':
+          await renderTimeline(viewEl, ctx);
           break;
         case 'century21':
           await renderCentury21(viewEl, ctx);
