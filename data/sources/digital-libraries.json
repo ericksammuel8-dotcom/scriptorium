@@ -60,11 +60,111 @@
     },
     {
       "id": "newadvent",
+      "category": "Bibliotecas Primárias",
       "name": "New Advent — Church Fathers",
       "url": "https://www.newadvent.org/fathers/",
       "coverage": "Coleção dos Pais da Igreja (traduções de Philip Schaff et al.).",
       "licenseProfile": "Traduções originais do século XIX em Domínio Público; respeitar termos da edição digital do site.",
       "languages": ["en"]
+    },
+    {
+      "id": "tgcbc",
+      "category": "Comentários & Guias",
+      "name": "The Gospel Coalition Bible Commentary (TGCBC)",
+      "url": "https://www.thegospelcoalition.org/commentary/",
+      "coverage": "Série moderna, ortodoxa e gratuita online sobre cada livro da Bíblia, escrita por eruditos contemporâneos (ex.: Mark Strauss em Marcos, Alan Thompson em Atos, Douglas O'Donnell em Mateus, Alistair Wilson em Colossenses).",
+      "licenseProfile": "Acesso gratuito online (direitos autorais da The Gospel Coalition — consulta online sem cópia integral).",
+      "languages": ["en"]
+    },
+    {
+      "id": "bestcommentaries",
+      "category": "Comentários & Guias",
+      "name": "BestCommentaries.com (Ranking Acadêmico)",
+      "url": "https://bestcommentaries.com/",
+      "coverage": "Principal agregador mundial de resenhas acadêmicas e rankings de comentários bíblicos por livro, compilando avaliações de seminários, periódicos eruditos e professores.",
+      "licenseProfile": "Consulta gratuita online (guia bibliográfico).",
+      "languages": ["en"]
+    },
+    {
+      "id": "invisible-college",
+      "category": "Comentários & Guias",
+      "name": "The Invisible College — Guia de Comentários Bíblicos",
+      "url": "https://theinvisiblecollege.com.br/quais-sao-os-melhores-comentarios-biblicos/",
+      "coverage": "Curadoria em português das principais séries e volumes de comentários bíblicos (técnicos, expositivos e pastorais) disponíveis no mercado brasileiro.",
+      "licenseProfile": "Consulta gratuita online (artigo de curadoria).",
+      "languages": ["pt"]
+    },
+    {
+      "id": "stepbible",
+      "category": "Notas & Exegese",
+      "name": "STEP Bible (Tyndale House, Cambridge)",
+      "url": "https://www.stepbible.org/",
+      "coverage": "Software acadêmico gratuito (web e offline para desktop) criado pela Tyndale House em Cambridge: interlinear Hebraico/Grego, léxicos, busca morfológica e comparação de traduções.",
+      "licenseProfile": "Gratuito / código aberto com módulos licenciados pela Tyndale House.",
+      "languages": ["pt", "en", "he", "grc"]
+    },
+    {
+      "id": "net-full-notes",
+      "category": "Notas & Exegese",
+      "name": "NET Bible — Full Notes Edition (60.000+ Notas)",
+      "url": "https://www.stepbible.org/version.jsp?version=NET2full",
+      "coverage": "Mais de 60.000 notas dos tradutores explicando decisões gramaticais, lexicais, histórico-culturais e de crítica textual diretamente a partir do Hebraico e do Grego.",
+      "licenseProfile": "Acesso gratuito online via STEP Bible (direitos da Biblical Studies Press).",
+      "languages": ["en", "he", "grc"]
+    },
+    {
+      "id": "thirdmill-pt",
+      "category": "Cursos & Vídeos",
+      "name": "Thirdmill Nexus — Cursos de Seminário em Português",
+      "url": "https://nexus.thirdmill.org/pt",
+      "coverage": "Mais de 30 cursos completos de seminário reformado gratuitos em português (vídeos, manuscritos e guias de estudo em PDF): Antigo e Novo Testamento, Teologia Bíblica, Teologia Sistemática e Apologética.",
+      "licenseProfile": "Gratuito para estudo pessoal e eclesiástico (Third Millennium Ministries).",
+      "languages": ["pt", "en", "es"]
+    },
+    {
+      "id": "ligonier-sproul",
+      "category": "Cursos & Vídeos",
+      "name": "Ligonier Ministries — Séries de R. C. Sproul (Gratuitas)",
+      "url": "https://learn.ligonier.org/series",
+      "coverage": "Mais de 170 séries em vídeo e áudio (1.400+ aulas e 500+ horas) de R. C. Sproul sobre Escrituras, Teologia Sistemática, História da Igreja, Patrística e Reforma — liberadas gratuitamente para sempre.",
+      "licenseProfile": "Acesso gratuito online (Ligonier Ministries).",
+      "languages": ["en"]
+    },
+    {
+      "id": "biblicaltraining",
+      "category": "Cursos & Vídeos",
+      "name": "BiblicalTraining.org (Aulas Reais de Seminário)",
+      "url": "https://www.biblicaltraining.org/classes",
+      "coverage": "Aulas completas de nível seminário doadas por grandes professores (Bill Mounce, Paul House, Bruce Waltke, Douglas Moo, Craig Blomberg) em Antigo Testamento, Novo Testamento, Teologia e História da Igreja.",
+      "licenseProfile": "Gratuito (financiado por doações; direitos das aulas mantidos pelos autores/organização).",
+      "languages": ["en"]
+    },
+    {
+      "id": "rts-app",
+      "category": "Cursos & Vídeos",
+      "name": "Reformed Theological Seminary (RTS) — Cursos Gratuitos",
+      "url": "https://apps.apple.com/br/app/reformed-theological-seminary/id476373303",
+      "coverage": "Cursos completos em áudio/vídeo ministrados pelo corpo docente do RTS (Antigo e Novo Testamento, Teologia Sistemática, História da Igreja e Hermenêutica Reformada).",
+      "licenseProfile": "Gratuito para estudo pessoal via aplicativo RTS Mobile.",
+      "languages": ["en"]
+    },
+    {
+      "id": "bibleproject-pt",
+      "category": "Cursos & Vídeos",
+      "name": "BibleProject — Português (Vídeos Panorâmicos & Léxico)",
+      "url": "https://www.youtube.com/c/bibleprojectportugues/videos",
+      "coverage": "Mais de 300 vídeos animados gratuitos em português apresentando a estrutura literária de cada um dos 66 livros da Bíblia, estudos de palavras hebraicas/gregas (kavod, ruach, hesed) e temas bíblicos.",
+      "licenseProfile": "Gratuito para assistir e compartilhar (BibleProject).",
+      "languages": ["pt"]
+    },
+    {
+      "id": "fides-reformata",
+      "category": "Periódicos Acadêmicos",
+      "name": "Revista Fides Reformata (CPAJ — Mackenzie)",
+      "url": "https://cpaj.mackenzie.br/fides-reformata",
+      "coverage": "Revista acadêmica semestral e gratuita do Centro Presbiteriano de Pós-Graduação Andrew Jumper com artigos revisados por pares em Exegese do AT/NT, Teologia Histórica, Sistemática e Resenhas (acervo completo em PDF).",
+      "licenseProfile": "Acesso aberto gratuito (CPAJ / Universidade Presbiteriana Mackenzie).",
+      "languages": ["pt"]
     }
   ]
 }

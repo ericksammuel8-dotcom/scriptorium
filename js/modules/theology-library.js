@@ -402,17 +402,20 @@ export async function renderTheologyLibrary(container, ctx) {
     } else {
       panel.innerHTML = `
         <div class="card-subtle" style="margin-bottom:1rem; font-size:0.86rem;">
-          <strong>Política de Licenciamento:</strong> Importar integralmente apenas textos em Domínio Público ou sob licenças abertas compatíveis (CC0, CC BY, CC BY-SA). Registrar sempre edição, tradutor e procedência.
+          <strong>Curadoria de Fontes, Vídeos, Notas &amp; Bibliotecas:</strong> Materiais acadêmicos e confessionais verificados (cursos de seminário gratuitos, comentários modernos online, ferramentas de línguas originais, periódicos e bibliotecas em Domínio Público). Importe integralmente no banco offline apenas obras em Domínio Público ou licenças abertas compatíveis.
         </div>
         <div class="grid-2">
           ${ctx.digitalLibraries.map((lib) => `
             <article class="card">
+              <div style="margin-bottom:0.35rem;">
+                <span class="badge accent">${esc(lib.category || 'Bibliotecas Primárias')}</span>
+              </div>
               <div class="row-between" style="margin-bottom:0.35rem;">
                 <h3>${esc(lib.name)}</h3>
                 <a href="${esc(lib.url)}" target="_blank" rel="noopener noreferrer" class="btn btn-sm">Abrir fonte ↗</a>
               </div>
               <p style="font-size:0.88rem;">${esc(lib.coverage)}</p>
-              <div class="field-hint"><strong>Licenças:</strong> ${esc(lib.licenseProfile)}</div>
+              <div class="field-hint"><strong>Acesso / Licença:</strong> ${esc(lib.licenseProfile)}</div>
               <div class="field-hint" style="margin-top:0.25rem;"><strong>Idiomas:</strong> ${esc((lib.languages || []).join(', '))}</div>
             </article>
           `).join('')}
