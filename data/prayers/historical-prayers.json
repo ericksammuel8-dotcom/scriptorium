@@ -27,6 +27,19 @@
       "themes": ["oração", "santificação"],
       "originalText": "We thank you, our Father, for the life and knowledge which you have revealed through Jesus, your child. To you be glory forever. As this piece of bread was scattered over the hills and then was brought together and made one, so let your Church be brought together from the ends of the earth into your Kingdom. For yours is the glory and the power through Jesus Christ forever.\n\nRemember, Lord, your Church, to save it from all evil and to make it perfect by your love. Make it holy, and gather it together from the four winds into your Kingdom which you have made ready for it. For yours is the power and the glory forever.",
       "translationText": "Damos-Te graças, Pai nosso, pela vida e pelo conhecimento que nos revelaste por meio de Jesus, Teu Servo. A Ti seja a glória para sempre. Assim como este pão partido estava espalhado sobre os montes e, reunido, tornou-se um só, assim também seja reunida a Tua Igreja desde os confins da terra no Teu Reino. Porque Tua é a glória e o poder por meio de Jesus Cristo para sempre.\n\nLembra-Te, Senhor, da Tua Igreja, para livrá-la de todo mal e aperfeiçoá-la no Teu amor; santifica-a e reúne-a dos quatro ventos no Teu Reino que para ela preparaste. Porque Teu é o poder e a glória para sempre."
+    },
+    {
+      "id": "pry_anselm_proslogion",
+      "title": "Oração de Anselmo — Ensina-me a Buscar-Te (Proslogion, Cap. I)",
+      "author": "Anselmo de Cantuária",
+      "era": "1077–1078 (séc. XI)",
+      "tradition": "Espiritualidade Monástica Medieval",
+      "sourceEdition": "Proslogium, Chapter I — Trad. Sidney Norton Deane (CCEL)",
+      "sourceUrl": "https://www.ccel.org/ccel/anselm/basic_works.iii.ii.html",
+      "license": "Domínio Público",
+      "themes": ["oração", "humildade"],
+      "originalText": "Teach me to seek thee, and reveal thyself to me, when I seek thee, for I cannot seek thee, except thou teach me, nor find thee, except thou reveal thyself. Let me seek thee in longing, let me long for thee in seeking; let me find thee in love, and love thee in finding. For I do not seek to understand that I may believe, but I believe in order to understand.",
+      "translationText": "Ensina-me a buscar-Te e revela-Te a mim quando Te busco, pois não posso buscar-Te se Tu não me ensinares, nem encontrar-Te se Tu não Te revelares. Que eu Te busque desejando-Te e Te deseje buscando-Te; que eu Te encontre amando-Te e Te ame encontrando-Te. Pois não busco compreender para crer, mas creio para compreender."
     }
   ]
 }

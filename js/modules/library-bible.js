@@ -118,6 +118,7 @@ export async function renderBookStudy(container, ctx, bookId) {
     const filled = ctx.studySectionsSchema.filter((s) => study.sections?.[s.key]?.trim()).length;
     const pct = Math.round((filled / ctx.studySectionsSchema.length) * 100);
     const socraticPrompts = socraticTutor.buildLocalSocraticPrompts({ reference: book.name });
+    const bookCommentaries = (ctx.biblicalCommentaries || []).filter((c) => c.bookId === book.id);
 
     container.innerHTML = `
       <section class="page-header">
@@ -148,6 +149,9 @@ export async function renderBookStudy(container, ctx, bookId) {
         </button>
         <button type="button" class="tab-btn ${activeTab === 'pericopes' ? 'active' : ''}" data-tab="pericopes">
           Capítulos &amp; Perícopes (${(study.pericopes || []).length})
+        </button>
+        <button type="button" class="tab-btn ${activeTab === 'commentaries' ? 'active' : ''}" data-tab="commentaries">
+          Comentários Clássicos (${bookCommentaries.length})
         </button>
         <button type="button" class="tab-btn ${activeTab === 'socratic' ? 'active' : ''}" data-tab="socratic">
           Roteiro Socrático (Offline)
@@ -280,6 +284,38 @@ export async function renderBookStudy(container, ctx, bookId) {
           render();
         });
       });
+    } else if (activeTab === 'commentaries') {
+      panel.innerHTML = bookCommentaries.length ? `
+        <div class="stack">
+          ${bookCommentaries.map((c) => `
+            <article class="card">
+              <div class="row-between" style="margin-bottom:0.4rem;">
+                <div class="row">
+                  <span class="badge badge-scripture">${esc(c.reference)}</span>
+                  <span class="badge badge-confessional">${esc(c.author)} (${esc(c.era)})</span>
+                </div>
+                <a href="${esc(c.sourceUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-sm">Fonte CCEL ↗</a>
+              </div>
+              <h3>${esc(c.title)}</h3>
+              <div class="field-hint" style="margin-bottom:0.65rem;">${esc(c.edition)} · ${esc(c.license)}</div>
+              <details class="study-section-item" open>
+                <summary><span>Tradução para o Português</span><span class="badge badge-interpretation">Tradução</span></summary>
+                <div class="study-section-body reading-text" style="white-space:pre-wrap;">${esc(c.translationText)}</div>
+              </details>
+              <details class="study-section-item">
+                <summary><span>Texto na Edição em Inglês (Domínio Público)</span><span class="badge badge-scripture">Fonte Primária</span></summary>
+                <div class="study-section-body reading-text" style="white-space:pre-wrap;">${esc(c.originalText)}</div>
+              </details>
+            </article>
+          `).join('')}
+        </div>
+      ` : `
+        <div class="empty-state">
+          <h3>Nenhum comentário clássico embutido para ${esc(book.name)} ainda</h3>
+          <p>Você pode registrar suas fontes na Seção 17 ou importar comentários em Domínio Público pela Biblioteca Teológica.</p>
+          <a href="#/theology" class="btn btn-sm">Abrir Biblioteca &amp; Comentários</a>
+        </div>
+      `;
     } else {
       panel.innerHTML = `
         <div class="card">

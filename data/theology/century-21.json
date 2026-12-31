@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "title": "Teologia e Movimentos do Século XXI",
+  "editorialOrientation": "Análise crítica e historicamente responsável a partir da tradição cristã reformada (Sola Scriptura como norma normans), apresentando cada movimento contemporâneo com honestidade intelectual, sem caricaturas, distinguindo erros doutrinários centrais de eventuais preocupações legítimas mal direcionadas.",
+  "movements": [
+    {
+      "id": "prosperidade",
+      "name": "Teologia da Prosperidade (Confissão Positiva / Word of Faith)",
+      "category": "Neopentecostalismo & Movimentos Carismáticos",
+      "origin": "Raízes no movimento Novo Pensamento (E. W. Kenyon) e no avivamento de cura do pós-guerra (Kenneth Hagin, Oral Roberts), com ampla difusão global e latino-americana no final do séc. XX e séc. XXI.",
+      "coreClaims": [
+        "A fé é tratada como uma força espiritual que ativa leis universais por meio de declarações verbais ('confissão positiva' / 'determinar').",
+        "A expiação de Cristo garantiria automaticamente saúde física plena e prosperidade financeira já nesta vida.",
+        "Ofertas e dízimos são frequentemente enquadrados como 'sementes' contratuais para retorno financeiro garantido."
+      ],
+      "frequentlyCitedTexts": [
+        "Ml 3.10 — 'Trazei todos os dízimos... se eu não vos abrir as janelas do céu'",
+        "3Jo 2 — 'desejo que te vá bem em todas as coisas e que tenhas saúde'",
+        "Is 53.5 — 'pelas suas pisaduras fomos sarados'",
+        "Jo 10.10 — 'vim para que tenham vida e a tenham em abundância'"
+      ],
+      "exegeticalAnalysis": "Ml 3.10 dirige-se à aliança nacional mosaica com Israel (bênçãos agrícolas ligadas à fidelidade pactual em Dt 28), não a um mecanismo automático de enriquecimento individual na Nova Aliança. 3Jo 2 é uma saudação epistolar convencional do século I (equivalente a desejar boa saúde). Is 53.5 (citado em 1Pe 2.24) refere-se primariamente à cura espiritual do pecado; a redenção plena do corpo aguarda a ressurreição (Rm 8.23). Jo 10.10 trata da vida eterna em comunhão com o Bom Pastor, não de acúmulo material.",
+      "reformedAssessment": "Erro grave de centro teológico: inverte a relação Criador-criatura, transformando Deus em meio para desejos humanos e esvaziando a teologia da cruz (Mt 16.24; 2Co 12.7–10; Fp 4.11–13). A Escritura afirma a bondade da criação e a providência generosa de Deus, mas rejeita a equação entre piedade e riqueza material (1Tm 6.5–10; Hb 11.35–38).",
+      "studyReferences": [
+        "1 Timóteo 6.3–10; Filipenses 4.11–13; 2 Coríntios 11–12; Hebreus 11.35–40",
+        "Kate Bowler — Blessed: A History of the American Prosperity Gospel (Oxford University Press, 2013)",
+        "Russell Jones / Augustus Nicodemus — Críticas exegéticas ao neopentecostalismo e à confissão positiva"
+      ]
+    },
+    {
+      "id": "dominio",
+      "name": "Teologia do Domínio & Novo Movimento Apostólico (NAR / 7 Montes)",
+      "category": "Escatologia Política & Neocarismatismo",
+      "origin": "Convergência entre correntes reconstrucionistas (R. J. Rushdoony — em vertente teonômica reformada distinta) e, sobretudo no séc. XXI, a Nova Reforma Apostólica (C. Peter Wagner, Lance Wallnau e o 'Mandato dos Sete Montes': religião, família, educação, governo, mídia, artes e economia).",
+      "coreClaims": [
+        "A Igreja teria o mandato de conquistar e exercer domínio político, cultural e institucional sobre as nações antes do retorno de Cristo.",
+        "Na vertente NAR, afirma-se a restauração contemporânea dos ofícios governamentais de 'apóstolos' e 'profetas' com autoridade extra-bíblica e estratégias de 'batalha espiritual territorial'.",
+        "Confusão frequente entre o Reino de Deus escatológico e projetos de hegemonia político-partidária."
+      ],
+      "frequentlyCitedTexts": [
+        "Gn 1.28 — 'sujeitai-a e dominai'",
+        "Mt 28.18–20 — 'fazei discípulos de todas as nações'",
+        "Is 2.2 — 'o monte da casa do Senhor se estabelecerá no cimo dos montes'"
+      ],
+      "exegeticalAnalysis": "Gn 1.28 é o mandato cultural criacional dado à humanidade como mordomia da criação, não um mandato eclesiástico de tomada do Estado. Em Mt 28.19, 'fazer discípulos de todas as nações' (panta ta ethnē) realiza-se por batismo e ensino do evangelho — meios espirituais, não coerção política (Jo 18.36: 'O meu reino não é deste mundo'). Na eclesiologia do NT, o ofício apostólico fundacional (Ef 2.20; At 1.21–22) é irrepetível.",
+      "reformedAssessment": "É necessário distinguir honestamente o desejo legítimo de vocação cristã fiel na sociedade (sal e luz; graça comum; Kuyper) do triunfalismo político e do autoritarismo pseudo-apostólico. A teologia reformada histórica distingue o reino da graça (Igreja, governada pela Palavra e Espírito) do governo civil (Rm 13), rejeitando a instrumentalização partidária do evangelho e novas revelações apostólicas.",
+      "studyReferences": [
+        "João 18.36; Romanos 13.1–7; Efésios 2.19–22; 2 Coríntios 10.3–5",
+        "Holly Pivec & R. Douglas Geivett — A New Apostolic Reformation? (2014)",
+        "David VanDrunen — Living in God's Two Kingdoms (Crossway, 2010)"
+      ]
+    },
+    {
+      "id": "liberalismo",
+      "name": "Teologia Liberal Contemporânea & Progressismo Teológico",
+      "category": "Teologia Moderna & Pós-Moderna",
+      "origin": "Herdeira do liberalismo clássico do séc. XIX (Schleiermacher, Harnack), atualizada no séc. XXI sob influências pós-modernas, desconstrução histórica e adaptação à ética cultural secular contemporânea.",
+      "coreClaims": [
+        "Relativização da inspiração, inerrância e autoridade normativa final das Escrituras.",
+        "Reinterpretação simbólica ou mitigação de doutrinas históricas centrais (nascimento virginal, expiação substitutiva penal, ressurreição corporal histórica, juízo final).",
+        "Subordinação da ética bíblica e da antropologia cristã às categorias culturais predominantes da contemporaneidade."
+      ],
+      "frequentlyCitedTexts": [
+        "1Jo 4.8 — 'Deus é amor' (isolado da santidade e justiça divinas)",
+        "Gl 3.28 — 'não há judeu nem grego...' (usado para apagar distinções criacionais)",
+        "Mt 7.1 — 'não julgueis'"
+      ],
+      "exegeticalAnalysis": "A Escritura nunca opõe o amor de Deus à Sua santidade e verdade (Êx 34.6–7; Rm 3.25–26). Gl 3.28 afirma igualdade plena de acesso à justificação e adoção em Cristo, sem abolir a ordem criacional (Gn 1–2; Ef 5). Mt 7.1 condena o julgamento hipócrita, enquanto o mesmo capítulo (Mt 7.15–20) exige discernimento doutrinário e moral.",
+      "reformedAssessment": "Como diagnosticou J. Gresham Machen em Christianity and Liberalism (1923), quando se rejeita a autoridade das Escrituras e o caráter histórico-redentor da cruz e ressurreição, o resultado deixa de ser mera variação do cristianismo e torna-se outra religião. Ainda assim, o diálogo exige rigor exegético, humildade e amor ao próximo.",
+      "studyReferences": [
+        "1 Coríntios 15.1–20; 2 Timóteo 3.16–17; Judas 3",
+        "J. Gresham Machen — Christianity and Liberalism (1923, Domínio Público)",
+        "Alisa Childers / Roger Olson (análises descritivas e críticas do cristianismo progressista)"
+      ]
+    },
+    {
+      "id": "libertacao",
+      "name": "Teologia da Libertação & Leituras Político-Ideológicas",
+      "category": "Teologia Política & Contextual",
+      "origin": "Nascida na América Latina nas décadas de 1960–1970 (Gustavo Gutiérrez, Leonardo Boff), desdobrando-se no séc. XXI em teologias contextuais e interseccionais que aplicam categorias socioeconômicas como chave hermenêutica primária.",
+      "coreClaims": [
+        "A 'opção preferencial pelos pobres' e a práxis de libertação socioeconômica como ponto de partida da reflexão teológica.",
+        "Uso frequente de categorias de análise social marxistas ou neomarxistas para interpretar o pecado como primordialmente estrutural.",
+        "Releitura do Êxodo e do ministério de Jesus sob lente prioritariamente sociopolítica."
+      ],
+      "frequentlyCitedTexts": [
+        "Êx 3.7–8 — libertação da escravidão no Egito",
+        "Lc 4.18–19 — 'evangelizar os pobres, proclamar libertação aos cativos'",
+        "Tg 5.1–6 — denúncia contra ricos opressores"
+      ],
+      "exegeticalAnalysis": "A Escritura de fato condena veementemente a opressão, a injustiça econômica e a indiferença diante dos pobres (Am 5; Is 1; Tg 2 e 5). Contudo, no Êxodo a libertação do Egito tem como fim explícito o culto ao Deus santo ('deixa ir o meu povo, para que me sirva', Êx 8.1), e em Lc 4 / Rm 6 a escravidão mais profunda é a do pecado e da morte, resolvida pela cruz substitutiva de Cristo.",
+      "reformedAssessment": "Preocupação legítima com justiça e misericórdia (diaconia bíblica), mas erro hermenêutico grave quando reduz a salvação a emancipação política ou subordina a Escritura a uma ideologia secular. A ortodoxia reformada afirma que a reconciliação vertical com Deus gera frutos reais de justiça e compaixão sem confundir evangelho com programa partidário.",
+      "studyReferences": [
+        "Êxodo 3–15; Lucas 4.16–21; Romanos 6; Tiago 1.27 e 2.14–17",
+        "Ronald Nash — Liberation Theology (1984)",
+        "Tim Keller — Generous Justice (para abordagem reformada da misericórdia bíblica)"
+      ]
+    },
+    {
+      "id": "teismo-aberto",
+      "name": "Teísmo Aberto (Open Theism)",
+      "category": "Teologia Filosófica Contemporânea",
+      "origin": "Articulado a partir da década de 1990 e debatido intensamente no séc. XXI (Clark Pinnock, Gregory Boyd, John Sanders), como tentativa de proteger o livre-arbítrio libertário e responder ao problema do mal.",
+      "coreClaims": [
+        "O futuro de decisões livres humanas ainda não existe como objeto conhecível; logo, Deus não conhece exaustivamente todas as escolhas livres futuras.",
+        "Deus assume riscos reais na história e aprende ou ajusta Seus planos diante das respostas humanas.",
+        "Leitura literalista de textos que falam de Deus 'arrependendo-se' ou 'testando' para saber algo."
+      ],
+      "frequentlyCitedTexts": [
+        "Gn 6.6 — 'então se arrependeu o Senhor de ter feito o homem'",
+        "Gn 22.12 — 'agora sei que temes a Deus'",
+        "Jr 18.7–10 — profecias condicionais"
+      ],
+      "exegeticalAnalysis": "A Escritura afirma explicitamente que Deus declara o fim desde o princípio (Is 46.9–10), conhece todas as nossas palavras antes que cheguem à língua (Sl 139.4) e pré-ordenou a própria crucificação de Cristo por mãos de homens livres e responsáveis (At 2.23; 4.27–28). Textos como Gn 6.6 empregam linguagem antropopática (acomodação divina), claramente equilibrada por Nm 23.19 e 1Sm 15.29 ('Deus não é homem para que se arrependa').",
+      "reformedAssessment": "Ruptura séria com o teísmo cristão clássico (onipotência, onisciência exaustiva, imutabilidade e providência soberana). Ao tentar aliviar o problema do mal reduzindo a soberania divina, retira a garantia segura de que Deus realmente fará todas as coisas cooperarem para o bem (Rm 8.28) e triunfará sobre o mal.",
+      "studyReferences": [
+        "Isaías 46.9–11; Salmo 139.1–16; Atos 2.23 e 4.27–28; Efésios 1.11",
+        "Bruce A. Ware — God's Lesser Glory (Crossway, 2000)",
+        "John Frame — No Other God (P&R, 2001)"
+      ]
+    },
+    {
+      "id": "nova-perspectiva",
+      "name": "Nova Perspectiva sobre Paulo (New Perspective on Paul)",
+      "category": "Exegese Neotestamentária Acadêmica",
+      "origin": "Iniciada por E. P. Sanders (1977) e desenvolvida por James D. G. Dunn e N. T. Wright, com enorme impacto acadêmico e pastoral no séc. XXI.",
+      "coreClaims": [
+        "O judaísmo do Segundo Templo não seria uma religião puramente legalista de 'salvação por obras', mas um 'nomismo pactual' (entra-se pela graça, permanece-se pela obediência).",
+        "'Obras da lei' em Paulo referir-se-iam sobretudo a marcadores de fronteira étnica (circuncisão, sábado, leis alimentares) que excluíam gentios.",
+        "Reavaliação da 'justiça de Deus' como fidelidade pactual de Deus e questionamento da imputação da justiça ativa de Cristo (especialmente em Wright)."
+      ],
+      "frequentlyCitedTexts": [
+        "Rm 3.20–28; Gl 2.15–21; Fp 3.4–9"
+      ],
+      "exegeticalAnalysis": "A pesquisa histórica sobre o judaísmo do Segundo Templo trouxe contribuições úteis sobre o contexto judeu-gentio de Gálatas e Romanos. Porém, o próprio texto paulino (Rm 4.4–5; Gl 3.10–12; Fp 3.9; 2Co 5.21) demonstra que Paulo contrapõe fé não apenas a marcadores étnicos, mas a qualquer desempenho humano diante da lei moral como base de justificação forense diante do tribunal de Deus.",
+      "reformedAssessment": "Exige discernimento acadêmico sóbrio: reconhecer o ganho histórico-contextual sem abrir mão da doutrina bíblica e reformada da justificação forense somente pela fé e da imputação da justiça de Cristo (como exposto por Calvino em Rm 3.21–24).",
+      "studyReferences": [
+        "Romanos 3–4; Gálatas 2–3; 2 Coríntios 5.21; Filipenses 3.8–9",
+        "Guy Prentiss Waters — Justification and the New Perspectives on Paul (P&R, 2004)",
+        "Stephen Westerholm — Perspectives Old and New on Paul (Eerdmans, 2004)"
+      ]
+    },
+    {
+      "id": "desconstrucao",
+      "name": "Desconstrução da Fé & Pós-Evangélicos",
+      "category": "Sociologia Religiosa & Espiritualidade Contemporânea",
+      "origin": "Fenômeno cultural e digital acelerado no séc. XXI, frequentemente desencadeado por escândalos eclesiásticos, abuso espiritual, politização de igrejas ou crises intelectuais não acolhidas pastoralmente.",
+      "coreClaims": [
+        "Desmontagem crítica de crenças herdadas, distinguindo (em alguns casos) tradição cultural evangélica da fé histórica, ou (em outros) evoluindo para agnosticismo/abandono da ortodoxia.",
+        "Desconfiança profunda de instituições eclesiásticas e autoridade doutrinária."
+      ],
+      "frequentlyCitedTexts": [
+        "Sl 73 (crise de fé sincera); Mc 9.24 ('creio, ajuda-me na minha falta de fé'); Jd 22 ('compadecei-vos de alguns que estão na dúvida')"
+      ],
+      "exegeticalAnalysis": "A Escritura nunca silencia dúvidas honestas (Salmos de lamento, Jó, Habacuque, Tomé), mas conduz o questionamento para dentro da presença de Deus e sob a autoridade da revelação (Sl 73.17: 'até que entrei no santuário de Deus'), distinguindo reforma bíblica de demolição autônoma.",
+      "reformedAssessment": "Resposta pastoral e intelectual dupla: (1) reconhecer honestamente pecados institucionais e separar tradições humanas da Palavra (Semper Reformanda); (2) oferecer formação bíblica e teológica profunda — exatamente o propósito do Scriptorium — para que a fé repouse na rocha da Escritura e da Grande Tradição, não em modismos.",
+      "studyReferences": [
+        "Salmo 73; Judas 20–23; 1 Tessalonicenses 5.21",
+        "Gavin Ortlund / Alisa Childers — Análises sobre reforma vs. desconstrução"
+      ]
+    },
+    {
+      "id": "retrieval-reformado",
+      "name": "Ressurgimento Reformado Contemporâneo & Retorno à Grande Tradição (Retrieval)",
+      "category": "Teologia Reformada & Teologia Histórica",
+      "origin": "Movimento consolidado nas primeiras décadas do séc. XXI unindo renovação exegética, redescoberta do escolasticismo reformado (Richard Muller), Patrística (catolicidade reformada) e teologia bíblica redentivo-histórica.",
+      "coreClaims": [
+        "Recuperação do diálogo respeitoso e crítico com os Pais da Igreja, teólogos medievais, reformadores e puritanos sob a norma suprema da Escritura.",
+        "Rejeição tanto do fundamentalismo anti-intelectual quanto do liberalismo revisionista.",
+        "Integração entre exegese rigorosa, teologia sistemática confessional e piedade espiritual profunda."
+      ],
+      "frequentlyCitedTexts": [
+        "Jr 6.16 — 'perguntai pelas veredas antigas'; 2Tm 2.2; Hb 13.7–8; Jd 3"
+      ],
+      "exegeticalAnalysis": "Alinha-se ao padrão bíblico da transmissão fiel da fé apostólica através das gerações (2Tm 1.13–14; 2.2), mantendo sempre a distinção reformada entre a autoridade suprema e infalível da Escritura (norma normans) e a autoridade subordinada e útil da tradição histórica (norma normata).",
+      "reformedAssessment": "Horizonte editorial em sintonia com a missão do Scriptorium e do Coram Deo — sempre vigiando contra o risco do mero intelectualismo sem humildade, oração e vida em igreja local.",
+      "studyReferences": [
+        "Michael Allen & Scott R. Swain — Reformed Catholicity (Baker Academic, 2015)",
+        "Gavin Ortlund — Theological Retrieval for Evangelicals (Crossway, 2019)"
+      ]
+    }
+  ]
+}

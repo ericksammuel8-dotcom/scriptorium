@@ -29,6 +29,9 @@ export async function renderTheologyLibrary(container, ctx) {
         <button type="button" class="tab-btn ${tab === 'catalog' ? 'active' : ''}" data-tab="catalog">
           Catálogo de Obras (${works.length})
         </button>
+        <button type="button" class="tab-btn ${tab === 'commentaries' ? 'active' : ''}" data-tab="commentaries">
+          Comentários Bíblicos (${(ctx.biblicalCommentaries || []).length})
+        </button>
         <button type="button" class="tab-btn ${tab === 'modules' ? 'active' : ''}" data-tab="modules">
           12 Módulos Históricos
         </button>
@@ -71,6 +74,40 @@ export async function renderTheologyLibrary(container, ctx) {
           render();
         });
       });
+    } else if (tab === 'commentaries') {
+      const commentaries = ctx.biblicalCommentaries || [];
+      panel.innerHTML = `
+        <div class="card-subtle" style="margin-bottom:1rem; font-size:0.86rem;">
+          <strong>Comentários Clássicos em Domínio Público:</strong> Cada comentário separa rigorosamente a tradução para o português do texto original em inglês (CCEL) e vincula-se diretamente ao livro bíblico correspondente.
+        </div>
+        <div class="stack">
+          ${commentaries.map((c) => `
+            <article class="card">
+              <div class="row-between" style="margin-bottom:0.4rem;">
+                <div class="row">
+                  <span class="badge badge-scripture">${esc(c.reference)}</span>
+                  <span class="badge badge-confessional">${esc(c.tradition)}</span>
+                  <span class="badge badge-neutral">${esc(c.license)}</span>
+                </div>
+                <a href="#/book/${esc(c.bookId)}" class="btn btn-sm">Estudar ${esc(c.bookName)} →</a>
+              </div>
+              <h3>${esc(c.title)}</h3>
+              <div class="field-hint" style="margin-bottom:0.65rem;">
+                <strong>${esc(c.author)}</strong> · ${esc(c.era)} · ${esc(c.edition)} ·
+                <a href="${esc(c.sourceUrl)}" target="_blank" rel="noopener noreferrer">Fonte original ↗</a>
+              </div>
+              <details class="study-section-item" open>
+                <summary><span>Tradução para o Português</span><span class="badge badge-interpretation">Tradução</span></summary>
+                <div class="study-section-body reading-text" style="white-space:pre-wrap;">${esc(c.translationText)}</div>
+              </details>
+              <details class="study-section-item">
+                <summary><span>Texto na Edição em Inglês (Domínio Público)</span><span class="badge badge-scripture">Fonte Primária</span></summary>
+                <div class="study-section-body reading-text" style="white-space:pre-wrap;">${esc(c.originalText)}</div>
+              </details>
+            </article>
+          `).join('')}
+        </div>
+      `;
     } else if (tab === 'catalog') {
       const filtered = works.filter((w) => selectedModule === 'ALL' || w.traditionModuleId === selectedModule);
       panel.innerHTML = `

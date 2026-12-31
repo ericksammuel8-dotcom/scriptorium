@@ -8,6 +8,7 @@ import { renderNotebook } from './modules/notebook.js';
 import { renderFlashcards } from './modules/flashcards.js';
 import { renderActiveLearning } from './modules/active-learning.js';
 import { renderTheologyLibrary } from './modules/theology-library.js';
+import { renderCentury21 } from './modules/century-21.js';
 import { renderEncyclopedia } from './modules/encyclopedia.js';
 import { renderKnowledgeGraph } from './modules/knowledge-graph.js';
 import { renderSettingsBackup } from './modules/settings-backup.js';
@@ -20,20 +21,23 @@ const ROUTE_TITLES = {
   notebook: 'Caderno Exegético',
   flashcards: 'Revisão Espaçada & Flashcards',
   active: 'Dúvidas, Discursivas, Memória & Diário',
-  theology: 'Biblioteca Teológica Histórica (Coram Deo)',
+  theology: 'Biblioteca Teológica & Comentários Bíblicos',
+  century21: 'Teologia e Movimentos do Século XXI',
   encyclopedia: 'Enciclopédia Espiritual & Orações',
   graph: 'Grafo de Conhecimento',
   settings: 'Backup, Importação & IA'
 };
 
 async function loadStaticCatalogs() {
-  const [booksRes, modRes, themeRes, libRes, primaryRes, prayersRes] = await Promise.all([
+  const [booksRes, modRes, themeRes, libRes, primaryRes, prayersRes, comRes, c21Res] = await Promise.all([
     fetch('./data/bible/books-66.json').then((r) => r.json()),
     fetch('./data/theology/modules-12.json').then((r) => r.json()),
     fetch('./data/encyclopedia/spiritual-themes.json').then((r) => r.json()),
     fetch('./data/sources/digital-libraries.json').then((r) => r.json()),
     fetch('./data/theology/primary-sources.json').then((r) => r.json()),
-    fetch('./data/prayers/historical-prayers.json').then((r) => r.json())
+    fetch('./data/prayers/historical-prayers.json').then((r) => r.json()),
+    fetch('./data/bible/commentaries.json').then((r) => r.json()),
+    fetch('./data/theology/century-21.json').then((r) => r.json())
   ]);
   return {
     books: booksRes.books,
@@ -42,12 +46,14 @@ async function loadStaticCatalogs() {
     spiritualThemes: themeRes.themes,
     digitalLibraries: libRes.libraries,
     primarySources: primaryRes.works || [],
-    historicalPrayers: prayersRes.prayers || []
+    historicalPrayers: prayersRes.prayers || [],
+    biblicalCommentaries: comRes.commentaries || [],
+    century21Movements: c21Res.movements || []
   };
 }
 
 async function seedVerifiedPrimarySources(catalogs) {
-  const alreadySeeded = await getMeta('primarySourcesSeededV1', false);
+  const alreadySeeded = await getMeta('primarySourcesSeededV2', false);
   if (alreadySeeded) return;
 
   for (const work of catalogs.primarySources) {
@@ -86,7 +92,7 @@ async function seedVerifiedPrimarySources(catalogs) {
     }
   }
 
-  await setMeta('primarySourcesSeededV1', true);
+  await setMeta('primarySourcesSeededV2', true);
 }
 
 function applyTheme(theme) {
@@ -192,6 +198,9 @@ async function init() {
           break;
         case 'theology':
           await renderTheologyLibrary(viewEl, ctx);
+          break;
+        case 'century21':
+          await renderCentury21(viewEl, ctx);
           break;
         case 'encyclopedia':
           await renderEncyclopedia(viewEl, ctx);
