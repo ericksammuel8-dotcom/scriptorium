@@ -76,38 +76,75 @@ export async function renderTheologyLibrary(container, ctx) {
       });
     } else if (tab === 'commentaries') {
       const commentaries = ctx.biblicalCommentaries || [];
+      const comBooks = [...new Map(commentaries.map((c) => [c.bookId, c.bookName])).entries()];
+      const comAuthors = [...new Set(commentaries.map((c) => c.author))];
+
       panel.innerHTML = `
         <div class="card-subtle" style="margin-bottom:1rem; font-size:0.86rem;">
-          <strong>Comentários Clássicos em Domínio Público:</strong> Cada comentário separa rigorosamente a tradução para o português do texto original em inglês (CCEL) e vincula-se diretamente ao livro bíblico correspondente.
+          <strong>Comentários Clássicos em Domínio Público (${commentaries.length}):</strong> Cada comentário separa rigorosamente a tradução para o português do texto original em inglês (CCEL / NPNF) e vincula-se diretamente ao livro bíblico correspondente.
         </div>
-        <div class="stack">
-          ${commentaries.map((c) => `
-            <article class="card">
-              <div class="row-between" style="margin-bottom:0.4rem;">
-                <div class="row">
-                  <span class="badge badge-scripture">${esc(c.reference)}</span>
-                  <span class="badge badge-confessional">${esc(c.tradition)}</span>
-                  <span class="badge badge-neutral">${esc(c.license)}</span>
-                </div>
-                <a href="#/book/${esc(c.bookId)}" class="btn btn-sm">Estudar ${esc(c.bookName)} →</a>
-              </div>
-              <h3>${esc(c.title)}</h3>
-              <div class="field-hint" style="margin-bottom:0.65rem;">
-                <strong>${esc(c.author)}</strong> · ${esc(c.era)} · ${esc(c.edition)} ·
-                <a href="${esc(c.sourceUrl)}" target="_blank" rel="noopener noreferrer">Fonte original ↗</a>
-              </div>
-              <details class="study-section-item" open>
-                <summary><span>Tradução para o Português</span><span class="badge badge-interpretation">Tradução</span></summary>
-                <div class="study-section-body reading-text" style="white-space:pre-wrap;">${esc(c.translationText)}</div>
-              </details>
-              <details class="study-section-item">
-                <summary><span>Texto na Edição em Inglês (Domínio Público)</span><span class="badge badge-scripture">Fonte Primária</span></summary>
-                <div class="study-section-body reading-text" style="white-space:pre-wrap;">${esc(c.originalText)}</div>
-              </details>
-            </article>
-          `).join('')}
+        <div class="toolbar">
+          <input id="com-search" type="search" placeholder="Buscar por passagem, autor ou tema (ex.: Rm 3, fé, graça, Verbo)…" />
+          <select id="com-book-filter">
+            <option value="ALL">Todos os livros (${comBooks.length})</option>
+            ${comBooks.map(([id, name]) => `<option value="${esc(id)}">${esc(name)}</option>`).join('')}
+          </select>
+          <select id="com-author-filter">
+            <option value="ALL">Todos os comentaristas (${comAuthors.length})</option>
+            ${comAuthors.map((a) => `<option value="${esc(a)}">${esc(a)}</option>`).join('')}
+          </select>
         </div>
+        <div id="com-list" class="stack"></div>
       `;
+
+      const listEl = panel.querySelector('#com-list');
+      const sEl = panel.querySelector('#com-search');
+      const bEl = panel.querySelector('#com-book-filter');
+      const aEl = panel.querySelector('#com-author-filter');
+
+      function paintCommentaries() {
+        const q = sEl.value.trim().toLowerCase();
+        const bf = bEl.value;
+        const af = aEl.value;
+        const filtered = commentaries.filter((c) => {
+          if (bf !== 'ALL' && c.bookId !== bf) return false;
+          if (af !== 'ALL' && c.author !== af) return false;
+          if (q) {
+            const hay = `${c.title} ${c.reference} ${c.author} ${c.bookName} ${c.translationText}`.toLowerCase();
+            if (!hay.includes(q)) return false;
+          }
+          return true;
+        });
+
+        listEl.innerHTML = filtered.length ? filtered.map((c) => `
+          <article class="card">
+            <div class="row-between" style="margin-bottom:0.4rem;">
+              <div class="row">
+                <span class="badge badge-scripture">${esc(c.reference)}</span>
+                <span class="badge badge-confessional">${esc(c.tradition)}</span>
+                <span class="badge badge-neutral">${esc(c.license)}</span>
+              </div>
+              <a href="#/book/${esc(c.bookId)}" class="btn btn-sm">Estudar ${esc(c.bookName)} →</a>
+            </div>
+            <h3>${esc(c.title)}</h3>
+            <div class="field-hint" style="margin-bottom:0.65rem;">
+              <strong>${esc(c.author)}</strong> · ${esc(c.era)} · ${esc(c.edition)} ·
+              <a href="${esc(c.sourceUrl)}" target="_blank" rel="noopener noreferrer">Fonte original ↗</a>
+            </div>
+            <details class="study-section-item" open>
+              <summary><span>Tradução para o Português</span><span class="badge badge-interpretation">Tradução</span></summary>
+              <div class="study-section-body reading-text" style="white-space:pre-wrap;">${esc(c.translationText)}</div>
+            </details>
+            <details class="study-section-item">
+              <summary><span>Texto na Edição em Inglês (Domínio Público)</span><span class="badge badge-scripture">Fonte Primária</span></summary>
+              <div class="study-section-body reading-text" style="white-space:pre-wrap;">${esc(c.originalText)}</div>
+            </details>
+          </article>
+        `).join('') : `<div class="empty-state"><h3>Nenhum comentário corresponde ao filtro</h3></div>`;
+      }
+
+      [sEl, bEl, aEl].forEach((el) => el.addEventListener('input', paintCommentaries));
+      paintCommentaries();
     } else if (tab === 'catalog') {
       const filtered = works.filter((w) => selectedModule === 'ALL' || w.traditionModuleId === selectedModule);
       panel.innerHTML = `
