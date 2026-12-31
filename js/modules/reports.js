@@ -46,9 +46,10 @@ export async function renderReports(container, ctx) {
     if (st?.status === 'concluido') completedCount++;
     totalFilledSections += filled;
 
-    if (!genreStats[book.genre]) genreStats[book.genre] = { total: 0, started: 0 };
-    genreStats[book.genre].total++;
-    if (isStarted) genreStats[book.genre].started++;
+    const secName = book.section || book.testament || 'Outros';
+    if (!genreStats[secName]) genreStats[secName] = { total: 0, started: 0 };
+    genreStats[secName].total++;
+    if (isStarted) genreStats[secName].started++;
   }
 
   // Estatísticas SM-2

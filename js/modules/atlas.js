@@ -39,7 +39,7 @@ export async function renderAtlas(container, ctx) {
             <p class="page-subtitle" style="margin:0.2rem 0 0; font-size:0.9rem;">${escapeHtml(map.subtitle)}</p>
           </div>
           <div style="border:1px solid var(--border-subtle); border-radius:8px; overflow:hidden; background:var(--bg-subtle);">
-            <svg viewBox="${map.viewBox}" width="100%" height="auto" role="img" aria-label="${escapeHtml(map.title)}" style="display:block;">
+            <svg viewBox="${map.viewBox}" role="img" aria-label="${escapeHtml(map.title)}" style="display:block; width:100%; height:auto;">
               <rect x="0" y="0" width="800" height="460" fill="var(--bg-elevated)" />
               ${(map.waterRegions || []).map((w) => `
                 <path d="${w.path}" fill="var(--accent-soft)" stroke="var(--border-strong)" stroke-width="1" opacity="0.75" />
