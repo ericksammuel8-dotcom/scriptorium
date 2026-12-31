@@ -54,7 +54,7 @@
         <a href="#/theology" class="nav-link" data-route="theology"><span>Biblioteca &amp; Comentários</span></a>
         <a href="#/timeline" class="nav-link" data-route="timeline"><span>Linha do Tempo</span></a>
         <a href="#/century21" class="nav-link" data-route="century21"><span>Teologia do Século XXI</span></a>
-        <a href="#/encyclopedia" class="nav-link" data-route="encyclopedia"><span>Enciclopédia &amp; Orações</span></a>
+        <a href="#/encyclopedia" class="nav-link" data-route="encyclopedia"><span>Formação Espiritual &amp; Deserto</span></a>
         <a href="#/graph" class="nav-link" data-route="graph"><span>Grafo de Conhecimento</span></a>
       </nav>
 
@@ -71,6 +71,10 @@
           <div id="topbar-breadcrumb" class="breadcrumb">Scriptorium / Painel Pessoal</div>
         </div>
         <div class="topbar-actions">
+          <button id="quick-search-open" class="qs-trigger" type="button" title="Busca rápida em todo o Scriptorium (Ctrl+K)">
+            <span>Buscar</span>
+            <span class="qs-kbd">Ctrl K</span>
+          </button>
           <span id="offline-status" class="offline-pill">Local-First · IndexedDB</span>
           <div class="theme-switcher" role="group" aria-label="Modo de leitura">
             <button type="button" class="theme-btn" data-set-theme="light">Claro</button>
@@ -83,6 +87,16 @@
       <main id="app-view" class="page-content" tabindex="-1">
         <p>Carregando Scriptorium…</p>
       </main>
+    </div>
+  </div>
+
+  <div id="quick-search-modal" class="qs-backdrop" role="dialog" aria-modal="true" aria-label="Busca rápida no Scriptorium">
+    <div class="qs-dialog">
+      <div class="qs-input-wrap">
+        <input id="quick-search-input" type="search" placeholder="Buscar livros (ex.: Romanos), Pais do Deserto, Léxico (G5485), temas..." autocomplete="off" />
+        <button id="quick-search-close" type="button" class="btn btn-sm">Esc</button>
+      </div>
+      <div id="quick-search-results" class="qs-results"></div>
     </div>
   </div>
 

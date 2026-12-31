@@ -35,6 +35,16 @@
   --sidebar-width: 268px;
   --content-max: 1080px;
   --reading-max: 72ch;
+
+  /* Aliases semânticos unificados para todos os módulos */
+  --accent-primary: var(--accent);
+  --accent-secondary: var(--gold);
+  --text-primary: var(--ink);
+  --text-secondary: var(--ink-secondary);
+  --text-muted: var(--ink-muted);
+  --border-subtle: var(--border);
+  --bg-surface: var(--bg-elevated);
+  --font-serif: var(--font-display);
 }
 
 [data-theme="dark"] {

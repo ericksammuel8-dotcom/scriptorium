@@ -1,9 +1,37 @@
-// Enciclopédia Temática da Vida Espiritual & Biblioteca de Orações Históricas
+// Formação Espiritual, Pais do Deserto, Enciclopédia Temática & Orações Históricas
 import { dbGetAll, dbPut, dbDelete } from '../core/db.js';
 import { uid, esc, showToast } from '../core/utils.js';
 
+const FORMATION_TRACKS = [
+  {
+    id: 'deserto',
+    label: 'Pais do Deserto & Vigilância do Coração',
+    eyebrow: 'Séc. IV–V · Egito, Síria e Gália',
+    summary: 'O combate interior contra a acédia, a dispersão mental e os pensamentos invasivos; a oração incessante enraizada nos Salmos (Sl 70.1) e a sobriedade do coração.',
+    discernment: 'Perspectiva Reformada: Acolhemos a profundidade psicológica e a disciplina de oração dos Pais do Deserto, rejeitando qualquer tendência semipelagiana de autossuficiência e fundamentando toda mortificação na graça soberana em Cristo.',
+    workIds: ['src_cassian_acedia', 'src_cassian_conferences_prayer']
+  },
+  {
+    id: 'monastica',
+    label: 'Espiritualidade Monástica & Presença de Deus',
+    eyebrow: 'Séc. VI–XVII · Regra, Humildade e Cotidiano',
+    summary: 'Ritmo sustentável de oração, leitura das Escrituras e trabalho (ora et labora), humildade intelectual diante do estudo e prática contínua da presença de Deus nas tarefas ordinárias.',
+    discernment: 'Perspectiva Reformada: A vida monástica histórica lembra a importância de regra de vida, silêncio e humildade, enquanto a Reforma resgata que toda vocação secular legítima é lugar santo de serviço Coram Deo.',
+    workIds: ['src_benedict_rule_prologue', 'src_anselm_proslogion_1', 'src_kempis_imitation_1', 'src_lawrence_presence_letters']
+  },
+  {
+    id: 'puritana',
+    label: 'Piedade Reformada & Puritanismo',
+    eyebrow: 'Séc. XVI–XVIII · Genebra, Inglaterra e Nova Inglaterra',
+    summary: 'União inseparável entre exegese rigorosa e piedade ardente: conhecimento de Deus e de si mesmo, mortificação diária do pecado residente, meditação celestial e discernimento das santas afeições.',
+    discernment: 'Perspectiva Reformada: Mostra o equilíbrio maduro entre doutrina sólida (cabeça), afeições ordenadas pela Palavra (coração) e obediência concreta (mãos).',
+    workIds: ['src_calvin_institutes_1_1', 'src_owen_mortification_1', 'src_baxter_saints_rest_meditation', 'src_edwards_affections_1']
+  }
+];
+
 export async function renderEncyclopedia(container, ctx) {
-  let tab = 'themes'; // 'themes' | 'prayers'
+  let tab = 'formation'; // 'formation' | 'themes' | 'prayers'
+  let activeTrackId = FORMATION_TRACKS[0].id;
   let activeThemeId = ctx.spiritualThemes[0]?.id || 'oracao';
 
   async function render() {
@@ -14,24 +42,32 @@ export async function renderEncyclopedia(container, ctx) {
       dbGetAll('theologicalWorks')
     ]);
 
+    const worksMap = new Map(works.map((w) => [w.id, w]));
+
     container.innerHTML = `
       <section class="page-header">
         <div>
-          <div class="page-eyebrow">Vida Espiritual Histórica · Acervo Coram Deo</div>
-          <h1>Enciclopédia Espiritual &amp; Orações Históricas</h1>
+          <div class="page-eyebrow">Formação Espiritual Histórica · Acervo Coram Deo</div>
+          <h1>Formação Espiritual, Pais do Deserto &amp; Orações</h1>
           <p class="page-lead">
-            Navegue pelos grandes temas da vida espiritual — cruzando Escritura, autores históricos, obras primárias e diário pessoal —
-            e preserve orações históricas com fonte e edição.
+            Trilhas guiadas com fontes primárias bilíngues (Pais do Deserto, Espiritualidade Monástica e Puritanismo),
+            enciclopédia temática da vida espiritual e biblioteca de orações históricas.
           </p>
+        </div>
+        <div class="row">
+          <a href="#/active" class="btn btn-primary btn-sm">Abrir Diário Espiritual</a>
         </div>
       </section>
 
       <div class="tabs">
+        <button type="button" class="tab-btn ${tab === 'formation' ? 'active' : ''}" data-tab="formation">
+          Formação Espiritual &amp; Pais do Deserto
+        </button>
         <button type="button" class="tab-btn ${tab === 'themes' ? 'active' : ''}" data-tab="themes">
           Enciclopédia Temática (${ctx.spiritualThemes.length} temas)
         </button>
         <button type="button" class="tab-btn ${tab === 'prayers' ? 'active' : ''}" data-tab="prayers">
-          Biblioteca de Orações Históricas (${prayers.length})
+          Orações Históricas (${prayers.length})
         </button>
       </div>
 
@@ -40,7 +76,76 @@ export async function renderEncyclopedia(container, ctx) {
 
     const panel = container.querySelector('#enc-panel');
 
-    if (tab === 'themes') {
+    if (tab === 'formation') {
+      const track = FORMATION_TRACKS.find((t) => t.id === activeTrackId) || FORMATION_TRACKS[0];
+      const trackWorks = track.workIds.map((id) => worksMap.get(id)).filter(Boolean);
+
+      panel.innerHTML = `
+        <div class="row" style="margin-bottom:1.25rem; flex-wrap:wrap; gap:0.5rem;">
+          ${FORMATION_TRACKS.map((tr) => `
+            <button type="button" class="btn btn-sm ${tr.id === track.id ? 'btn-primary' : ''} track-chip-btn" data-track="${esc(tr.id)}">
+              ${esc(tr.label)}
+            </button>
+          `).join('')}
+        </div>
+
+        <article class="card" style="margin-bottom:1.25rem; border-left:3px solid var(--accent);">
+          <div class="page-eyebrow" style="margin-bottom:0.25rem;">${esc(track.eyebrow)}</div>
+          <h2 style="margin:0 0 0.5rem;">${esc(track.label)}</h2>
+          <p class="reading-text" style="margin:0 0 0.75rem;">${esc(track.summary)}</p>
+          <div class="card-subtle" style="font-size:0.86rem;">
+            <strong>${esc(track.discernment.split(':')[0])}:</strong>${esc(track.discernment.slice(track.discernment.indexOf(':') + 1))}
+          </div>
+        </article>
+
+        <div class="stack">
+          ${trackWorks.map((w) => `
+            <article class="card">
+              <div class="card-header">
+                <div>
+                  <div class="row" style="gap:0.4rem; margin-bottom:0.35rem; flex-wrap:wrap;">
+                    <span class="badge badge-confessional">${esc(w.author)}</span>
+                    <span class="badge badge-neutral">${esc(w.era || '')}</span>
+                    <span class="badge badge-scripture">${esc(w.licenseType || 'Domínio Público')}</span>
+                  </div>
+                  <h3 style="margin:0; font-size:1.18rem;">${esc(w.title)}</h3>
+                </div>
+                ${w.sourceUrl ? `<a href="${esc(w.sourceUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-sm">Fonte CCEL ↗</a>` : ''}
+              </div>
+
+              <div class="reading-text" style="white-space:pre-line; margin-bottom:0.85rem;">${esc(w.translationText || w.originalText || '')}</div>
+
+              ${w.originalText && w.translationText ? `
+                <details class="study-section-item" style="margin-bottom:0.75rem;">
+                  <summary><span>Ver texto de referência em inglês (Domínio Público — ${esc(w.edition || 'CCEL')})</span></summary>
+                  <div class="study-section-body reading-text" style="white-space:pre-line;">${esc(w.originalText)}</div>
+                </details>
+              ` : ''}
+
+              ${w.commentary ? `
+                <div class="card-subtle" style="font-size:0.85rem; margin-bottom:0.75rem;">
+                  ${esc(w.commentary)}
+                </div>
+              ` : ''}
+
+              <div class="row-between" style="flex-wrap:wrap; gap:0.5rem;">
+                <div class="row" style="gap:0.35rem; flex-wrap:wrap;">
+                  ${(w.biblicalRefs || []).map((r) => `<span class="badge badge-neutral">${esc(r)}</span>`).join('')}
+                </div>
+                <a href="#/active" class="btn btn-sm">Anotar aplicação no Diário →</a>
+              </div>
+            </article>
+          `).join('')}
+        </div>
+      `;
+
+      panel.querySelectorAll('.track-chip-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          activeTrackId = btn.dataset.track;
+          render();
+        });
+      });
+    } else if (tab === 'themes') {
       const theme = ctx.spiritualThemes.find((t) => t.id === activeThemeId) || ctx.spiritualThemes[0];
       const tName = theme.name.toLowerCase();
       const relatedNotes = notes.filter((n) =>
@@ -54,7 +159,7 @@ export async function renderEncyclopedia(container, ctx) {
       );
 
       panel.innerHTML = `
-        <div class="row" style="margin-bottom:1.25rem;">
+        <div class="row" style="margin-bottom:1.25rem; flex-wrap:wrap; gap:0.45rem;">
           ${ctx.spiritualThemes.map((t) => `
             <button type="button" class="btn btn-sm ${t.id === theme.id ? 'btn-primary' : ''} theme-chip-btn" data-tid="${esc(t.id)}">
               ${esc(t.name)}
@@ -145,7 +250,7 @@ export async function renderEncyclopedia(container, ctx) {
                 ` : `
                   <div class="editorial-quote" style="white-space:pre-wrap; margin-bottom:0.65rem;">${esc(p.originalText)}</div>
                 `}
-                <button type="button" class="btn btn-sm btn-danger del-prayer-btn">Excluir</button>
+                <button type="button" class="btn btn-sm btn-danger del-prayer-btn" style="margin-top:0.5rem;">Excluir</button>
               </article>
             `).join('') : `<div class="empty-state"><h3>Nenhuma oração histórica catalogada</h3><p>Preserve orações reais da tradição cristã com autoria, fonte e licença.</p></div>`}
           </div>
@@ -163,7 +268,7 @@ export async function renderEncyclopedia(container, ctx) {
           license: panel.querySelector('#p-lic').value.trim(),
           originalText: panel.querySelector('#p-text').value.trim()
         });
-        showToast('Oração histórica catalogada.');
+        showToast('Oração histórica salva na biblioteca.');
         render();
       });
 

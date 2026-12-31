@@ -40,6 +40,32 @@
       "themes": ["oração", "humildade"],
       "originalText": "Teach me to seek thee, and reveal thyself to me, when I seek thee, for I cannot seek thee, except thou teach me, nor find thee, except thou reveal thyself. Let me seek thee in longing, let me long for thee in seeking; let me find thee in love, and love thee in finding. For I do not seek to understand that I may believe, but I believe in order to understand.",
       "translationText": "Ensina-me a buscar-Te e revela-Te a mim quando Te busco, pois não posso buscar-Te se Tu não me ensinares, nem encontrar-Te se Tu não Te revelares. Que eu Te busque desejando-Te e Te deseje buscando-Te; que eu Te encontre amando-Te e Te ame encontrando-Te. Pois não busco compreender para crer, mas creio para compreender."
+    },
+    {
+      "id": "pry_cassian_psalm70",
+      "title": "Fórmula de Oração Incessante dos Pais do Deserto (Salmo 70.1 — Conferência X.10)",
+      "author": "João Cassiano / Pais do Deserto",
+      "era": "c. 426 d.C. (séc. V)",
+      "tradition": "Pais e Mães do Deserto",
+      "sourceEdition": "The Conferences of John Cassian, Conference X, Ch. X — NPNF2-11 (CCEL)",
+      "sourceUrl": "https://www.ccel.org/ccel/cassian/conferences.ii.xi.x.html",
+      "license": "Domínio Público",
+      "themes": ["oração", "tentação", "acédia", "humildade"],
+      "originalText": "O God, make speed to save me: O Lord, make haste to help me. (Psalm 70:1)\n\n— Write this on the threshold and door of your mouth, place it on the walls of your house and in the recesses of your heart, so that when you fall on your knees in prayer this may be your chant as you kneel, and when you rise up from it to go forth to all the necessary business of life it may be your constant prayer as you stand.",
+      "translationText": "Ó Deus, apressa-Te em livrar-me; ó Senhor, apressa-Te em ajudar-me. (Salmo 70.1)\n\n— Escreve isto no limiar e na porta dos teus lábios, grava-o no íntimo do teu coração, para que, ao dobrares os joelhos em oração, seja este o teu clamor, e ao levantares para todos os deveres necessários da vida, permaneça como tua oração constante."
+    },
+    {
+      "id": "pry_baxter_saints_rest",
+      "title": "Oração por Anseio Celestial e Presença de Deus (The Saints' Everlasting Rest)",
+      "author": "Richard Baxter",
+      "era": "1650 (séc. XVII)",
+      "tradition": "Puritanismo",
+      "sourceEdition": "The Saints' Everlasting Rest, Part III, Ch. XVI (CCEL)",
+      "sourceUrl": "https://ccel.org/ccel/baxter/saints_rest/saints_rest.iii.XVI.html",
+      "license": "Domínio Público",
+      "themes": ["oração", "afeições", "sofrimento", "santificação"],
+      "originalText": "Dispel, therefore, the clouds that hide thy love from me, or remove the scales that hinder mine eyes from beholding thee; for the beams that stream from thy face, and the foretastes of thy great salvation, and nothing else, can make a soul unfeignedly say, 'Now let thy servant depart in peace!' ... Lord, thou hast reserved my perfect joys for heaven; therefore, help me to desire till I may possess, and let me long when I cannot, as I would, rejoice.",
+      "translationText": "Dissipa, portanto, as nuvens que ocultam de mim o Teu amor, e remove as escamas que impedem os meus olhos de contemplar-Te; pois os raios que procedem da Tua face e as primícias da Tua grande salvação — e nada mais — podem fazer uma alma dizer sem fingimento: 'Agora despedes em paz o Teu servo!' ... Senhor, reservaste as minhas alegrias perfeitas para o céu; ajuda-me, pois, a desejar até que eu possa possuir, e concede-me anelar quando ainda não consigo regozijar-me como quisera."
     }
   ]
 }

@@ -71,7 +71,7 @@ async function loadStaticCatalogs() {
 }
 
 async function seedVerifiedPrimarySources(catalogs) {
-  const alreadySeeded = await getMeta('primarySourcesSeededV2', false);
+  const alreadySeeded = await getMeta('primarySourcesSeededV3', false);
   if (alreadySeeded) return;
 
   for (const work of catalogs.primarySources) {
@@ -110,7 +110,7 @@ async function seedVerifiedPrimarySources(catalogs) {
     }
   }
 
-  await setMeta('primarySourcesSeededV2', true);
+  await setMeta('primarySourcesSeededV3', true);
 }
 
 async function seedJanuary2027Starter() {
@@ -292,11 +292,129 @@ async function init() {
 
   window.addEventListener('hashchange', route);
   await route();
+  setupQuickSearch(catalogs);
 
   // Registro do Service Worker PWA
   if ('serviceWorker' in navigator && window.location.protocol.startsWith('http')) {
     navigator.serviceWorker.register('./sw.js').catch(() => {});
   }
+}
+
+function setupQuickSearch(catalogs) {
+  const modal = document.getElementById('quick-search-modal');
+  const openBtn = document.getElementById('quick-search-open');
+  const closeBtn = document.getElementById('quick-search-close');
+  const input = document.getElementById('quick-search-input');
+  const resultsEl = document.getElementById('quick-search-results');
+  if (!modal || !input || !resultsEl) return;
+
+  const escStr = (s = '') => String(s)
+    .replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;')
+    .replaceAll('"', '&quot;');
+
+  const index = [
+    ...(catalogs.books || []).map((b) => ({
+      title: `${b.name} — Ler na Bíblia Offline`,
+      sub: `${b.section} · ${b.chapters} capítulos (BLIVRE)`,
+      badge: 'Bíblia',
+      href: `#/reader/${b.id}/1`,
+      hay: `${b.name} ${b.abbr} ${b.section} biblia ler`.toLowerCase()
+    })),
+    ...(catalogs.books || []).map((b) => ({
+      title: `${b.name} — Estudo Profundo (20 Seções)`,
+      sub: `${b.testament} · ${b.section}`,
+      badge: 'Estudo',
+      href: `#/book/${b.id}`,
+      hay: `${b.name} ${b.abbr} ${b.section} estudo`.toLowerCase()
+    })),
+    ...(catalogs.primarySources || []).map((w) => ({
+      title: w.title,
+      sub: `${w.author} · ${w.era}`,
+      badge: 'Fonte Primária',
+      href: '#/encyclopedia',
+      hay: `${w.title} ${w.author} ${(w.themes || []).join(' ')} deserto espiritualidade`.toLowerCase()
+    })),
+    ...(catalogs.biblicalCommentaries || []).map((c) => ({
+      title: `${c.reference} — ${c.author}`,
+      sub: c.title,
+      badge: 'Comentário',
+      href: `#/reader/${c.bookId}/1`,
+      hay: `${c.bookName} ${c.reference} ${c.author} ${c.title}`.toLowerCase()
+    })),
+    ...(catalogs.lexicon?.entries || []).map((l) => ({
+      title: `${l.lemma} (${l.transliteration}) — ${l.strong}`,
+      sub: l.gloss,
+      badge: 'Léxico',
+      href: '#/lexicon',
+      hay: `${l.strong} ${l.lemma} ${l.transliteration} ${l.gloss} ${l.language}`.toLowerCase()
+    })),
+    ...(catalogs.spiritualThemes || []).map((t) => ({
+      title: `Tema Espiritual: ${t.name}`,
+      sub: t.latinOrGreek,
+      badge: 'Espiritualidade',
+      href: '#/encyclopedia',
+      hay: `${t.name} ${t.latinOrGreek} ${t.focus}`.toLowerCase()
+    }))
+  ];
+
+  const renderResults = (q) => {
+    const term = q.trim().toLowerCase();
+    const matches = term
+      ? index.filter((item) => item.hay.includes(term)).slice(0, 14)
+      : [
+          { title: 'Romanos 1 — Ler Bíblia + Calvino lado a lado', sub: 'Roteiro de Janeiro 2027', badge: 'Início Rápido', href: '#/reader/rom/1' },
+          { title: 'Formação Espiritual & Pais do Deserto', sub: 'Cassiano, Bento, Kempis, Irmão Lourenço, Owen, Baxter', badge: 'Coram Deo', href: '#/encyclopedia' },
+          { title: 'Léxico Hebraico & Grego (Strong)', sub: '24 verbetes verificados + termos pessoais', badge: 'Léxico', href: '#/lexicon' },
+          { title: 'Atlas Bíblico Interativo (SVG)', sub: 'Oriente Próximo, Palestina do 1º séc. e Viagens de Paulo', badge: 'Atlas', href: '#/atlas' },
+          { title: 'Linha do Tempo Histórica e Intelectual', sub: 'Da Criação aos Concílios, Reforma e Século XXI', badge: 'História', href: '#/timeline' },
+          { title: 'Relatórios Analíticos de Aprendizado', sub: 'Cobertura dos 66 livros, SM-2 e exportação Markdown', badge: 'Métricas', href: '#/reports' }
+        ];
+
+    if (!matches.length) {
+      resultsEl.innerHTML = `<div class="empty-state" style="padding:1.25rem;"><p>Nenhum resultado para "${escStr(q)}".</p></div>`;
+      return;
+    }
+
+    resultsEl.innerHTML = matches.map((m) => `
+      <a href="${escStr(m.href)}" class="qs-item">
+        <div>
+          <div class="qs-item-title">${escStr(m.title)}</div>
+          <div class="qs-item-sub">${escStr(m.sub)}</div>
+        </div>
+        <span class="badge badge-neutral">${escStr(m.badge)}</span>
+      </a>
+    `).join('');
+
+    resultsEl.querySelectorAll('.qs-item').forEach((a) => {
+      a.addEventListener('click', closeModal);
+    });
+  };
+
+  const openModal = () => {
+    modal.classList.add('open');
+    input.value = '';
+    renderResults('');
+    setTimeout(() => input.focus(), 20);
+  };
+
+  const closeModal = () => {
+    modal.classList.remove('open');
+  };
+
+  if (openBtn) openBtn.addEventListener('click', openModal);
+  if (closeBtn) closeBtn.addEventListener('click', closeModal);
+  modal.addEventListener('click', (e) => { if (e.target === modal) closeModal(); });
+  input.addEventListener('input', (e) => renderResults(e.target.value));
+
+  document.addEventListener('keydown', (e) => {
+    if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
+      e.preventDefault();
+      if (modal.classList.contains('open')) closeModal();
+      else openModal();
+    } else if (e.key === 'Escape' && modal.classList.contains('open')) {
+      closeModal();
+    }
+  });
 }
 
 init();
