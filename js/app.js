@@ -153,7 +153,7 @@ async function seedJanuary2027Starter() {
 }
 
 async function seedStarterStudyContent(catalogs) {
-  const already = await getMeta('starterStudyContentSeededV1', false);
+  const already = await getMeta('starterStudyContentSeededV2', false);
   if (already) return;
 
   // 1. Semear apenas o livro de foco de Janeiro 2027 (Romanos) no IndexedDB pessoal;
@@ -224,7 +224,7 @@ async function seedStarterStudyContent(catalogs) {
     }
   }
 
-  await setMeta('starterStudyContentSeededV1', true);
+  await setMeta('starterStudyContentSeededV2', true);
 }
 
 function applyTheme(theme) {

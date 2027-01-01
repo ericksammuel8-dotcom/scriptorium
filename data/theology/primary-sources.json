@@ -9,8 +9,19 @@
       "era": "séc. I – início séc. II",
       "traditionModuleId": "patristica",
       "genre": "Manual catequético e litúrgico primitivo",
-      "themes": ["oração", "humildade", "pecado", "santificação"],
-      "biblicalRefs": ["Mt 5–7", "Mt 22.37–39", "Mt 28.19", "Ml 1.11", "1Co 16.22"],
+      "themes": [
+        "oração",
+        "humildade",
+        "pecado",
+        "santificação"
+      ],
+      "biblicalRefs": [
+        "Mt 5–7",
+        "Mt 22.37–39",
+        "Mt 28.19",
+        "Ml 1.11",
+        "1Co 16.22"
+      ],
       "language": "Grego (original) / Inglês (CCEL) / Português (Tradução Scriptorium)",
       "edition": "Cyril C. Richardson, Early Christian Fathers (CCEL)",
       "location": "Acervo digital interno (data/theology/primary-sources.json)",
@@ -30,8 +41,19 @@
       "era": "397–400 d.C. (séc. IV)",
       "traditionModuleId": "patristica",
       "genre": "Autobiografia teológica e oração",
-      "themes": ["oração", "humildade", "orgulho", "afeições"],
-      "biblicalRefs": ["Sl 48.1", "Sl 145.3", "Sl 147.5", "Tg 4.6", "Rm 10.14"],
+      "themes": [
+        "oração",
+        "humildade",
+        "orgulho",
+        "afeições"
+      ],
+      "biblicalRefs": [
+        "Sl 48.1",
+        "Sl 145.3",
+        "Sl 147.5",
+        "Tg 4.6",
+        "Rm 10.14"
+      ],
       "language": "Latim (original) / Inglês (E. B. Pusey, CCEL) / Português (Tradução Scriptorium)",
       "edition": "Tradução inglesa de Edward Bouverie Pusey (1838), CCEL",
       "location": "Acervo digital interno (data/theology/primary-sources.json)",
@@ -51,8 +73,19 @@
       "era": "c. 420 d.C. (séc. V)",
       "traditionModuleId": "deserto",
       "genre": "Tratado ascético / Espiritualidade do Deserto",
-      "themes": ["acédia", "tentação", "oração", "contentamento"],
-      "biblicalRefs": ["Sl 91.6", "Sl 119.28", "1Ts 4.11", "2Ts 3.6–12", "2Tm 2.4"],
+      "themes": [
+        "acédia",
+        "tentação",
+        "oração",
+        "contentamento"
+      ],
+      "biblicalRefs": [
+        "Sl 91.6",
+        "Sl 119.28",
+        "1Ts 4.11",
+        "2Ts 3.6–12",
+        "2Tm 2.4"
+      ],
       "language": "Latim (original) / Inglês (C. S. Gibson, NPNF2-11, 1894) / Português (Tradução Scriptorium)",
       "edition": "Nicene and Post-Nicene Fathers, Second Series, Vol. 11 (Philip Schaff & Henry Wace, 1894)",
       "location": "Acervo digital interno (data/theology/primary-sources.json)",
@@ -72,8 +105,20 @@
       "era": "1559 (séc. XVI)",
       "traditionModuleId": "reforma",
       "genre": "Teologia sistemática e pastoral da Reforma",
-      "themes": ["humildade", "orgulho", "pecado", "santificação"],
-      "biblicalRefs": ["Is 6.5", "Gn 18.27", "Jz 13.22", "Jó 9.4", "Is 24.23", "Jo 4.10"],
+      "themes": [
+        "humildade",
+        "orgulho",
+        "pecado",
+        "santificação"
+      ],
+      "biblicalRefs": [
+        "Is 6.5",
+        "Gn 18.27",
+        "Jz 13.22",
+        "Jó 9.4",
+        "Is 24.23",
+        "Jo 4.10"
+      ],
       "language": "Latim (1559) / Inglês (Henry Beveridge, 1845, CCEL) / Português (Tradução Scriptorium)",
       "edition": "Tradução inglesa de Henry Beveridge (1845), CCEL",
       "location": "Acervo digital interno (data/theology/primary-sources.json)",
@@ -93,8 +138,19 @@
       "era": "1563 (séc. XVI)",
       "traditionModuleId": "reforma",
       "genre": "Documento confessional / Catecismo reformado",
-      "themes": ["contentamento", "sofrimento", "santificação", "pecado"],
-      "biblicalRefs": ["Rm 14.7–8", "1Co 6.19–20", "Rm 8.28", "Hb 11.1", "Ef 2.8–9"],
+      "themes": [
+        "contentamento",
+        "sofrimento",
+        "santificação",
+        "pecado"
+      ],
+      "biblicalRefs": [
+        "Rm 14.7–8",
+        "1Co 6.19–20",
+        "Rm 8.28",
+        "Hb 11.1",
+        "Ef 2.8–9"
+      ],
       "language": "Alemão (1563) / Inglês (CCEL) / Português (Tradução Scriptorium)",
       "edition": "Tradução inglesa histórica em Domínio Público (CCEL)",
       "location": "Acervo digital interno (data/theology/primary-sources.json)",
@@ -114,8 +170,18 @@
       "era": "1647 (séc. XVII)",
       "traditionModuleId": "teologia-reformada",
       "genre": "Documento confessional / Catecismo reformado",
-      "themes": ["oração", "santificação", "pecado"],
-      "biblicalRefs": ["1Co 10.31", "Sl 73.25–26", "2Tm 3.16", "Jo 4.24", "Fp 4.6"],
+      "themes": [
+        "oração",
+        "santificação",
+        "pecado"
+      ],
+      "biblicalRefs": [
+        "1Co 10.31",
+        "Sl 73.25–26",
+        "2Tm 3.16",
+        "Jo 4.24",
+        "Fp 4.6"
+      ],
       "language": "Inglês (1647, CCEL) / Português (Tradução Scriptorium)",
       "edition": "Westminster Shorter Catechism (1647), CCEL",
       "location": "Acervo digital interno (data/theology/primary-sources.json)",
@@ -135,8 +201,19 @@
       "era": "1656 (séc. XVII)",
       "traditionModuleId": "puritanismo",
       "genre": "Teologia pastoral e experiencial puritana",
-      "themes": ["pecado", "tentação", "santificação"],
-      "biblicalRefs": ["Rm 8.13", "Cl 3.5", "1Co 9.27", "Gl 5.17", "Hb 3.13", "Rm 7.23–24"],
+      "themes": [
+        "pecado",
+        "tentação",
+        "santificação"
+      ],
+      "biblicalRefs": [
+        "Rm 8.13",
+        "Cl 3.5",
+        "1Co 9.27",
+        "Gl 5.17",
+        "Hb 3.13",
+        "Rm 7.23–24"
+      ],
       "language": "Inglês (1656, CCEL) / Português (Tradução Scriptorium)",
       "edition": "Of the Mortification of Sin in Believers (1656), CCEL",
       "location": "Acervo digital interno (data/theology/primary-sources.json)",
@@ -156,8 +233,19 @@
       "era": "1746 (séc. XVIII)",
       "traditionModuleId": "teologia-reformada",
       "genre": "Teologia pastoral, filosofia da mente e discernimento espiritual",
-      "themes": ["afeições", "sofrimento", "santificação", "oração"],
-      "biblicalRefs": ["1Pe 1.8", "Dt 6.4–6", "Mt 22.37–40", "Rm 12.11", "2Tm 3.5"],
+      "themes": [
+        "afeições",
+        "sofrimento",
+        "santificação",
+        "oração"
+      ],
+      "biblicalRefs": [
+        "1Pe 1.8",
+        "Dt 6.4–6",
+        "Mt 22.37–40",
+        "Rm 12.11",
+        "2Tm 3.5"
+      ],
       "language": "Inglês (1746, CCEL) / Português (Tradução Scriptorium)",
       "edition": "A Treatise Concerning Religious Affections (1746), CCEL",
       "location": "Acervo digital interno (data/theology/primary-sources.json)",
@@ -177,8 +265,17 @@
       "era": "1077–1078 (séc. XI)",
       "traditionModuleId": "monastica",
       "genre": "Meditação monástica, teologia filosófica e oração",
-      "themes": ["oração", "humildade", "pecado", "afeições"],
-      "biblicalRefs": ["Sl 38.4", "Sl 27.8", "Is 7.9 (LXX)"],
+      "themes": [
+        "oração",
+        "humildade",
+        "pecado",
+        "afeições"
+      ],
+      "biblicalRefs": [
+        "Sl 38.4",
+        "Sl 27.8",
+        "Is 7.9 (LXX)"
+      ],
       "language": "Latim (original) / Inglês (Sidney N. Deane, CCEL) / Português (Tradução Scriptorium)",
       "edition": "St. Anselm: Proslogium — Trad. Sidney Norton Deane (1903/1926), CCEL",
       "location": "Acervo digital interno (data/theology/primary-sources.json)",
@@ -198,8 +295,18 @@
       "era": "1520 (séc. XVI)",
       "traditionModuleId": "reforma",
       "genre": "Tratado da Reforma Protestante",
-      "themes": ["santificação", "humildade", "pecado"],
-      "biblicalRefs": ["1Co 9.19", "Rm 13.8", "Rm 1.17", "Jo 8.36", "Gl 5.17"],
+      "themes": [
+        "santificação",
+        "humildade",
+        "pecado"
+      ],
+      "biblicalRefs": [
+        "1Co 9.19",
+        "Rm 13.8",
+        "Rm 1.17",
+        "Jo 8.36",
+        "Gl 5.17"
+      ],
       "language": "Latim / Alemão (1520) / Inglês (Wace & Buchheim, CCEL) / Português (Tradução Scriptorium)",
       "edition": "Concerning Christian Liberty — First Principles of the Reformation (CCEL)",
       "location": "Acervo digital interno (data/theology/primary-sources.json)",
@@ -219,8 +326,17 @@
       "era": "1670 (séc. XVII)",
       "traditionModuleId": "filosofia-literatura",
       "genre": "Apologética filosófica e literatura cristã",
-      "themes": ["afeições", "humildade", "sofrimento", "orgulho"],
-      "biblicalRefs": ["Sl 119.36", "Lm 3.1", "Rm 10.17"],
+      "themes": [
+        "afeições",
+        "humildade",
+        "sofrimento",
+        "orgulho"
+      ],
+      "biblicalRefs": [
+        "Sl 119.36",
+        "Lm 3.1",
+        "Rm 10.17"
+      ],
       "language": "Francês (1670) / Inglês (W. F. Trotter, CCEL) / Português (Tradução Scriptorium)",
       "edition": "Blaise Pascal: Pensées — Trad. W. F. Trotter (CCEL)",
       "location": "Acervo digital interno (data/theology/primary-sources.json)",
@@ -240,8 +356,18 @@
       "era": "c. 426 d.C. (séc. V)",
       "traditionModuleId": "deserto",
       "genre": "Espiritualidade do Deserto / Teologia da Oração",
-      "themes": ["oração", "tentação", "humildade", "acédia"],
-      "biblicalRefs": ["Sl 70.1", "1Ts 5.17", "1Tm 2.8", "Dt 6.7"],
+      "themes": [
+        "oração",
+        "tentação",
+        "humildade",
+        "acédia"
+      ],
+      "biblicalRefs": [
+        "Sl 70.1",
+        "1Ts 5.17",
+        "1Tm 2.8",
+        "Dt 6.7"
+      ],
       "language": "Latim (original) / Inglês (E. C. S. Gibson, NPNF2-11, CCEL) / Português (Tradução Scriptorium)",
       "edition": "The Conferences of John Cassian — Conference IX.3 & X.10 (CCEL)",
       "location": "Acervo digital interno (data/theology/primary-sources.json)",
@@ -261,8 +387,19 @@
       "era": "c. 530–540 d.C. (séc. VI)",
       "traditionModuleId": "monastica",
       "genre": "Regra de vida / Espiritualidade monástica antiga",
-      "themes": ["humildade", "oração", "santificação", "contentamento"],
-      "biblicalRefs": ["Rm 13.11", "Sl 15.1–4", "Sl 115.1", "1Co 15.10", "Mt 7.24–25"],
+      "themes": [
+        "humildade",
+        "oração",
+        "santificação",
+        "contentamento"
+      ],
+      "biblicalRefs": [
+        "Rm 13.11",
+        "Sl 15.1–4",
+        "Sl 115.1",
+        "1Co 15.10",
+        "Mt 7.24–25"
+      ],
       "language": "Latim (original) / Inglês (CCEL) / Português (Tradução Scriptorium)",
       "edition": "Holy Rule of St. Benedict — Prologue & Chapter IV (CCEL)",
       "location": "Acervo digital interno (data/theology/primary-sources.json)",
@@ -282,8 +419,18 @@
       "era": "c. 1418–1427 (séc. XV)",
       "traditionModuleId": "monastica",
       "genre": "Devotio Moderna / Formação espiritual",
-      "themes": ["humildade", "afeições", "pecado", "contentamento"],
-      "biblicalRefs": ["Ec 1.2", "Ec 1.8", "Sl 4.4", "1Co 13.1–3"],
+      "themes": [
+        "humildade",
+        "afeições",
+        "pecado",
+        "contentamento"
+      ],
+      "biblicalRefs": [
+        "Ec 1.2",
+        "Ec 1.8",
+        "Sl 4.4",
+        "1Co 13.1–3"
+      ],
       "language": "Latim (original) / Inglês (CCEL) / Português (Tradução Scriptorium)",
       "edition": "Of the Imitation of Christ — Book I (CCEL)",
       "location": "Acervo digital interno (data/theology/primary-sources.json)",
@@ -303,8 +450,17 @@
       "era": "c. 1666–1691 (séc. XVII)",
       "traditionModuleId": "monastica",
       "genre": "Cartas espirituais / Vida cotidiana diante de Deus",
-      "themes": ["oração", "contentamento", "sofrimento", "humildade"],
-      "biblicalRefs": ["Sl 16.8", "1Co 10.31", "Hb 13.5"],
+      "themes": [
+        "oração",
+        "contentamento",
+        "sofrimento",
+        "humildade"
+      ],
+      "biblicalRefs": [
+        "Sl 16.8",
+        "1Co 10.31",
+        "Hb 13.5"
+      ],
       "language": "Francês (original) / Inglês (CCEL) / Português (Tradução Scriptorium)",
       "edition": "Practice of the Presence of God — Tenth & Twelfth Letters (CCEL)",
       "location": "Acervo digital interno (data/theology/primary-sources.json)",
@@ -324,8 +480,18 @@
       "era": "1650 / 1656 (séc. XVII)",
       "traditionModuleId": "puritanismo",
       "genre": "Espiritualidade puritana / Meditação bíblica",
-      "themes": ["oração", "santificação", "afeições", "tentação"],
-      "biblicalRefs": ["Cl 3.1–2", "At 20.28", "Rm 12.11", "Gn 24.63"],
+      "themes": [
+        "oração",
+        "santificação",
+        "afeições",
+        "tentação"
+      ],
+      "biblicalRefs": [
+        "Cl 3.1–2",
+        "At 20.28",
+        "Rm 12.11",
+        "Gn 24.63"
+      ],
       "language": "Inglês (1650–1656, CCEL) / Português (Tradução Scriptorium)",
       "edition": "The Saints' Everlasting Rest (Part III, Ch. XV) & The Reformed Pastor (Ch. I, Sec. 1), CCEL",
       "location": "Acervo digital interno (data/theology/primary-sources.json)",
@@ -345,8 +511,19 @@
       "era": "c. 356–362 d.C. (séc. IV)",
       "traditionModuleId": "deserto",
       "genre": "Pais do Deserto / Biografia espiritual e discernimento",
-      "themes": ["tentação", "humildade", "pecado", "oração"],
-      "biblicalRefs": ["Pv 4.23", "Ef 4.26", "Ef 6.12", "2Co 13.5", "Gl 6.2"],
+      "themes": [
+        "tentação",
+        "humildade",
+        "pecado",
+        "oração"
+      ],
+      "biblicalRefs": [
+        "Pv 4.23",
+        "Ef 4.26",
+        "Ef 6.12",
+        "2Co 13.5",
+        "Gl 6.2"
+      ],
       "language": "Grego (original) / Inglês (H. Ellershaw, NPNF2-04, CCEL) / Português (Tradução Scriptorium)",
       "edition": "NPNF2-04: Athanasius — Life of Antony, §§ 21, 55 (CCEL)",
       "location": "Acervo digital interno (data/theology/primary-sources.json)",
@@ -366,8 +543,17 @@
       "era": "397–400 d.C. (séc. IV)",
       "traditionModuleId": "patristica",
       "genre": "Autobiografia espiritual / Teologia da Graça",
-      "themes": ["oração", "santificação", "afeições", "humildade"],
-      "biblicalRefs": ["Rm 7.18–25", "1Co 4.7", "Fp 2.13"],
+      "themes": [
+        "oração",
+        "santificação",
+        "afeições",
+        "humildade"
+      ],
+      "biblicalRefs": [
+        "Rm 7.18–25",
+        "1Co 4.7",
+        "Fp 2.13"
+      ],
       "language": "Latim (original) / Inglês (E. B. Pusey, NPNF1-01, CCEL) / Português (Tradução Scriptorium)",
       "edition": "NPNF1-01: Confessions of St. Augustine, Book X, Ch. XXIX (CCEL)",
       "location": "Acervo digital interno (data/theology/primary-sources.json)",
@@ -387,8 +573,16 @@
       "era": "1522 (séc. XVI)",
       "traditionModuleId": "reforma",
       "genre": "Introdução bíblica e teologia reformada da fé",
-      "themes": ["santificação", "afeições", "oração"],
-      "biblicalRefs": ["Rm 1.16–17", "Rm 3.21–28", "Rm 8.1–17"],
+      "themes": [
+        "santificação",
+        "afeições",
+        "oração"
+      ],
+      "biblicalRefs": [
+        "Rm 1.16–17",
+        "Rm 3.21–28",
+        "Rm 8.1–17"
+      ],
       "language": "Alemão (1522) / Inglês (CCEL) / Português (Tradução Scriptorium)",
       "edition": "Preface to the Letter of St. Paul to the Romans (1522), CCEL",
       "location": "Acervo digital interno (data/theology/primary-sources.json)",

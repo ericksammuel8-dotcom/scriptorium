@@ -25,7 +25,7 @@ const FORMATION_TRACKS = [
     eyebrow: 'Séc. XVI–XVIII · Wittenberg, Genebra, Inglaterra e Nova Inglaterra',
     summary: 'União inseparável entre exegese rigorosa e piedade ardente: fé viva em Lutero (Prefácio a Romanos), conhecimento de Deus em Calvino, mortificação do pecado em Owen, meditação celestial em Baxter e santas afeições em Edwards.',
     discernment: 'Perspectiva Reformada: Mostra o equilíbrio maduro entre doutrina sólida (cabeça), afeições ordenadas pela Palavra (coração) e obediência concreta (mãos).',
-    workIds: ['src_luther_preface_romans', 'src_calvin_institutes_1_1', 'src_owen_mortification_1', 'src_baxter_saints_rest_meditation', 'src_edwards_affections_1']
+    workIds: ['src_luther_preface_romans', 'src_calvin_institutes_1_1', 'src_owen_mortification_2', 'src_baxter_saints_rest_meditation', 'src_edwards_affections_1']
   }
 ];
 

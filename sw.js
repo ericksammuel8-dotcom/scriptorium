@@ -1,5 +1,5 @@
 // Scriptorium Service Worker — Cache Offline Versionado
-const CACHE_NAME = 'scriptorium-v3.2.0';
+const CACHE_NAME = 'scriptorium-v4.0.0';
 const CORE_ASSETS = [
   './',
   './index.html',
