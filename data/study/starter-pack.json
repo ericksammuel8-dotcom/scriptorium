@@ -1,0 +1,287 @@
+{
+  "schemaVersion": 1,
+  "description": "Pacote inicial de aprendizagem ativa (24 flashcards SM-2, 6 passagens para memorização em BLIVRE Domínio Público, 6 questões discursivas guiadas e 5 dúvidas interpretativas clássicas).",
+  "flashcards": [
+    {
+      "id": "fc_rom_01",
+      "deck": "Romanos (Jan 2027)",
+      "sourceRef": "Rm 1.16–17",
+      "front": "Qual é a tese programática da Epístola aos Romanos (Rm 1.16–17) e qual profeta do AT Paulo cita?",
+      "back": "O evangelho é o poder de Deus para a salvação de todo aquele que crê, pois nele se revela a justiça de Deus de fé em fé — citando Habacuque 2.4 ('O justo viverá pela fé')."
+    },
+    {
+      "id": "fc_rom_02",
+      "deck": "Romanos (Jan 2027)",
+      "sourceRef": "Rm 3.25 · G2435",
+      "front": "O que significa o termo grego hilastērion (ἱλαστήριον) em Romanos 3.25 e qual é seu pano de fundo no AT?",
+      "back": "Significa 'propiciação' ou 'propiciatório' (na LXX traduz kappōret, a tampa da Arca da Aliança em Êx 25.17 e Lv 16, onde o sangue era aspergido no Dia da Expiação). Designa Cristo como o sacrifício que remove a culpa e aplaca a justa ira de Deus."
+    },
+    {
+      "id": "fc_rom_03",
+      "deck": "Romanos (Jan 2027)",
+      "sourceRef": "Rm 3.24 · Calvino",
+      "front": "Segundo João Calvino em seu comentário sobre Romanos 3.24, quais são as três causas da justificação?",
+      "back": "Causa eficiente: a misericórdia de Deus; Causa material: Cristo (Sua obediência e sacrifício); Causa instrumental: a Palavra unida à fé."
+    },
+    {
+      "id": "fc_rom_04",
+      "deck": "Romanos (Jan 2027)",
+      "sourceRef": "Rm 1.17; 3.21 · G1343",
+      "front": "O que é dikaiosynē (δικαιοσύνη) na teologia paulina de Romanos?",
+      "back": "Justiça/retidão. Na tradição reformada, 'justiça de Deus' (dikaiosynē Theou) inclui a justiça forense perfeita de Cristo imputada ao pecador mediante a fé, bem como a fidelidade salvífica de Deus."
+    },
+    {
+      "id": "fc_rom_05",
+      "deck": "Romanos (Jan 2027)",
+      "sourceRef": "Rm 5.12–21",
+      "front": "Qual é o eixo estrutural do paralelo entre Adão e Cristo em Romanos 5.12–21?",
+      "back": "Representação federal: por um só homem (Adão) entraram o pecado, a condenação e a morte para todos; pela obediência de um só homem (Cristo) vieram a graça, a justificação e a vida eterna."
+    },
+    {
+      "id": "fc_rom_06",
+      "deck": "Romanos (Jan 2027)",
+      "sourceRef": "Rm 6.1–14",
+      "front": "Como Paulo responde em Romanos 6 à objeção 'permaneceremos no pecado para que a graça abunde?'",
+      "back": "Pela união com Cristo: fomos batizados na Sua morte e ressurreição; logo, morremos para o domínio reinante do pecado e fomos libertos para andar em novidade de vida."
+    },
+    {
+      "id": "fc_rom_07",
+      "deck": "Romanos (Jan 2027)",
+      "sourceRef": "Rm 7.14–25",
+      "front": "Quais são as duas principais interpretações históricas do 'eu' em conflito em Romanos 7.14–25?",
+      "back": "1) O crente regenerado em luta contínua contra o pecado residente (Agostinho tardio, Lutero, Calvino, Packer); 2) O ser humano não regenerado sob a Lei visto em retrospectiva cristã (Agostinho jovem, Moo, Schreiner)."
+    },
+    {
+      "id": "fc_rom_08",
+      "deck": "Romanos (Jan 2027)",
+      "sourceRef": "Rm 8.1–39",
+      "front": "Qual é a moldura literária (inclusão) que abre e fecha o capítulo 8 de Romanos?",
+      "back": "Abre com 'nenhuma condenação há para os que estão em Cristo Jesus' (8.1) e fecha com 'nada poderá separar-nos do amor de Deus que está em Cristo Jesus' (8.39)."
+    },
+    {
+      "id": "fc_rom_09",
+      "deck": "Romanos (Jan 2027)",
+      "sourceRef": "Rm 8.29–30",
+      "front": "Quais são os cinco elos da 'cadeia áurea da salvação' em Romanos 8.29–30?",
+      "back": "1) Conheceu de antemão (presciência pactual) → 2) Predestinou → 3) Chamou (chamado eficaz) → 4) Justificou → 5) Glorificou."
+    },
+    {
+      "id": "fc_rom_10",
+      "deck": "Romanos (Jan 2027)",
+      "sourceRef": "Rm 12.1–2",
+      "front": "Como Romanos 12.1–2 conecta os capítulos doutrinários (1–11) aos capítulos éticos (12–16)?",
+      "back": "Pela conjunção 'pois/portanto' ('pelas misericórdias de Deus'): toda a ética cristã e o culto racional são resposta grata às misericórdias já demonstradas nos capítulos 1 a 11."
+    },
+    {
+      "id": "fc_lex_01",
+      "deck": "Léxico & Teologia Histórica",
+      "sourceRef": "Gn 1.1 · H1254",
+      "front": "Qual é a particularidade gramatical do verbo hebraico bārāʾ (בָּרָא) no Antigo Testamento?",
+      "back": "Na forma Qal, seu sujeito é exclusivamente Deus; designa ação criadora soberana que traz à existência algo radicalmente novo (fundamentando a criação ex nihilo)."
+    },
+    {
+      "id": "fc_lex_02",
+      "deck": "Léxico & Teologia Histórica",
+      "sourceRef": "Êx 34.6; Sl 23.6 · H2617",
+      "front": "O que significa o termo hebraico ḥesed (חֶסֶד)?",
+      "back": "Amor leal, benignidade fiel e misericórdia pactual — fidelidade compassiva e perseverante enraizada em aliança, não mero sentimento passageiro."
+    },
+    {
+      "id": "fc_lex_03",
+      "deck": "Léxico & Teologia Histórica",
+      "sourceRef": "Gn 15.18 · H1285",
+      "front": "O que significa berît (בְּרִית) e qual é o seu papel na teologia bíblica reformada?",
+      "back": "Aliança / pacto solene ratificado por juramento. É o eixo estruturante pelo qual Deus se relaciona com Seu povo na história da redenção até a Nova Aliança em Cristo."
+    },
+    {
+      "id": "fc_lex_04",
+      "deck": "Léxico & Teologia Histórica",
+      "sourceRef": "Fp 2.6–7 · G3444 / G2758",
+      "front": "Como a ortodoxia calcedoniana e reformada entende morphē Theou e kenoō ('esvaziou-se') em Fp 2.6–7?",
+      "back": "Morphē designa a expressão fiel da natureza divina; a kenosis ocorreu por adição (assumindo a forma de servo/natureza humana), jamais por subtração de atributos divinos."
+    },
+    {
+      "id": "fc_hist_01",
+      "deck": "Léxico & Teologia Histórica",
+      "sourceRef": "Concílio de Niceia (325 d.C.)",
+      "front": "Qual termo grego o Concílio de Niceia (325 d.C.) adotou contra o arianismo e o que ele afirma?",
+      "back": "Homoousios ('da mesma substância / consubstancial'): afirma que o Filho é gerado, não criado, plenamente Deus com o Pai."
+    },
+    {
+      "id": "fc_hist_02",
+      "deck": "Léxico & Teologia Histórica",
+      "sourceRef": "Concílio de Calcedônia (451 d.C.)",
+      "front": "Quais são os quatro advérbios clássicos da Definição de Calcedônia (451 d.C.) sobre as duas naturezas de Cristo?",
+      "back": "Uma única Pessoa (hypostasis) em duas naturezas — verdadeira divindade e verdadeira humanidade — 'sem confusão, sem mudança, sem divisão, sem separação'."
+    },
+    {
+      "id": "fc_hist_03",
+      "deck": "Léxico & Teologia Histórica",
+      "sourceRef": "Reforma Protestante",
+      "front": "Quais são os Cinco Solas da Reforma Protestante?",
+      "back": "Sola Scriptura (Somente a Escritura), Sola Gratia (Somente a Graça), Sola Fide (Somente a Fé), Solus Christus (Somente Cristo) e Soli Deo Gloria (Glória Somente a Deus)."
+    },
+    {
+      "id": "fc_hist_04",
+      "deck": "Léxico & Teologia Histórica",
+      "sourceRef": "Breve Catecismo de Westminster Q. 1",
+      "front": "Qual é o fim principal do homem segundo a Pergunta 1 do Breve Catecismo de Westminster (1647)?",
+      "back": "O fim principal do homem é glorificar a Deus e gozá-Lo para sempre (1Co 10.31; Sl 73.25–26)."
+    },
+    {
+      "id": "fc_des_01",
+      "deck": "Pais do Deserto & Espiritualidade",
+      "sourceRef": "João Cassiano · Institutas X",
+      "front": "Como os Pais do Deserto (João Cassiano, Institutas X) descrevem a 'acédia' (acedia)?",
+      "back": "Tédio espiritual, inquietação da alma e desgosto pela fidelidade cotidiana ('o demônio do meio-dia', Sl 91.6), que leva à distração, fuga das tarefas e abandono da oração."
+    },
+    {
+      "id": "fc_des_02",
+      "deck": "Pais do Deserto & Espiritualidade",
+      "sourceRef": "João Cassiano · Conferência X.10",
+      "front": "Qual versículo bíblico João Cassiano recomenda como fórmula de oração incessante dos Pais do Deserto?",
+      "back": "Salmo 70.1: 'Ó Deus, apressa-Te em livrar-me; ó Senhor, apressa-Te em ajudar-me' — mantido no coração ao acordar, trabalhar e deitar."
+    },
+    {
+      "id": "fc_des_03",
+      "deck": "Pais do Deserto & Espiritualidade",
+      "sourceRef": "Regra de São Bento · Cap. IV.73",
+      "front": "Com qual instrumento espiritual culmina o Capítulo IV da Regra de São Bento?",
+      "back": "'E jamais desesperar da misericórdia de Deus' — lembrando que toda disciplina espiritual (ora et labora) repousa na graça e misericórdia divinas."
+    },
+    {
+      "id": "fc_des_04",
+      "deck": "Pais do Deserto & Espiritualidade",
+      "sourceRef": "Tomás de Kempis · Imitação I.1–5",
+      "front": "Qual advertência Tomás de Kempis faz ao estudante da Bíblia em A Imitação de Cristo (Livro I)?",
+      "back": "'Prefiro sentir a contrição a saber-lhe a definição' e 'Na Escritura deve-se buscar a verdade, não a eloquência' — o conhecimento sem humildade e amor a Deus nada aproveita."
+    },
+    {
+      "id": "fc_des_05",
+      "deck": "Pais do Deserto & Espiritualidade",
+      "sourceRef": "Irmão Lourenço · 12ª Carta",
+      "front": "Segundo o Irmão Lourenço, o que sustenta a comunhão com Deus quando Ele parece ocultar-Se às emoções?",
+      "back": "Somente a fé objetiva em Deus, que nunca falha na hora da necessidade — viver e morrer em Sua presença no trabalho cotidiano, não dependendo de consolações sensíveis."
+    },
+    {
+      "id": "fc_des_06",
+      "deck": "Pais do Deserto & Espiritualidade",
+      "sourceRef": "John Owen · Mortificação (1656)",
+      "front": "Qual é a máxima célebre de John Owen sobre a mortificação do pecado residente (baseada em Rm 8.13 e Cl 3.5)?",
+      "back": "'Estai matando o pecado, ou o pecado estará matando a vós' — pois o pecado residente permanece ativo enquanto vivemos neste mundo e sempre busca atingir seu extremo."
+    }
+  ],
+  "memorizations": [
+    {
+      "id": "mem_rom_1_16_17",
+      "reference": "Romanos 1.16–17",
+      "translation": "Bíblia Livre (BLIVRE — Domínio Público)",
+      "text": "16 Porque não me envergonho do Evangelho de Cristo, pois é o poder de Deus para salvação de todo aquele que crê; primeiro do judeu, e também do grego.\n17 Porque nele se descobre a justiça de Deus de fé em fé, como está escrito: Mas o justo viverá da fé."
+    },
+    {
+      "id": "mem_rom_3_23_25",
+      "reference": "Romanos 3.23–25",
+      "translation": "Bíblia Livre (BLIVRE — Domínio Público)",
+      "text": "23 Porque todos pecaram e estão privados da glória de Deus;\n24 Sendo justificados gratuitamente pela sua graça, pela redenção que há em Cristo Jesus,\n25 A quem Deus propôs como propiciação pela fé no seu sangue, para demonstração da sua justiça pela remissão dos pecados passados, sob a paciência de Deus."
+    },
+    {
+      "id": "mem_rom_8_1_2",
+      "reference": "Romanos 8.1–2",
+      "translation": "Bíblia Livre (BLIVRE — Domínio Público)",
+      "text": "1 Portanto, agora nenhuma condenação há para os que estão em Cristo Jesus, que não andam segundo a carne, mas segundo o Espírito.\n2 Porque a lei do Espírito de vida, em Cristo Jesus, me livrou da lei do pecado e da morte."
+    },
+    {
+      "id": "mem_rom_8_38_39",
+      "reference": "Romanos 8.38–39",
+      "translation": "Bíblia Livre (BLIVRE — Domínio Público)",
+      "text": "38 Porque estou certo de que nem a morte, nem a vida, nem os anjos, nem os principados, nem as potestades, nem o presente, nem o futuro,\n39 Nem a altura, nem a profundidade, nem alguma outra criatura nos poderá separar do amor de Deus, que está em Cristo Jesus nosso Senhor."
+    },
+    {
+      "id": "mem_eph_2_8_10",
+      "reference": "Efésios 2.8–10",
+      "translation": "Bíblia Livre (BLIVRE — Domínio Público)",
+      "text": "8 Porque pela graça sois salvos, por meio da fé; e isto não vem de vós, é dom de Deus;\n9 Não vem das obras, para que ninguém se glorie.\n10 Porque somos feitura sua, criados em Cristo Jesus para as boas obras, as quais Deus preparou antes para que andássemos nelas."
+    },
+    {
+      "id": "mem_psa_70_1",
+      "reference": "Salmo 70.1 (Oração dos Pais do Deserto)",
+      "translation": "Bíblia Livre (BLIVRE — Domínio Público)",
+      "text": "Apressa-te, ó Deus, em me livrar; SENHOR, apressa-te em me ajudar."
+    }
+  ],
+  "discursiveQuestions": [
+    {
+      "id": "dq_rom_01",
+      "reference": "Romanos 3.21–26",
+      "prompt": "Explique com suas próprias palavras como a cruz de Cristo resolve o dilema teológico de Deus ser ao mesmo tempo 'justo' e 'justificador do que tem fé em Jesus' (Rm 3.26).",
+      "answer": ""
+    },
+    {
+      "id": "dq_rom_02",
+      "reference": "Romanos 6–8",
+      "prompt": "Por que a doutrina da justificação somente pela fé (Rm 3–5) não conduz à licenciosidade moral, segundo o argumento de Paulo em Romanos 6 e 8?",
+      "answer": ""
+    },
+    {
+      "id": "dq_des_01",
+      "reference": "Pais do Deserto · João Cassiano",
+      "prompt": "Como o diagnóstico da acédia (João Cassiano, Institutas X) ilumina a distração digital e a aridez espiritual contemporânea, e quais limites a teologia reformada estabelece ao ler a espiritualidade monástica?",
+      "answer": ""
+    },
+    {
+      "id": "dq_pur_01",
+      "reference": "John Owen & Richard Baxter",
+      "prompt": "Qual é a diferença prática entre mortificar o pecado pelo poder do Espírito (Rm 8.13; John Owen) e tentar reformar o comportamento apenas por força de vontade moralista?",
+      "answer": ""
+    },
+    {
+      "id": "dq_c21_01",
+      "reference": "Teologia do Século XXI",
+      "prompt": "Compare a Teologia da Prosperidade e a Teologia do Domínio (Sete Montes) com o ensino de Romanos 8.17–25 e Mateus 5.10–12 sobre sofrimento, vocação e Reino de Deus.",
+      "answer": ""
+    },
+    {
+      "id": "dq_gen_01",
+      "reference": "Gênesis 3.15 & História da Redenção",
+      "prompt": "Mostre como a promessa do Protoevangelho (Gn 3.15) se desenvolve através da aliança com Abraão até seu cumprimento em Cristo na Epístola aos Romanos.",
+      "answer": ""
+    }
+  ],
+  "doubts": [
+    {
+      "id": "dbt_rom_7",
+      "reference": "Romanos 7.14–25",
+      "question": "Em Romanos 7.14–25 ('não faço o bem que quero'), Paulo descreve a experiência normal do crente regenerado ou a condição do homem sob a Lei sem o Espírito?",
+      "perspectives": "Crente regenerado: Agostinho (tardio), Lutero, Calvino, J. I. Packer. Homem sob a Lei: Agostinho (jovem), Douglas Moo, Thomas Schreiner. Investigar o contraste direto com Rm 8.1–13.",
+      "status": "aberta"
+    },
+    {
+      "id": "dbt_rom_9_11",
+      "reference": "Romanos 9–11",
+      "question": "Como conciliar a eleição soberana incondicional (Rm 9) com a responsabilidade humana pela incredulidade (Rm 10) e o significado de 'todo o Israel será salvo' (Rm 11.26)?",
+      "perspectives": "Leitura reformada clássica (Calvino, Murray, Moo) vs. leitura corporativa/arminiana; 3 leituras principais de Rm 11.26 (eleitos de judeus e gentios; remanescente judaico ao longo da história; conversão em larga escala de Israel étnico antes do fim).",
+      "status": "aberta"
+    },
+    {
+      "id": "dbt_des_graca",
+      "reference": "João Cassiano · Conferências",
+      "question": "Onde exatamente João Cassiano se aproxima do semipelagianismo (refutado por Agostinho e pelo 2º Concílio de Orange em 529) e o que podemos aproveitar legitimamente de sua teologia da oração?",
+      "perspectives": "Comparar Conferência XIII (graça e livre-arbítrio) com Agostinho e Orange (529), mantendo o valor pastoral de Institutas X (acédia) e Conferência X (oração do Sl 70.1).",
+      "status": "aberta"
+    },
+    {
+      "id": "dbt_npp",
+      "reference": "Rm 3.20; Gl 2.16",
+      "question": "Até que ponto a 'Nova Perspectiva sobre Paulo' (Dunn, N. T. Wright) corrige caricaturas do judaísmo do Segundo Templo sem comprometer a justificação forense imputada?",
+      "perspectives": "Consultar aba Teologia do Século XXI + Douglas Moo, Stephen Westerholm e João Calvino em Rm 3.21–24.",
+      "status": "aberta"
+    },
+    {
+      "id": "dbt_gen_1",
+      "reference": "Gênesis 1.1–2.3",
+      "question": "Qual leitura dos 'dias' de Gênesis 1 faz melhor justiça ao gênero literário do texto hebraico e à teologia da criação?",
+      "perspectives": "Comparar leitura de dias literais de 24h (Leupold), hipótese da estrutura literária/framework (Meredith Kline, Henri Blocher) e leitura analógica (C. John Collins).",
+      "status": "aberta"
+    }
+  ]
+}

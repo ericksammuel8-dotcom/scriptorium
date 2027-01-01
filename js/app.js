@@ -39,7 +39,7 @@ const ROUTE_TITLES = {
 };
 
 async function loadStaticCatalogs() {
-  const [booksRes, modRes, themeRes, libRes, primaryRes, prayersRes, comRes, acadRes, c21Res, tlRes, lexRes, atlasRes] = await Promise.all([
+  const [booksRes, modRes, themeRes, libRes, primaryRes, prayersRes, comRes, acadRes, c21Res, tlRes, lexRes, atlasRes, guidesRes, starterRes] = await Promise.all([
     fetch('./data/bible/books-66.json').then((r) => r.json()),
     fetch('./data/theology/modules-12.json').then((r) => r.json()),
     fetch('./data/encyclopedia/spiritual-themes.json').then((r) => r.json()),
@@ -51,7 +51,9 @@ async function loadStaticCatalogs() {
     fetch('./data/theology/century-21.json').then((r) => r.json()),
     fetch('./data/history/timeline.json').then((r) => r.json()),
     fetch('./data/bible/lexicon.json').then((r) => r.json()),
-    fetch('./data/bible/atlas.json').then((r) => r.json())
+    fetch('./data/bible/atlas.json').then((r) => r.json()),
+    fetch('./data/bible/book-guides.json').then((r) => r.json()),
+    fetch('./data/study/starter-pack.json').then((r) => r.json())
   ]);
   return {
     books: booksRes.books,
@@ -66,7 +68,9 @@ async function loadStaticCatalogs() {
     century21Movements: c21Res.movements || [],
     timeline: tlRes,
     lexicon: lexRes,
-    atlas: atlasRes
+    atlas: atlasRes,
+    bookGuides: guidesRes.guides || [],
+    starterPack: starterRes
   };
 }
 
@@ -148,6 +152,80 @@ async function seedJanuary2027Starter() {
   await setMeta('jan2027StarterSeeded', true);
 }
 
+async function seedStarterStudyContent(catalogs) {
+  const already = await getMeta('starterStudyContentSeededV1', false);
+  if (already) return;
+
+  // 1. Guias de estudo de livros (mescla não-destrutiva: nunca sobrescreve o que o usuário já escreveu)
+  for (const guide of catalogs.bookGuides || []) {
+    const existing = await dbGet('bookStudies', guide.id);
+    if (!existing) {
+      await dbPut('bookStudies', {
+        id: guide.id,
+        status: guide.status || 'nao_iniciado',
+        sections: { ...(guide.sections || {}) },
+        pericopes: [...(guide.pericopes || [])],
+        lexicon: [],
+        crossRefs: []
+      });
+    } else {
+      const mergedSections = { ...(existing.sections || {}) };
+      for (const [k, v] of Object.entries(guide.sections || {})) {
+        if (!mergedSections[k] || !String(mergedSections[k]).trim()) {
+          mergedSections[k] = v;
+        }
+      }
+      const existingPerIds = new Set((existing.pericopes || []).map((p) => p.id));
+      const mergedPericopes = [
+        ...(existing.pericopes || []),
+        ...(guide.pericopes || []).filter((p) => !existingPerIds.has(p.id))
+      ];
+      await dbPut('bookStudies', {
+        ...existing,
+        status: existing.status === 'nao_iniciado' && guide.status ? guide.status : existing.status,
+        sections: mergedSections,
+        pericopes: mergedPericopes
+      });
+    }
+  }
+
+  // 2. Pacote inicial SM-2 e Aprendizagem Ativa
+  const sp = catalogs.starterPack || {};
+  const nowIso = new Date().toISOString();
+
+  for (const fc of sp.flashcards || []) {
+    if (!(await dbGet('flashcards', fc.id))) {
+      await dbPut('flashcards', {
+        ...fc,
+        repetitions: 0,
+        interval: 0,
+        easeFactor: 2.5,
+        dueDate: nowIso
+      });
+    }
+  }
+
+  for (const m of sp.memorizations || []) {
+    if (!(await dbGet('memorizations', m.id))) {
+      await dbPut('memorizations', m);
+    }
+  }
+
+  for (const dq of sp.discursiveQuestions || []) {
+    if (!(await dbGet('discursiveQuestions', dq.id))) {
+      await dbPut('discursiveQuestions', dq);
+    }
+  }
+
+  for (const dbt of sp.doubts || []) {
+    if (!(await dbGet('doubts', dbt.id))) {
+      await dbPut('doubts', dbt);
+    }
+  }
+
+  await setMeta('starterStudyContentSeededV1', true);
+}
+
 function applyTheme(theme) {
   const valid = ['light', 'reading', 'dark'].includes(theme) ? theme : 'light';
   document.documentElement.setAttribute('data-theme', valid);
@@ -171,6 +249,7 @@ async function init() {
   const catalogs = await loadStaticCatalogs();
   await seedVerifiedPrimarySources(catalogs);
   await seedJanuary2027Starter();
+  await seedStarterStudyContent(catalogs);
   const savedTheme = await getMeta('theme', 'light');
   applyTheme(savedTheme);
 

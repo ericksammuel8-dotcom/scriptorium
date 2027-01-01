@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "description": "Guias de estudo pré-abastecidos (pesquisa histórico-gramatical e teologia bíblica de orientação reformada, totalmente editáveis pelo estudante). A seção 20 (Síntese final) permanece aberta para autoria pessoal.",
+  "guides": [
+    {
+      "id": "rom",
+      "status": "em_estudo",
+      "sections": {
+        "autoria": "Apóstolo Paulo (Rm 1.1), ditada a Tércio como amanuense (Rm 16.22). A autoria paulina é virtualmente unânime tanto na tradição da Igreja antiga (Clemente de Roma, Inácio, Irineu, Cânon Muratoriano) quanto na erudição crítica contemporânea.",
+        "datacao": "Por volta de 57 d.C., durante a estadia de três meses de Paulo em Corinto (At 20.2–3), no encerramento da terceira viagem missionária, pouco antes de levar a coleta das igrejas gentílicas a Jerusalém (Rm 15.25–26).",
+        "destinatarios": "Comunidade cristã de Roma — igreja não fundada por Paulo (Rm 1.13; 15.20), composta por uma maioria de cristãos gentios e uma minoria expressiva de cristãos judeus que retornavam a Roma após a revogação do édito de Cláudio (49 d.C.; At 18.2), gerando tensões sobre Lei, calendário e alimentação (Rm 14–15).",
+        "proposito": "Tríplice propósito interligado: (1) Missionário: apresentar seu evangelho com clareza para obter apoio de Roma rumo à Espanha (Rm 15.24, 28); (2) Pastoral: promover unidade entre judeus e gentios ('os fortes e os fracos', Rm 14–15) sob a mesma graça; (3) Apologético-teológico: defender a fidelidade de Deus às promessas feitas a Israel à luz da justificação pela fé (Rm 9–11).",
+        "contexto": "Roma era a capital do Império Romano (cerca de 1 milhão de habitantes), sob o governo inicial de Nero (54–68 d.C.), marcada pelo culto imperial, estratificação social (senadores, cidadãos, libertos, escravos) e sinagogas judaicas dispersas pela cidade. A igreja reunia-se em igrejas domésticas (Rm 16.3–16).",
+        "genero": "Epístola apostólica com forte caráter teológico-expositivo e retórica diatríbica (diálogo com um interlocutor imaginário: 'Que diremos, pois?', 'De modo nenhum!'). Deve ser lida acompanhando a cadeia lógica das conjunções ('pois', 'portanto', 'logo').",
+        "estrutura": "• Prólogo e Tema (1.1–17): o evangelho como poder de Deus e a justiça pela fé.\n• Condenação Universal (1.18–3.20): gentios (1.18–32) e judeus (2.1–3.8) igualmente sob o pecado.\n• Justificação somente pela Fé (3.21–4.25): propiciação em Cristo e o exemplo de Abraão.\n• Frutos da Justificação e União com Cristo (5.1–8.39): Adão vs. Cristo (5), mortificação e nova vida (6), a Lei e o conflito (7), vida no Espírito e segurança eterna (8).\n• Soberania de Deus e o Futuro de Israel (9.1–11.36): eleição, endurecimento, enxerto dos gentios e doxologia.\n• Ética do Evangelho (12.1–15.13): culto racional, dons, amor, autoridades civis e unidade entre fortes e fracos.\n• Planos Missionários e Saudações (15.14–16.27).",
+        "temas": "Justiça de Deus (dikaiosynē Theou); justificação forense somente pela fé; propiciação (hilastērion); união com Cristo; santificação pelo Espírito; eleição soberana e fidelidade pactual de Deus; unidade multiétnica da Igreja.",
+        "pericopes_notas": "Foco de Janeiro 2027: Capítulos 1 a 8 (2 capítulos por semana). Consulte as perícopes estruturadas abaixo e leia o texto na Bíblia Offline lado a lado com os 3 comentários de João Calvino (Rm 1.16–17; Rm 3.21–24; Rm 8.1–3, 31–35).",
+        "linguas_originais": "• δικαιοσύνη (dikaiosynē, G1343) — justiça/retidão; em Rm 1.17 e 3.21 designa a justiça que procede de Deus e é imputada ao pecador pela fé.\n• ἱλαστήριον (hilastērion, G2435) — propiciatório/sacrifício propiciatório (Rm 3.25; eco de Lv 16 e Êx 25.17).\n• χάρις (charis, G5485) — favor imerecido e soberano (Rm 3.24; 5.20).\n• πίστις (pistis, G4102) — fé/confiança pessoal em Cristo.\n• καταλλαγή (katallagē, G2643) — reconciliação (Rm 5.10–11).\n• πνεῦμα (pneuma, G4151) — Espírito Santo como agente da nova vida e adoção (Rm 8).",
+        "referencias_cruzadas": "Hc 2.4 → Rm 1.17 ('o justo viverá pela fé'); Gn 15.6 → Rm 4.3 (fé imputada por justiça); Lv 16 → Rm 3.25 (propiciatório); Sl 32.1–2 → Rm 4.7–8; Gn 3 → Rm 5.12–21 (Adão e Cristo); Êx 33.19 → Rm 9.15 (misericórdia soberana); Is 28.16 → Rm 9.33; Is 52.7 → Rm 10.15.",
+        "teologia_livro": "É a exposição mais sistemática do evangelho no Novo Testamento: demonstra que a salvação é obra inteiramente trinitária — planejada pelo Pai, conquistada pela obediência e sacrifício vicário do Filho e aplicada eficazmente pelo Espírito Santo.",
+        "historia_redencao": "Conecta diretamente a criação (1.20), a queda em Adão (5.12), a aliança com Abraão (cap. 4), o papel pedagógico da Lei mosaica (caps. 3 e 7), o cumprimento em Cristo e a restauração escatológica de toda a criação que geme (8.18–23).",
+        "relacao_canon": "Dialoga intensamente com o Antigo Testamento (mais de 50 citações explícitas, especialmente de Gênesis, Salmos e Isaías) e expande teologicamente o argumento mais breve e polêmico de Gálatas.",
+        "dificuldades": "1. Romanos 7.14–25: o 'eu' (egō) descreve o crente regenerado em conflito com o pecado residente (Agostinho tardio, Lutero, Calvino, Packer) ou o ser humano não regenerado sob a Lei (Agostinho jovem, Moo, Schreiner)?\n2. Romanos 9–11: eleição individual incondicional (leitura reformada clássica) vs. eleição corporativa/histórica; e o sentido de 'todo o Israel será salvo' em Rm 11.26.\n3. Romanos 13.1–7: limites da submissão às autoridades civis em diálogo com At 5.29 e Ap 13.",
+        "perspectivas": "• Tradição Reformada Clássica (Calvino, Hodge, Murray, Moo, Schreiner): ênfase na justificação forense imputada (Sola Fide), expiação penal substitutiva e eleição incondicional em Rm 9.\n• Nova Perspectiva sobre Paulo (Sanders, Dunn, N. T. Wright): lê 'obras da lei' sobretudo como marcadores étnicos de fronteira judaica (circuncisão, sábado, dieta) e 'justiça de Deus' como fidelidade pactual.\n• Tradição Arminiana / Wesleyana: lê Rm 9 em termos de eleição corporativa ou condicionada à fé prevista.",
+        "bibliografia": "• Domínio Público (já integrado no Scriptorium): João Calvino, Commentary on Romans (1540, CCEL).\n• Referências acadêmicas contemporâneas (Guia Vida Nova / BestCommentaries): Douglas J. Moo (NICNT — Romanos); Thomas R. Schreiner (BECNT); John Stott (A Mensagem de Romanos); John Murray (Epístola aos Romanos).",
+        "aplicacoes": "1. Substituir toda justiça própria ou culpa paralisante pela segurança objetiva de Rm 8.1.\n2. Cultivar humildade diante da graça soberana (Rm 11.33–36).\n3. Praticar o culto racional no trabalho diário (Rm 12.1–2) e a paciência mútua em questões secundárias na igreja local (Rm 14).",
+        "recuperacao_ativa": "1. Explique sem consultar o texto como Paulo conecta Rm 1.16–17 com Rm 3.21–26.\n2. Por que o termo hilastērion (Rm 3.25) é decisivo para a doutrina da expiação?\n3. Qual é o paralelo e o contraste central entre Adão e Cristo em Romanos 5.12–21?\n4. Como Rm 8.1–17 fundamenta a santificação sem cair em legalismo nem antinomianismo?",
+        "sintese_final": ""
+      },
+      "pericopes": [
+        {
+          "id": "per_rom_1_16_17",
+          "reference": "Rm 1.16–17",
+          "title": "O Evangelho como Poder de Deus e a Justiça pela Fé",
+          "observations": "Versículos programáticos de toda a carta. Paulo cita Hc 2.4 ('o justo viverá pela fé').",
+          "theology": "A justiça de Deus não é conquistada pelo mérito humano, mas revelada no evangelho e recebida pela fé.",
+          "application": "Não se envergonhar do evangelho em ambientes intelectuais ou profissionais; confiar na Palavra pregada como meio de poder divino."
+        },
+        {
+          "id": "per_rom_3_21_26",
+          "reference": "Rm 3.21–26",
+          "title": "A Justiça sem a Lei e Cristo como Propiciação",
+          "observations": "'Mas agora' (nyni de) marca a virada histórico-redentiva da carta após 1.18–3.20.",
+          "theology": "Deus é simultaneamente justo e justificador daquele que tem fé em Jesus mediante a propiciação (hilastērion) no Seu sangue.",
+          "application": "Descansar a consciência exclusivamente na obra consumada de Cristo (Calvino: causa eficiente = misericórdia de Deus; material = Cristo; instrumental = fé)."
+        },
+        {
+          "id": "per_rom_5_1_11",
+          "reference": "Rm 5.1–11",
+          "title": "Paz com Deus, Perseverança nas Tribulações e Reconciliação",
+          "observations": "Cadeia da maturidade: tribulação → perseverança → experiência aprovada → esperança (v. 3–5).",
+          "theology": "O amor de Deus (agapē) é demonstrado objetivamente na cruz enquanto ainda éramos pecadores e inimigos.",
+          "application": "Ler as tribulações de 2027 não como abandono divino, mas como forja de esperança."
+        },
+        {
+          "id": "per_rom_8_1_39",
+          "reference": "Rm 8.1–39",
+          "title": "Nenhuma Condenação, Vida no Espírito e Segurança Eterna",
+          "observations": "Começa com 'nenhuma condenação' (v. 1) e termina com 'nenhuma separação' (v. 39).",
+          "theology": "Adoção filial, gemido da criação, intercessão do Espírito, cadeia áurea da salvação (v. 29–30) e triunfo do amor de Cristo.",
+          "application": "Mortificar os feitos do corpo pelo Espírito (v. 13, base do tratado de John Owen) com a confiança inabalável de filhos adotados."
+        }
+      ]
+    },
+    {
+      "id": "gen",
+      "status": "nao_iniciado",
+      "sections": {
+        "autoria": "Tradicionalmente atribuído a Moisés (conforme o testemunho do Pentateuco, de Jesus em Jo 5.46 e da tradição judaico-cristã). A crítica moderna propôs a Hipótese Documentária (J, E, D, P), hoje amplamente debatida e revisada; eruditos conservadores reconhecem o uso de fontes patriarcais anteriores por Moisés e eventuais atualizações editoriais menores.",
+        "datacao": "Composição mosaica situada tradicionalmente no século XV a.C. (c. 1446–1406 a.C., datação recuada do Êxodo) ou século XIII a.C. (datação tardia).",
+        "destinatarios": "Israel recém-liberto do Egito a caminho de Canaã, necessitando conhecer quem é Yahweh (o Criador soberano, não uma divindade tribal) e qual é a origem das promessas patriarcais.",
+        "proposito": "Estabelecer as origens do cosmos, da humanidade, do pecado, das nações e do povo da aliança (Abraão, Isaque, Jacó e José), mostrando que a bênção prometida a Abraão é a resposta soberana de Deus à maldição da Queda.",
+        "contexto": "Antigo Oriente Próximo (Mesopotâmia, Canaã e Egito). Gênesis 1–11 funciona também como polêmica teológica contra cosmogonias politeístas babilônicas e egípcias (ex.: Enuma Elish), afirmando um único Deus criador que cria pela Palavra.",
+        "genero": "Narrativa histórico-teológica estruturada pelas 10 fórmulas tôledôt ('estas são as gerações de...'), combinando prosa elevada (Gn 1), genealogias e relatos patriarcais.",
+        "estrutura": "• História Primordial (Gn 1–11): Criação (1–2), Queda e Protoevangelho (3), Caim e Dilúvio (4–9), Babel (11).\n• História Patriarcal (Gn 12–50): Abraão (12–25), Isaque e Jacó (25–36), José no Egito (37–50).",
+        "temas": "Criação ex nihilo e bondade original; Imago Dei; Queda e culpa; Protoevangelho (Gn 3.15); Aliança (berît) e eleição graciosa; Providência soberana sobre o mal humano (Gn 50.20).",
+        "linguas_originais": "• בָּרָא (bārāʾ, H1254) — criar soberanamente (exclusivo de Deus no Qal, Gn 1.1).\n• בְּרִית (berît, H1285) — aliança pactual (Gn 15.18).\n• רוּחַ (rûaḥ, H7307) — Espírito/sopro de Deus sobre as águas (Gn 1.2).\n• שׁוּף (shûph, H7779) — esmagar/ferir em Gn 3.15 (destacado por H. C. Leupold).",
+        "teologia_livro": "Lança o fundamento de toda a Bíblia: Deus é o Criador soberano e pactual; o mal não é eterno, mas invasor histórico; a redenção avança por promessa soberana até a descendência da mulher.",
+        "historia_redencao": "Inaugura os grandes eixos redentivos: Criação → Queda → Promessa (Gn 3.15; 12.1–3; 49.10), que culminam em Cristo como a verdadeira Semente de Abraão (Gl 3.16).",
+        "dificuldades": "Interpretação dos 'dias' de Gênesis 1 (dias literais de 24h, era-dia, estrutura literária/framework); extensão do Dilúvio; historicidade de Adão em diálogo com Rm 5.",
+        "bibliografia": "• Domínio Público (no Scriptorium): João Calvino (Commentary on Genesis, CCEL) e H. C. Leupold (Exposition of Genesis, 1942, CCEL).\n• Referências acadêmicas: Bruce K. Waltke (Gênesis — Cultura Cristã); Victor P. Hamilton (NICOT); Derek Kidner (Série Cultura Bíblica — Vida Nova).",
+        "recuperacao_ativa": "1. Como o verbo hebraico bārāʾ (Gn 1.1) sustenta a doutrina da criação ex nihilo?\n2. Por que Gn 3.15 é chamado de Protoevangelho?\n3. Como a narrativa de José (Gn 50.20) ilustra a providência soberana de Deus?",
+        "sintese_final": ""
+      },
+      "pericopes": []
+    },
+    {
+      "id": "jhn",
+      "status": "nao_iniciado",
+      "sections": {
+        "autoria": "Tradicionalmente atribuído ao apóstolo João, filho de Zebedeu ('o discípulo a quem Jesus amava', Jo 21.20–24), testemunhado por Irineu de Lyon (discípulo de Policarpo, que conheceu João).",
+        "datacao": "Entre 80 e 95 d.C. (em Éfeso), sendo o último dos quatro Evangelhos canônicos a ser redigido.",
+        "destinatarios": "Igrejas da Ásia Menor (judeus da diáspora e gentios tementes a Deus), em contexto de crescente separação entre sinagoga e igreja após a destruição do Templo (70 d.C.).",
+        "proposito": "Declarado explicitamente em Jo 20.31: 'Estes, porém, foram registrados para que creiais que Jesus é o Cristo, o Filho de Deus, e para que, crendo, tenhais vida em seu nome.'",
+        "genero": "Evangelho teológico-narrativo altamente simbólico e reflexivo, estruturado ao redor de 7 sinais (sēmeia) e 7 declarações 'Eu Sou' (Egō Eimi).",
+        "estrutura": "• Prólogo (1.1–18): o Verbo eterno encarnado.\n• Livro dos Sinais (1.19–12.50): 7 sinais públicos e discursos nas festas judaicas.\n• Livro da Glória (13.1–20.31): Discurso do Cenáculo, Oração Sacerdotal (cap. 17), Paixão e Ressurreição.\n• Epílogo (21.1–25): restauração de Pedro.",
+        "temas": "Divindade e preexistência do Logos; encarnação; novo nascimento; vida eterna já inaugurada; o Espírito Paracleto; unidade dos crentes no amor trinitário.",
+        "linguas_originais": "• λόγος (logos, G3056) — Verbo eterno e pessoal (Jo 1.1, 14).\n• παράκλητος (paraklētos, G3875) — Advogado/Consolador (Jo 14–16).\n• ἀγάπη (agapē, G26) — amor sacrificial trinitário (Jo 3.16; 13.34).",
+        "bibliografia": "• Domínio Público (no Scriptorium): João Crisóstomo (Homilies on John, NPNF1-14, CCEL).\n• Referências acadêmicas: D. A. Carson (O Comentário de João — Shedd/Vida Nova); Andreas J. Köstenberger (BECNT); Leon Morris (NICNT).",
+        "recuperacao_ativa": "1. Como João Crisóstomo distingue eternidade e coeternidade em Jo 1.1?\n2. Qual a função teológica dos 7 sinais no Evangelho de João?",
+        "sintese_final": ""
+      },
+      "pericopes": []
+    },
+    {
+      "id": "eph",
+      "status": "nao_iniciado",
+      "sections": {
+        "autoria": "Apóstolo Paulo (Ef 1.1; 3.1), escrita durante seu aprisionamento em Roma (c. 60–62 d.C.) junto com Colossenses, Filipenses e Filemom (Epístolas da Prisão).",
+        "datacao": "c. 60–62 d.C., durante a primeira prisão romana de Paulo (At 28).",
+        "destinatarios": "Igreja em Éfeso e igrejas vizinhas da província romana da Ásia (alguns manuscritos antigos omitem 'em Éfeso' em 1.1, sugerindo uso como carta circular).",
+        "proposito": "Expandir a visão dos crentes sobre a grandeza cósmica de Cristo, a graça soberana na salvação, a reconciliação de judeus e gentios em um só Corpo (a Igreja) e o andar prático digno da vocação.",
+        "estrutura": "• Parte I — Indicativo da Graça (Ef 1–3): bênçãos trinitárias (1), da morte espiritual à graça (2.1–10), um só povo em Cristo (2.11–22), o mistério do evangelho e oração (3).\n• Parte II — Imperativo da Vida Cristã (Ef 4–6): unidade e dons (4.1–16), novo homem (4.17–5.21), família cristã (5.22–6.9), armadura de Deus (6.10–20).",
+        "temas": "Eleição em Cristo; união com Cristo ('em Cristo' ocorre mais de 30 vezes); salvação pela graça mediante a fé; eclesiologia (Igreja como corpo, templo e noiva); batalha espiritual.",
+        "bibliografia": "• Domínio Público (no Scriptorium): João Calvino (Commentary on Ephesians, CCEL).\n• Referências acadêmicas: Peter T. O'Brien (Pillar — Vida Nova); Frank Thielman (BECNT); John Stott (A Mensagem de Efésios).",
+        "recuperacao_ativa": "1. Como Paulo articula o indicativo (caps. 1–3) e o imperativo (caps. 4–6) em Efésios?\n2. Em Ef 2.8–10, qual é a relação exata entre graça, fé e boas obras?",
+        "sintese_final": ""
+      },
+      "pericopes": []
+    }
+  ]
+}
