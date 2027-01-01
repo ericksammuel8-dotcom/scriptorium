@@ -17,6 +17,8 @@ import { renderLexicon } from './modules/lexicon.js';
 import { renderAtlas } from './modules/atlas.js';
 import { renderReports } from './modules/reports.js';
 import { renderBibleReader } from './modules/bible-reader.js';
+import { renderCoramDeo } from './modules/coram-deo.js';
+import { renderCoupleStudy } from './modules/couple-study.js';
 
 const ROUTE_TITLES = {
   dashboard: 'Painel Pessoal',
@@ -31,6 +33,8 @@ const ROUTE_TITLES = {
   active: 'Dúvidas, Discursivas, Memória & Diário',
   reports: 'Relatórios Analíticos de Aprendizado',
   theology: 'Biblioteca Teológica & Comentários Bíblicos',
+  'coram-deo': 'Coram Deo · Estúdio & Inteligência Editorial',
+  casal: 'Érick & Thaís · Estudo a Dois',
   timeline: 'Linha do Tempo Histórica e Intelectual',
   century21: 'Teologia e Movimentos do Século XXI',
   encyclopedia: 'Enciclopédia Espiritual & Orações',
@@ -39,7 +43,7 @@ const ROUTE_TITLES = {
 };
 
 async function loadStaticCatalogs() {
-  const [booksRes, modRes, themeRes, libRes, primaryRes, prayersRes, comRes, acadRes, c21Res, tlRes, lexRes, atlasRes, guidesRes, starterRes] = await Promise.all([
+  const [booksRes, modRes, themeRes, libRes, primaryRes, prayersRes, comRes, acadRes, c21Res, tlRes, lexRes, atlasRes, guidesRes, starterRes, coramRes, coupleRes] = await Promise.all([
     fetch('./data/bible/books-66.json').then((r) => r.json()),
     fetch('./data/theology/modules-12.json').then((r) => r.json()),
     fetch('./data/encyclopedia/spiritual-themes.json').then((r) => r.json()),
@@ -53,7 +57,9 @@ async function loadStaticCatalogs() {
     fetch('./data/bible/lexicon.json').then((r) => r.json()),
     fetch('./data/bible/atlas.json').then((r) => r.json()),
     fetch('./data/bible/book-guides.json').then((r) => r.json()),
-    fetch('./data/study/starter-pack.json').then((r) => r.json())
+    fetch('./data/study/starter-pack.json').then((r) => r.json()),
+    fetch('./data/coram-deo/studio-hub.json').then((r) => r.json()),
+    fetch('./data/study/couple-study.json').then((r) => r.json())
   ]);
   return {
     books: booksRes.books,
@@ -70,12 +76,14 @@ async function loadStaticCatalogs() {
     lexicon: lexRes,
     atlas: atlasRes,
     bookGuides: guidesRes.guides || [],
-    starterPack: starterRes
+    starterPack: starterRes,
+    coramDeoHub: coramRes,
+    coupleStudy: coupleRes
   };
 }
 
 async function seedVerifiedPrimarySources(catalogs) {
-  const alreadySeeded = await getMeta('primarySourcesSeededV4', false);
+  const alreadySeeded = await getMeta('primarySourcesSeededV5', false);
   if (alreadySeeded) return;
 
   for (const work of catalogs.primarySources) {
@@ -114,7 +122,7 @@ async function seedVerifiedPrimarySources(catalogs) {
     }
   }
 
-  await setMeta('primarySourcesSeededV4', true);
+  await setMeta('primarySourcesSeededV5', true);
 }
 
 async function seedJanuary2027Starter() {
@@ -344,6 +352,12 @@ async function init() {
           break;
         case 'theology':
           await renderTheologyLibrary(viewEl, ctx);
+          break;
+        case 'coram-deo':
+          await renderCoramDeo(viewEl, ctx);
+          break;
+        case 'casal':
+          await renderCoupleStudy(viewEl, ctx);
           break;
         case 'timeline':
           await renderTimeline(viewEl, ctx);

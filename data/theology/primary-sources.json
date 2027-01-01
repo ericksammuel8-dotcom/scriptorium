@@ -594,6 +594,126 @@
       "translationText": "[Tradução para o português — Scriptorium, a partir da edição em inglês na CCEL]\n\nA fé é uma confiança viva e deliberada na graça de Deus, tão segura que morreria mil vezes por essa confiança. E tal confiança e experiência da graça divina tornam o homem alegre, ousado e jubiloso diante de Deus e de todas as criaturas — tudo isso o Espírito Santo opera na fé. Assim, sem coerção, o homem torna-se disposto e alegre em fazer o bem a todos, servir a todos e suportar tudo, pelo amor e louvor de Deus que lhe mostrou tamanha graça. Portanto, é impossível separar as obras da fé — tão impossível quanto separar o calor e o brilho do fogo.\n\nEncontramos nesta carta o mais rico ensino possível sobre o que o cristão precisa saber: o sentido da lei, do Evangelho, do pecado, da graça, da fé, da justiça, de Cristo, de Deus, das boas obras, do amor, da esperança e da cruz... Parece, pois, que São Paulo, ao escrever esta epístola, quis compor um compêndio de todo o ensino cristão e evangélico que fosse também uma introdução a todo o Antigo Testamento. Por isso, todo cristão deveria fazer desta carta o objeto habitual e constante do seu estudo.",
       "commentary": "Nota editorial: Leitura obrigatória para abrir o estudo de Romanos em Janeiro de 2027. Foi ouvindo a leitura deste prefácio em Aldersgate (1738) que o coração de John Wesley foi 'estranhamente aquecido'.",
       "aiAnalysis": ""
+    },
+    {
+      "id": "src_abba_moses_basket",
+      "title": "Apophthegmata Patrum (Moisés 2) — O Cesto Furado e o Julgamento Hipócrita",
+      "author": "Abba Moisés, o Etíope (Pais do Deserto)",
+      "era": "Séc. IV–V (Deserto de Scetis, Egito)",
+      "traditionModuleId": "pais-deserto",
+      "genre": "Apotegma (dito narrativo dos Pais do Deserto)",
+      "themes": [
+        "julgamento",
+        "orgulho",
+        "humildade",
+        "perdão"
+      ],
+      "biblicalRefs": [
+        "Mt 7.1–5",
+        "Rm 2.1",
+        "Gl 6.1"
+      ],
+      "language": "Grego (Apophthegmata, coleção alfabética) / Inglês (tradição clássica) / Português (Tradução Scriptorium)",
+      "edition": "Apophthegmata Patrum, Coleção Alfabética, Moisés 2 (variantes: cesto furado com areia / jarro furado com água)",
+      "location": "Acervo digital interno (data/theology/primary-sources.json)",
+      "sourceUrl": "https://desertfathersgarden.org/",
+      "licenseType": "Domínio Público (texto histórico antigo; nota de variantes registrada)",
+      "provenance": "Tradição dos Apophthegmata Patrum · Projeto Coram Deo EP001",
+      "isPrimarySource": true,
+      "originalText": "A brother sinned and the priest told Abba Moses to come to the assembly and judge him; he came carrying a leaking basket of sand, and said, \"My sins run out behind me and I do not see them, and today I come to judge another.\" They let the man alone.\n\n[Nota de variante textual: outras recensões antigas mencionam um jarro/odre furado cheio de água carregado nas costas.]",
+      "translationText": "[Tradução para o português — Scriptorium, preservando a concisão do apotegma]\n\nUm irmão pecou, e o presbítero convocou Abba Moisés para comparecer à assembleia e julgá-lo. Ele chegou carregando um cesto furado cheio de areia que escorria atrás de si, e disse: \"Os meus pecados escorrem atrás de mim e eu não os vejo; e hoje venho julgar os pecados de outro.\" Ao ouvirem isso, deixaram o irmão em paz (perdoando-o).",
+      "commentary": "Nota teológica (Coram Deo EP001): Base bíblica em Mateus 7.1–5 e Romanos 2.1. O apotegma confronta o julgamento hipócrita e autossuficiente, não abolindo o discernimento nem a disciplina amorosa (Gl 6.1), mas lembrando que quem corrige também depende da misericórdia de Deus.",
+      "aiAnalysis": ""
+    },
+    {
+      "id": "src_abba_macarius_dead",
+      "title": "Apophthegmata Patrum (Macário 23) — O Que os Mortos Ensinaram sobre Elogios e Insultos",
+      "author": "Abba Macário do Egito (Pais do Deserto)",
+      "era": "Séc. IV (Deserto de Scetis, Egito)",
+      "traditionModuleId": "pais-deserto",
+      "genre": "Apotegma (dito narrativo dos Pais do Deserto)",
+      "themes": [
+        "aprovação",
+        "vaidade",
+        "humildade",
+        "orgulho"
+      ],
+      "biblicalRefs": [
+        "Gl 1.10",
+        "Rm 6.11",
+        "1Co 4.3–4"
+      ],
+      "language": "Grego (Apophthegmata, Macário 23) / Inglês (James O. Hannay, 1904) / Português (Tradução Scriptorium)",
+      "edition": "James O. Hannay, The Wisdom of the Desert (London, 1904, Domínio Público)",
+      "location": "Acervo digital interno (data/theology/primary-sources.json)",
+      "sourceUrl": "https://www.ecatholic2000.com/cts/untitled-650.shtml",
+      "licenseType": "Domínio Público (ed. 1904)",
+      "provenance": "The Wisdom of the Desert (1904) · Projeto Coram Deo EP002",
+      "isPrimarySource": true,
+      "originalText": "A brother once came to the abbot Macarius and said to him, 'Master, speak some word of exhortation to me, that, obeying it, I may be saved.' St. Macarius answered him, 'Go to the tombs and attack the dead with insults.' The brother wondered at the word. Nevertheless he went, as he was bidden, and cast stones at the tombs, railing upon the dead. Then returning, he told what he had done. Macarius asked him, 'Did the dead notice what you did?' And he replied, 'They did not notice me.' 'Go, then, again,' said Macarius, 'and this time praise them.' The brother, wondering yet more, went and praised the dead, calling them just men, apostles, saints. Returning, he told what he had done, saying, 'I have praised the dead.' Macarius asked him, 'Did they reply to you?' And he said, 'They did not reply to me.' Then said Macarius, 'You know what insults you have heaped on them and with what praises you have flattered them, and yet they never spoke to you. If you desire salvation, you must be like these dead. You must think nothing of the wrongs men do to you, nor of the praises they offer you. Be like the dead. Thus you may be saved.'",
+      "translationText": "[Tradução para o português — Scriptorium, a partir de James O. Hannay (1904)]\n\nUm irmão aproximou-se do abade Macário e lhe disse: \"Mestre, dize-me uma palavra para que, obedecendo-a, eu seja salvo.\" Macário respondeu: \"Vai aos túmulos e insulta os mortos.\" O irmão espantou-se, mas obedeceu: foi, atirou pedras e cobriu os mortos de ofensas. Voltando, contou o que fizera. Macário perguntou: \"Eles te responderam?\" — \"Não me deram atenção.\" — \"Vai outra vez\", disse Macário, \"e agora elogia-os.\" O irmão foi e os chamou de justos, apóstolos e santos. Ao voltar, Macário perguntou: \"Responderam-te?\" — \"Nada disseram.\" Então Macário concluiu: \"Viste quantos insultos lhes lançaste e com quantos elogios os bajulaste, e nunca responderam. Se queres viver diante de Deus, não te deixes governar nem pelas ofensas dos homens nem pelos seus aplausos.\"",
+      "commentary": "Nota teológica (Coram Deo EP002): Base bíblica em Gálatas 1.10 e 1Co 4.3–4. Em perspectiva reformada, a salvação não provém da indiferença ascética, mas da graça em Cristo; a lição de Macário é libertadora contra a escravidão moderna aos elogios e críticas nas redes sociais, sem rejeitar correções legítimas.",
+      "aiAnalysis": ""
+    },
+    {
+      "id": "src_burroughs_contentment",
+      "title": "A Joia Rara do Contentamento Cristão (Cap. I) — A Definição Clássica do Contentamento",
+      "author": "Jeremiah Burroughs",
+      "era": "1648 (Puritanismo Inglês · Assembleia de Westminster)",
+      "traditionModuleId": "puritanismo",
+      "genre": "Tratado pastoral puritano sobre Filipenses 4.11",
+      "themes": [
+        "contentamento",
+        "desejos",
+        "sofrimento",
+        "graça"
+      ],
+      "biblicalRefs": [
+        "Fp 4.11–13",
+        "1Tm 6.6–8",
+        "Hb 13.5"
+      ],
+      "language": "Inglês (1648, Domínio Público) / Português (Tradução Scriptorium)",
+      "edition": "The Rare Jewel of Christian Contentment (London, 1648), Chapter 1",
+      "location": "Acervo digital interno (data/theology/primary-sources.json)",
+      "sourceUrl": "https://www.apuritansmind.com/puritan-favorites/jeremiah-burroughs-1599-1646/the-rare-jewel-of-christian-contentment-excerpt-by-jeremiah-burroughs/",
+      "licenseType": "Domínio Público (1648)",
+      "provenance": "Clássico Puritano (1648) · Série Coram Deo 'A Escola do Contentamento'",
+      "isPrimarySource": true,
+      "originalText": "I offer the following description: Christian contentment is that sweet, inward, quiet, gracious frame of spirit, which freely submits to and delights in God's wise and fatherly disposal in every condition.",
+      "translationText": "[Tradução para o português — Scriptorium, a partir da edição original de 1648]\n\nOfereço a seguinte definição: O contentamento cristão é aquela disposição doce, interior, serena e graciosa do espírito, que se submete livremente e se deleita na sábia e paternal disposição de Deus em toda e qualquer condição.",
+      "commentary": "Nota editorial: Burroughs, membro da Assembleia de Westminster, expõe Filipenses 4.11 mostrando que o contentamento não é estoicismo frio nem passividade, mas descanso alegre na providência paternal de Deus — ensinado na 'escola de Cristo'.",
+      "aiAnalysis": ""
+    },
+    {
+      "id": "src_tolstoy_how_much_land",
+      "title": "De Quanta Terra Precisa o Homem? (1886) — A Parábola da Avareza e da Finitude",
+      "author": "Liev Tolstói",
+      "era": "1886 (Literatura Clássica Russa)",
+      "traditionModuleId": "filosofia-literatura",
+      "genre": "Conto parabólico / Literatura clássica",
+      "themes": [
+        "avareza",
+        "desejos",
+        "morte",
+        "contentamento"
+      ],
+      "biblicalRefs": [
+        "Lc 12.15–21",
+        "Ec 5.10",
+        "Mt 16.26"
+      ],
+      "language": "Russo (1886) / Inglês (Project Gutenberg #6157) / Português (Tradução Scriptorium)",
+      "edition": "What Men Live By, and Other Tales — Project Gutenberg eBook #6157",
+      "location": "Acervo digital interno (data/theology/primary-sources.json)",
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/6157/pg6157-images.html",
+      "licenseType": "Domínio Público (Project Gutenberg)",
+      "provenance": "Project Gutenberg #6157 · Série Coram Deo 'Cristianismo e Literatura'",
+      "isPrimarySource": true,
+      "originalText": "Six feet from his head to his heels was all he needed.",
+      "translationText": "[Tradução para o português — Scriptorium, a partir de Project Gutenberg #6157]\n\n\"Seis pés da cabeça aos calcanhares era toda a terra de que ele precisava.\"\n\n(Fecho célebre do conto em que o camponês Pahóm corre até a exaustão mortal para cercar o máximo possível de terras antes do pôr do sol, descobrindo no fim que a cobiça sem freio termina numa cova de dois metros.)",
+      "commentary": "Nota editorial (Coram Deo — Cristianismo e Literatura): Interlocutor literário poderoso para dialogar com a parábola do rico insensato (Lc 12.15–21) e Eclesiastes 5.10. Lembramos, com discernimento reformado, que a inclusão literária de Tolstói não implica adesão às suas visões teológicas tardias.",
+      "aiAnalysis": ""
     }
   ]
 }

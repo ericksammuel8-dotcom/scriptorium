@@ -3,15 +3,191 @@
   "title": "Enciclopédia Temática da Vida Espiritual",
   "note": "Cada tema funciona como um nó estrutural do grafo de conhecimento. Preencha com passagens bíblicas verificadas, citações de fontes primárias com edição/licença e reflexões próprias.",
   "themes": [
-    { "id": "oracao", "name": "Oração", "latinOrGreek": "proseuchē / oratio", "focus": "Comunhão com Deus, adoração, confissão, intercessão e perseverança." },
-    { "id": "acedia", "name": "Acédia", "latinOrGreek": "akēdia", "focus": "Tédio espiritual, dispersão, torpor da alma e vigilância diante da indolência." },
-    { "id": "orgulho", "name": "Orgulho", "latinOrGreek": "hyperēphania / superbia", "focus": "Raiz da autonomia diante de Deus, vanglória e soberba intelectual ou espiritual." },
-    { "id": "contentamento", "name": "Contentamento", "latinOrGreek": "autarkeia", "focus": "Repouso na providência divina em abundância e escassez." },
-    { "id": "humildade", "name": "Humildade", "latinOrGreek": "tapeinophrosynē / humilitas", "focus": "Verdadeiro conhecimento de Deus e de si mesmo; mansidão e dependência." },
-    { "id": "pecado", "name": "Pecado", "latinOrGreek": "hamartia", "focus": "Natureza, corrupção, culpa, mortificação e arrependimento contínuo." },
-    { "id": "tentacao", "name": "Tentação", "latinOrGreek": "peirasmos", "focus": "Provação, sedução do coração, discernimento e resistência pela Palavra." },
-    { "id": "sofrimento", "name": "Sofrimento", "latinOrGreek": "pathēma", "focus": "Aflição, providência, lamento bíblico, cruz e consolação escatológica." },
-    { "id": "santificacao", "name": "Santificação", "latinOrGreek": "hagiasmos", "focus": "União com Cristo, obra do Espírito, meios de graça e conformação à imagem do Filho." },
-    { "id": "afeicoes", "name": "Afeições", "latinOrGreek": "affectus", "focus": "Ordenação do coração, amor a Deus, temor reverente e discernimento das afeições religiosas." }
+    {
+      "id": "oracao",
+      "name": "Oração",
+      "latinOrGreek": "proseuchē / oratio",
+      "focus": "Comunhão com Deus, adoração, confissão, intercessão e perseverança."
+    },
+    {
+      "id": "acedia",
+      "name": "Acédia",
+      "latinOrGreek": "akēdia",
+      "focus": "Tédio espiritual, dispersão, torpor da alma e vigilância diante da indolência."
+    },
+    {
+      "id": "orgulho",
+      "name": "Orgulho",
+      "latinOrGreek": "hyperēphania / superbia",
+      "focus": "Raiz da autonomia diante de Deus, vanglória e soberba intelectual ou espiritual."
+    },
+    {
+      "id": "contentamento",
+      "name": "Contentamento",
+      "latinOrGreek": "autarkeia",
+      "focus": "Repouso na providência divina em abundância e escassez."
+    },
+    {
+      "id": "humildade",
+      "name": "Humildade",
+      "latinOrGreek": "tapeinophrosynē / humilitas",
+      "focus": "Verdadeiro conhecimento de Deus e de si mesmo; mansidão e dependência."
+    },
+    {
+      "id": "pecado",
+      "name": "Pecado",
+      "latinOrGreek": "hamartia",
+      "focus": "Natureza, corrupção, culpa, mortificação e arrependimento contínuo."
+    },
+    {
+      "id": "tentacao",
+      "name": "Tentação",
+      "latinOrGreek": "peirasmos",
+      "focus": "Provação, sedução do coração, discernimento e resistência pela Palavra."
+    },
+    {
+      "id": "sofrimento",
+      "name": "Sofrimento",
+      "latinOrGreek": "pathēma",
+      "focus": "Aflição, providência, lamento bíblico, cruz e consolação escatológica."
+    },
+    {
+      "id": "santificacao",
+      "name": "Santificação",
+      "latinOrGreek": "hagiasmos",
+      "focus": "União com Cristo, obra do Espírito, meios de graça e conformação à imagem do Filho."
+    },
+    {
+      "id": "afeicoes",
+      "name": "Afeições",
+      "latinOrGreek": "affectus",
+      "focus": "Ordenação do coração, amor a Deus, temor reverente e discernimento das afeições religiosas."
+    },
+    {
+      "id": "julgamento",
+      "name": "Julgamento",
+      "latinOrGreek": "krinō / iudicium",
+      "focus": "Contraste entre julgamento hipócrita (Mt 7.1–5; Abba Moisés) e discernimento amoroso que visa restaurar (Gl 6.1)."
+    },
+    {
+      "id": "ira",
+      "name": "Ira",
+      "latinOrGreek": "orgē / ira",
+      "focus": "Indignação justa vs. ira pecaminosa que dá lugar ao diabo (Ef 4.26–27; Tg 1.19–20; Evágrio)."
+    },
+    {
+      "id": "inveja",
+      "name": "Inveja",
+      "latinOrGreek": "phthonos / invidia",
+      "focus": "Tristeza diante do bem alheio; curada pela gratidão, amor fraterno (1Co 13.4) e contentamento na providência."
+    },
+    {
+      "id": "vaidade",
+      "name": "Vaidade",
+      "latinOrGreek": "kenodoxia / vanitas",
+      "focus": "Busca de glória vazia e aplauso humano; confronto com a fugacidade (Ec 1.2) e o olhar de Deus em secreto (Mt 6.1)."
+    },
+    {
+      "id": "aprovacao",
+      "name": "Aprovação",
+      "latinOrGreek": "anthrōpareskia",
+      "focus": "Temor dos homens e dependência emocional de elogios e críticas (Gl 1.10; Abba Macário, Dito 23)."
+    },
+    {
+      "id": "avareza",
+      "name": "Avareza",
+      "latinOrGreek": "philargyria / avaritia",
+      "focus": "Amor ao dinheiro e ilusão de segurança na acumulação (1Tm 6.10; Lc 12.15; Tolstói)."
+    },
+    {
+      "id": "gula",
+      "name": "Gula",
+      "latinOrGreek": "gastrimargia / gula",
+      "focus": "Falta de domínio próprio diante dos apetites físicos e digitais; temperança e gratidão (1Co 9.27; Fp 3.19)."
+    },
+    {
+      "id": "desejos",
+      "name": "Desejos",
+      "latinOrGreek": "epithymia / desiderium",
+      "focus": "Anatomia dos desejos fabricados e desordenados (Tg 4.1–3; Agostinho) reordenados pelo amor supremo a Deus."
+    },
+    {
+      "id": "silencio",
+      "name": "Silêncio",
+      "latinOrGreek": "hēsychia / silentium",
+      "focus": "Recolhimento interior para ouvir a Palavra e escapar da agitação ruidosa (Sl 46.10; Ec 5.2; Pascal)."
+    },
+    {
+      "id": "solitude",
+      "name": "Solitude",
+      "latinOrGreek": "erēmos / solitudo",
+      "focus": "Retirar-se intencionalmente para estar a sós com o Pai, à imitação de Jesus (Mc 1.35; Lc 5.16), sem isolacionismo."
+    },
+    {
+      "id": "vigilancia",
+      "name": "Vigilância",
+      "latinOrGreek": "nēpsis / vigilantia",
+      "focus": "Guarda sóbria do coração e dos pensamentos (Pv 4.23; 1Pe 5.8; Santo Antão)."
+    },
+    {
+      "id": "arrependimento",
+      "name": "Arrependimento",
+      "latinOrGreek": "metanoia / šûb",
+      "focus": "Mudança profunda de mente, afetos e direção rumo a Deus pela graça (Sl 51; 2Co 7.10; Lutero Tese 1)."
+    },
+    {
+      "id": "graca",
+      "name": "Graça",
+      "latinOrGreek": "charis / gratia",
+      "focus": "Favor imerecido e poder soberano de Deus que justifica, regenera e sustenta (Rm 3.24; Ef 2.8–10; Agostinho)."
+    },
+    {
+      "id": "perdao",
+      "name": "Perdão",
+      "latinOrGreek": "aphesis / remissio",
+      "focus": "Absolvição divina na cruz de Cristo como fonte e medida do perdão mútuo na igreja e no lar (Ef 4.32; Mt 18)."
+    },
+    {
+      "id": "vocacao",
+      "name": "Vocação",
+      "latinOrGreek": "klēsis / vocatio",
+      "focus": "Todo trabalho legítimo exercido com excelência e integridade como serviço Coram Deo (Cl 3.23; Reforma Protestante)."
+    },
+    {
+      "id": "tempo",
+      "name": "Tempo",
+      "latinOrGreek": "kairos / tempus",
+      "focus": "Remir o tempo com sabedoria diante da brevidade da vida (Sl 90.12; Ef 5.15–16; Sêneca em diálogo crítico)."
+    },
+    {
+      "id": "morte",
+      "name": "Morte",
+      "latinOrGreek": "thanatos / mors",
+      "focus": "Finitude humana à luz da vitória da ressurreição de Cristo (1Co 15.55–57; Fp 1.21; memento mori cristão)."
+    },
+    {
+      "id": "esperanca",
+      "name": "Esperança",
+      "latinOrGreek": "elpis / spes",
+      "focus": "Confiança firme na promessa de Deus e nos Novos Céus e Nova Terra (Rm 8.24–25; 1Pe 1.3; Ap 21)."
+    },
+    {
+      "id": "familia",
+      "name": "Família",
+      "latinOrGreek": "oikos / familia",
+      "focus": "Aliança conjugal, discipulado no lar e hospitalidade cristã (Dt 6.6–9; Ef 5.21–6.4; 1Pe 3.1–7)."
+    },
+    {
+      "id": "comunidade",
+      "name": "Comunidade",
+      "latinOrGreek": "koinōnia / communio",
+      "focus": "Vida no Corpo de Cristo: exortação mútua, carregar cargas juntos e perseverança (At 2.42; Gl 6.2; Hb 10.24–25)."
+    },
+    {
+      "id": "habitos",
+      "name": "Hábitos",
+      "latinOrGreek": "askēsis / habitus",
+      "focus": "Liturgias cotidianas e disciplinas espirituais que formam o caráter sob a graça do Espírito (1Tm 4.7–8; Bento)."
+    }
   ]
 }

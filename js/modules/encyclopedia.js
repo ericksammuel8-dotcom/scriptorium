@@ -9,7 +9,7 @@ const FORMATION_TRACKS = [
     eyebrow: 'Séc. IV–V · Egito, Síria e Gália',
     summary: 'O combate interior contra a acédia, a dispersão mental e os pensamentos invasivos; o exame escrito da alma (Antão do Deserto), a oração incessante enraizada nos Salmos (Sl 70.1) e a sobriedade do coração.',
     discernment: 'Perspectiva Reformada: Acolhemos a profundidade psicológica e a disciplina de oração dos Pais do Deserto, rejeitando qualquer tendência semipelagiana de autossuficiência e fundamentando toda mortificação na graça soberana em Cristo.',
-    workIds: ['src_athanasius_life_antony', 'src_cassian_acedia', 'src_cassian_conferences_prayer']
+    workIds: ['src_abba_moses_basket', 'src_abba_macarius_dead', 'src_athanasius_life_antony', 'src_cassian_acedia', 'src_cassian_conferences_prayer']
   },
   {
     id: 'monastica',
@@ -23,9 +23,9 @@ const FORMATION_TRACKS = [
     id: 'puritana',
     label: 'Piedade Reformada & Puritanismo',
     eyebrow: 'Séc. XVI–XVIII · Wittenberg, Genebra, Inglaterra e Nova Inglaterra',
-    summary: 'União inseparável entre exegese rigorosa e piedade ardente: fé viva em Lutero (Prefácio a Romanos), conhecimento de Deus em Calvino, mortificação do pecado em Owen, meditação celestial em Baxter e santas afeições em Edwards.',
+    summary: 'União inseparável entre exegese rigorosa e piedade ardente: fé viva em Lutero (Prefácio a Romanos), conhecimento de Deus em Calvino, contentamento em Burroughs, mortificação do pecado em Owen, meditação celestial em Baxter e santas afeições em Edwards.',
     discernment: 'Perspectiva Reformada: Mostra o equilíbrio maduro entre doutrina sólida (cabeça), afeições ordenadas pela Palavra (coração) e obediência concreta (mãos).',
-    workIds: ['src_luther_preface_romans', 'src_calvin_institutes_1_1', 'src_owen_mortification_2', 'src_baxter_saints_rest_meditation', 'src_edwards_affections_1']
+    workIds: ['src_luther_preface_romans', 'src_calvin_institutes_1_1', 'src_burroughs_contentment', 'src_owen_mortification_2', 'src_baxter_saints_rest_meditation', 'src_edwards_affections_1']
   }
 ];
 

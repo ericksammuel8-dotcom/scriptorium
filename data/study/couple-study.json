@@ -1,0 +1,199 @@
+{
+  "schemaVersion": 1,
+  "title": "Érick & Thaís — Estudo a Dois 2027",
+  "subtitle": "Leitura das Escrituras, conversa honesta e oração no lar Coram Deo",
+  "encounters": [
+    {
+      "id": "casal_01",
+      "month": "Janeiro · Encontro 1",
+      "title": "Graça que Não Condena — O Evangelho no Nosso Lar",
+      "reference": "Rm 8.1–17",
+      "bookId": "rom",
+      "chapter": 8,
+      "theme": "Graça, Adoção e Segurança",
+      "context": "Alinhado ao estudo de Romanos em Janeiro/2027: antes de qualquer tarefa ou cobrança no casamento, lembramos que em Cristo não há condenação e somos filhos amados pelo mesmo Pai.",
+      "questions": [
+        "Em que áreas do nosso cotidiano temos vivido mais sob culpa/cobrança do que sob a segurança de Rm 8.1?",
+        "Como o fato de sermos co-herdeiros com Cristo (v. 17) muda a forma como nos tratamos em dias cansativos?",
+        "Pelo que podemos agradecer juntos hoje como evidência da presença do Espírito no nosso lar?"
+      ],
+      "prayerPrompt": "Orem agradecendo pela graça que justifica e pedindo que a atmosfera do lar seja marcada por paz e misericórdia, não por condenação."
+    },
+    {
+      "id": "casal_02",
+      "month": "Janeiro · Encontro 2",
+      "title": "A Aliança da Criação — Uma Só Carne Diante de Deus",
+      "reference": "Gn 2.18–25",
+      "bookId": "gen",
+      "chapter": 2,
+      "theme": "Aliança e Propósito do Casamento",
+      "context": "Antes da Queda, Deus institui o casamento como parceria complementar ('auxiliadora idônea', ʿēzer kĕnegdô — termo usado até para Deus ajudando Israel!) e unidade sem vergonha.",
+      "questions": [
+        "O que significa, na prática da nossa semana, ser 'parceiro idôneo' um para o outro?",
+        "Onde precisamos proteger mais a nossa unidade ('deixará... e se unirá') contra distrações ou pressões externas?",
+        "Qual hábito simples podemos cultivar juntos em 2027 para fortalecer nossa intimidade espiritual?"
+      ],
+      "prayerPrompt": "Consagrem o casamento em 2027 ao Senhor, pedindo unidade de coração, proteção e alegria mútua."
+    },
+    {
+      "id": "casal_03",
+      "month": "Fevereiro · Encontro 3",
+      "title": "O Grande Mistério — Cristo e a Igreja no Casamento",
+      "reference": "Ef 5.21–33",
+      "bookId": "eph",
+      "chapter": 5,
+      "theme": "Amor Sacrificial e Respeito",
+      "context": "Paulo fundamenta toda a dinâmica conjugal no temor de Cristo (v. 21): amor sacrificial que lava e cuida (como Cristo amou a Igreja) e respeito confiante.",
+      "questions": [
+        "De que maneira concreta você se sente mais amado(a) e cuidado(a) nesta fase da nossa vida?",
+        "Qual sacrifício pequeno e cotidiano o Senhor tem nos convidado a fazer pelo bem um do outro?",
+        "Como o nosso casamento pode refletir melhor a graça de Cristo para quem convive conosco?"
+      ],
+      "prayerPrompt": "Orem um pelo outro em voz alta, pedindo que Cristo capacite amor abnegado, ternura e respeito genuíno."
+    },
+    {
+      "id": "casal_04",
+      "month": "Março · Encontro 4",
+      "title": "Fidelidade e Providência — A Bondade Leal (Ḥesed) no Cotidiano",
+      "reference": "Rt 1.16–18; 2.1–12",
+      "bookId": "rut",
+      "chapter": 1,
+      "theme": "Lealdade e Providência",
+      "context": "O livro de Rute celebra o ḥesed — bondade leal que não abandona nas estações difíceis — e a providência silenciosa de Deus trabalhando nos detalhes comuns.",
+      "questions": [
+        "Em que momentos recentes vimos a providência silenciosa de Deus cuidando da nossa casa?",
+        "Como podemos praticar ḥesed (fidelidade generosa) um com o outro e com nossas famílias de origem?",
+        "Há alguma área em que precisamos renovar nossa confiança na provisão do Senhor?"
+      ],
+      "prayerPrompt": "Agradeçam pelas providências passadas e entreguem ao Senhor os projetos e incertezas do mês."
+    },
+    {
+      "id": "casal_05",
+      "month": "Abril · Encontro 5",
+      "title": "A Anatomia do Amor que Persevera",
+      "reference": "1Co 13.1–13",
+      "bookId": "1co",
+      "chapter": 13,
+      "theme": "Amor Prático e Paciência",
+      "context": "Em 1 Coríntios 13, o amor (agapē) não é sentimento romântico abstrato, mas verbos concretos: é paciente, benigno, não se ressente do mal, tudo sofre e tudo crê.",
+      "questions": [
+        "Qual das características de 1Co 13.4–7 tem sido mais fácil e qual tem sido mais desafiadora para nós?",
+        "Existe algum pequeno ressentimento guardado ('não se ressente do mal') que precisamos entregar hoje em perdão?",
+        "Como podemos celebrar e elogiar mais um ao outro nesta semana?"
+      ],
+      "prayerPrompt": "Peçam ao Espírito Santo que derrame o amor de 1Co 13 no coração de ambos, curando impaciência e ressentimentos."
+    },
+    {
+      "id": "casal_06",
+      "month": "Maio · Encontro 6",
+      "title": "Conversa Mansa, Perdão Rápido e Ira Controlada",
+      "reference": "Ef 4.25–32",
+      "bookId": "eph",
+      "chapter": 4,
+      "theme": "Comunicação e Perdão",
+      "context": "Paulo dá regras de ouro para a saúde emocional do lar: falar a verdade em amor, não deixar o sol se pôr sobre a ira, usar palavras que edificam e perdoar como Deus nos perdoou em Cristo.",
+      "questions": [
+        "Como costumamos reagir quando estamos cansados ou frustrados — e como podemos melhorar nossa escuta?",
+        "Qual é o nosso combinado prático para não deixar o sol se pôr sobre uma mágoa?",
+        "Há alguma conversa importante que temos adiado e que podemos ter hoje com mansidão?"
+      ],
+      "prayerPrompt": "Orem pedindo guarda sobre a língua, prontidão para pedir perdão e ternura mútua."
+    },
+    {
+      "id": "casal_07",
+      "month": "Junho · Encontro 7",
+      "title": "O Contentamento no Lar — Contra a Comparação e a Pressa",
+      "reference": "Fp 4.4–13",
+      "bookId": "php",
+      "chapter": 4,
+      "theme": "Contentamento e Paz na Ansiedade",
+      "context": "Em diálogo com Filipenses 4 e Jeremiah Burroughs (*A Joia Rara do Contentamento*): o contentamento se aprende na escola de Cristo, trocando a ansiedade pela oração com ações de graças.",
+      "questions": [
+        "Quais ansiedades ou comparações (trabalho, finanças, futuro) têm roubado nossa paz ultimamente?",
+        "Que três bênçãos concretas já presentes na nossa vida merecem gratidão hoje?",
+        "O que podemos simplificar na nossa rotina para ter mais presença real um com o outro?"
+      ],
+      "prayerPrompt": "Apresentem cada ansiedade específica a Deus em oração com ações de graças (Fp 4.6–7)."
+    },
+    {
+      "id": "casal_08",
+      "month": "Julho · Encontro 8",
+      "title": "Honra Mútua e Orações Sem Impedimento",
+      "reference": "1Pe 3.1–9",
+      "bookId": "1pe",
+      "chapter": 3,
+      "theme": "Honra e Vida de Oração",
+      "context": "Pedro lembra que a forma como marido e esposa se tratam afeta diretamente a vida de oração ('para que não se interrompam as vossas orações', v. 7) e convida à compaixão e humildade.",
+      "questions": [
+        "O que significa 'viver a vida comum do lar com discernimento' (1Pe 3.7) na nossa rotina atual?",
+        "De que maneira podemos honrar mais a beleza interior, os dons e a vocação um do outro?",
+        "Como tem estado a nossa constância em orar juntos?"
+      ],
+      "prayerPrompt": "Peçam ao Senhor que remova qualquer barreira espiritual no lar e fortaleça a vida de oração conjunta."
+    },
+    {
+      "id": "casal_09",
+      "month": "Agosto · Encontro 9",
+      "title": "Confiança Quando o Dia Pesa — O Senhor que Guarda",
+      "reference": "Sl 121.1–8",
+      "bookId": "psa",
+      "chapter": 121,
+      "theme": "Refúgio e Cuidado de Deus",
+      "context": "Um dos Cânticos de Romagem: o guarda de Israel não tosqueneja nem dorme; Ele guarda a nossa saída e a nossa entrada, agora e para sempre.",
+      "questions": [
+        "Quais batalhas ou cansaços desta estação têm pesado mais sobre você?",
+        "Para onde tendemos a 'erguer os olhos' em busca de socorro antes de buscar ao Senhor?",
+        "Como posso apoiar você melhor nesta semana?"
+      ],
+      "prayerPrompt": "Leiam o Salmo 121 em voz alta alternando os versículos e entreguem cada preocupação ao Guarda fiel."
+    },
+    {
+      "id": "casal_10",
+      "month": "Setembro · Encontro 10",
+      "title": "Sabedoria, Palavras e Governo da Casa",
+      "reference": "Pv 15.1–4, 16–17",
+      "bookId": "pro",
+      "chapter": 15,
+      "theme": "Sabedoria Prática no Lar",
+      "context": "'A resposta branda desvia o furor... Melhor é o pouco com o temor do Senhor do que um grande tesouro onde há inquietação.'",
+      "questions": [
+        "Como nossas palavras têm influenciado o clima emocional da nossa casa?",
+        "Em que decisões financeiras ou profissionais precisamos buscar mais sabedoria e conselho?",
+        "O que torna nossa casa um lugar de descanso e hospitalidade?"
+      ],
+      "prayerPrompt": "Orem por sabedoria nas decisões práticas, paz nas finanças e um lar hospitaleiro."
+    },
+    {
+      "id": "casal_11",
+      "month": "Outubro · Encontro 11",
+      "title": "A Chama do Amor Fiel — Celebrando a Aliança",
+      "reference": "Ct 8.6–7",
+      "bookId": "sng",
+      "chapter": 8,
+      "theme": "Afeição, Romance e Aliança",
+      "context": "Cantares celebra o amor conjugal como criação boa de Deus — 'chama do Senhor', forte como a morte, que as muitas águas não podem apagar.",
+      "questions": [
+        "O que mais me faz admirar você hoje, depois de tudo o que já vivemos juntos?",
+        "Como podemos proteger tempo de qualidade a sós (sem telas e sem pressa) no nosso mês?",
+        "Que memória especial do nosso casamento queremos celebrar hoje?"
+      ],
+      "prayerPrompt": "Agradeçam a Deus pela história de vocês e peçam que Ele renove o encanto e a fidelidade do casamento."
+    },
+    {
+      "id": "casal_12",
+      "month": "Novembro/Dezembro · Encontro 12",
+      "title": "Casa Edificada sobre a Rocha & Gratidão pelo Ano",
+      "reference": "Mt 7.24–29; Js 24.15",
+      "bookId": "mat",
+      "chapter": 7,
+      "theme": "Firmeza na Palavra e Balanço do Ano",
+      "context": "Encerrando o ciclo anual: ouvir e praticar as palavras de Cristo edifica uma casa que resiste às tempestades ('eu e a minha casa serviremos ao Senhor').",
+      "questions": [
+        "Quais foram as maiores respostas de oração e aprendizados espirituais de 2027 para nós dois?",
+        "Que frutos da Palavra de Deus percebemos no nosso casamento ao longo deste ano?",
+        "Quais propósitos espirituais e familiares queremos colocar diante de Deus para o próximo ano?"
+      ],
+      "prayerPrompt": "Façam uma oração de ação de graças pelo ano vivido e consagrem o novo ano à direção do Senhor."
+    }
+  ]
+}

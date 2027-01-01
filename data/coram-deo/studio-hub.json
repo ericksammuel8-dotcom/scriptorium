@@ -1,0 +1,298 @@
+{
+  "schemaVersion": 1,
+  "brand": "Coram Deo — Sabedoria antiga para a alma moderna",
+  "artDirection": "Living Manuscript (Manuscrito Vivo)",
+  "priorityFormat": "Fábulas da Alma (Diálogo + História dentro da História) · Alternativa Narrada Preservada",
+  "palette": [
+    {
+      "name": "Pergaminho",
+      "hex": "#EFE5D0"
+    },
+    {
+      "name": "Carvão",
+      "hex": "#191919"
+    },
+    {
+      "name": "Dourado Envelhecido",
+      "hex": "#B69A61"
+    },
+    {
+      "name": "Vinho",
+      "hex": "#542B30"
+    },
+    {
+      "name": "Oliva",
+      "hex": "#3D493F"
+    },
+    {
+      "name": "Marrom Terroso",
+      "hex": "#896039"
+    }
+  ],
+  "cast": [
+    {
+      "id": "peregrino",
+      "name": "O Peregrino (P)",
+      "role": "Protagonista autoral (vida interior do espectador)",
+      "visual": "Cabeça redonda creme/marfim, olhos pretos minimalistas, manto marrom envelhecido, vestes verdes, broche dourado, bolsa verde-oliva e cajado curvo."
+    },
+    {
+      "id": "sabio",
+      "name": "O Sábio (S)",
+      "role": "Companheiro de jornada (não infalível; escuta, pergunta e conta histórias)",
+      "visual": "Silhueta alongada, manto vinho/oliva, pequeno livro de anotações."
+    },
+    {
+      "id": "narrador",
+      "name": "Narrador (N)",
+      "role": "Voz assinatura da marca (barítono grave, ressonante, literário, PT-BR)",
+      "visual": "Voz fora de quadro / master única por episódio."
+    },
+    {
+      "id": "abba_moises",
+      "name": "Abba Moisés (M)",
+      "role": "Personagem histórico (Deserto de Scetis, séc. IV)",
+      "visual": "Monge africano negro, barba grisalha, veste monástica simples (reconstrução artística)."
+    },
+    {
+      "id": "macario",
+      "name": "Abba Macário do Egito",
+      "role": "Personagem histórico (Deserto de Scetis, séc. IV)",
+      "visual": "Ancião do deserto egípcio em vestes simples de linho/lã (reconstrução artística)."
+    }
+  ],
+  "series": [
+    {
+      "id": "fabulas-da-alma",
+      "name": "Fábulas da Alma",
+      "status": "Prioritária (V2)",
+      "focus": "Diálogo contemporâneo atemporal + história antiga aninhada que transforma o olhar do Peregrino."
+    },
+    {
+      "id": "uma-palavra-do-deserto",
+      "name": "Uma Palavra do Deserto",
+      "status": "Ativa (Narrada)",
+      "focus": "Apotegmas dos Pais do Deserto com leitura bíblica e aplicação concreta."
+    },
+    {
+      "id": "vozes-do-deserto",
+      "name": "Vozes do Deserto",
+      "status": "Planejada",
+      "focus": "Retratos históricos de Antão, Moisés, Macário, Poemen e Mães do Deserto."
+    },
+    {
+      "id": "cafe-com-os-puritanos",
+      "name": "Café com os Puritanos",
+      "status": "Planejada",
+      "focus": "John Owen, Richard Baxter, Jeremiah Burroughs e Thomas Watson aplicados à alma moderna."
+    },
+    {
+      "id": "anatomia-da-alma",
+      "name": "Anatomia da Alma",
+      "status": "Planejada",
+      "focus": "Diagnóstico bíblico-histórico das paixões: orgulho, ira, inveja, acídia, ansiedade e culpa."
+    },
+    {
+      "id": "escola-do-contentamento",
+      "name": "A Escola do Contentamento",
+      "status": "Planejada",
+      "focus": "Filipenses 4 e Jeremiah Burroughs contra a comparação e o desejo fabricado."
+    },
+    {
+      "id": "oito-pensamentos",
+      "name": "Os Oito Pensamentos",
+      "status": "Planejada",
+      "focus": "Evágrio Pôntico e João Cassiano em diálogo crítico reformado."
+    },
+    {
+      "id": "cristianismo-e-literatura",
+      "name": "Cristianismo e Literatura",
+      "status": "Planejada",
+      "focus": "Tolstói, Dostoiévski, Pascal e Bunyan iluminando conflitos eternos."
+    },
+    {
+      "id": "cronicas-do-peregrino",
+      "name": "As Crônicas do Peregrino",
+      "status": "Planejada",
+      "focus": "Alegorias autorais da caminhada cristã."
+    },
+    {
+      "id": "livros-que-transformam",
+      "name": "Livros que Transformam",
+      "status": "Planejada",
+      "focus": "Ensaios visuais sobre obras clássicas (Confissões, Institutas, Afeições Religiosas)."
+    },
+    {
+      "id": "antes-de-comecar-o-dia",
+      "name": "Antes de Começar o Dia",
+      "status": "Planejada",
+      "focus": "Devocionais contemplativos de 3–5 min com Escritura e oração histórica."
+    },
+    {
+      "id": "cartas-para-a-alma",
+      "name": "Cartas para a Alma",
+      "status": "Planejada",
+      "focus": "Reflexões íntimas em primeira pessoa para momentos de dor e dúvida."
+    },
+    {
+      "id": "contra-a-corrente",
+      "name": "Contra a Corrente",
+      "status": "Planejada",
+      "focus": "Crítica cultural serena à pressa, superficialidade e teologia distorcida."
+    }
+  ],
+  "episodes": [
+    {
+      "id": "ep001",
+      "code": "EP001 · Piloto Prioritário",
+      "title": "O orgulho (que não enxergamos) — O Cesto Furado de Abba Moisés",
+      "series": "Fábulas da Alma (alternativa: Uma Palavra do Deserto)",
+      "status": "researched",
+      "hook": "Por que enxergamos tão bem os erros dos outros? / Por que ele levou um cesto furado?",
+      "bibleRef": "Mt 7.1–5",
+      "bookId": "mat",
+      "chapter": 7,
+      "sourceId": "src_abba_moses_basket",
+      "sourceLabel": "Apophthegmata Patrum, Coleção Alfabética, Moisés 2",
+      "themes": [
+        "orgulho",
+        "julgamento",
+        "humildade",
+        "perdão"
+      ],
+      "theologyGuardrail": "Autoexame, humildade e misericórdia precedem a correção do irmão; NÃO abolir discernimento nem relativizar o pecado; distinguir diálogo ficcional do apotegma histórico.",
+      "callback": "O Peregrino percebe o próprio rastro de areia escorrendo de sua bolsa — fecho: 'Todos nós.'",
+      "format": "Template A (1080×1920 com janela 16:9, título + pergunta persistente) · ~75–105s"
+    },
+    {
+      "id": "ep002",
+      "code": "EP002 · Preparado",
+      "title": "O que os mortos ensinaram — Abba Macário e a Busca por Aprovação",
+      "series": "Fábulas da Alma / Uma Palavra do Deserto",
+      "status": "researched",
+      "hook": "Por que um monge mandou seu discípulo insultar os mortos?",
+      "bibleRef": "Gl 1.10",
+      "bookId": "gal",
+      "chapter": 1,
+      "sourceId": "src_abba_macarius_dead",
+      "sourceLabel": "Apophthegmata Patrum, Macário 23 (ed. James O. Hannay, 1904)",
+      "themes": [
+        "aprovacao",
+        "vaidade",
+        "humildade"
+      ],
+      "theologyGuardrail": "Não ensina salvação por indiferença estoica nem rejeição a correções legítimas; aplica-se à escravidão emocional aos elogios e críticas nas redes sociais.",
+      "callback": "Pergunta final: 'De quem você está buscando aprovação?'",
+      "format": "Reconstrução histórica pictórica dentro da identidade Living Manuscript"
+    },
+    {
+      "id": "ep003",
+      "code": "Backlog · Pauta 03",
+      "title": "De quanta terra precisa o homem? — A Armadilha da Avareza",
+      "series": "Cristianismo e Literatura",
+      "status": "planned",
+      "hook": "Quanto é 'o suficiente' para um coração que nunca se sacia?",
+      "bibleRef": "Lc 12.15–21",
+      "bookId": "luk",
+      "chapter": 12,
+      "sourceId": "src_tolstoy_how_much_land",
+      "sourceLabel": "Liev Tolstói (1886, Project Gutenberg #6157)",
+      "themes": [
+        "avareza",
+        "desejos",
+        "morte",
+        "contentamento"
+      ],
+      "theologyGuardrail": "Usar Tolstói como interlocutor literário para ilustrar Lc 12.15–21 e Ec 5.10, sem adotar sua teologia tardia.",
+      "callback": "Seis pés de terra — contraste com ser 'rico para com Deus'.",
+      "format": "Ensaio narrativo / Fábulas da Alma"
+    },
+    {
+      "id": "ep004",
+      "code": "Backlog · Pauta 04",
+      "title": "A Joia Rara do Contentamento — A Escola de Paulo na Prisão",
+      "series": "A Escola do Contentamento / Café com os Puritanos",
+      "status": "planned",
+      "hook": "Por que conseguir o que você deseja nunca traz a paz que você esperava?",
+      "bibleRef": "Fp 4.11–13",
+      "bookId": "php",
+      "chapter": 4,
+      "sourceId": "src_burroughs_contentment",
+      "sourceLabel": "Jeremiah Burroughs, The Rare Jewel of Christian Contentment (1648)",
+      "themes": [
+        "contentamento",
+        "desejos",
+        "sofrimento",
+        "graca"
+      ],
+      "theologyGuardrail": "Contentamento não é resignação passiva nem apatia, mas descanso ativo na providência paternal de Deus em Cristo.",
+      "callback": "O mistério aprendido em Fp 4.12–13 não é sucesso garantido, mas suficiência em Cristo.",
+      "format": "Café com os Puritanos (3–5 min ou Short 90s)"
+    },
+    {
+      "id": "ep005",
+      "code": "Backlog · Pauta 05",
+      "title": "Mate o Pecado ou Ele Matará Você — A Guerra Invisível de Romanos 8",
+      "series": "Café com os Puritanos / Anatomia da Alma",
+      "status": "planned",
+      "hook": "Por que força de vontade sozinha nunca vence um vício da alma?",
+      "bibleRef": "Rm 8.13",
+      "bookId": "rom",
+      "chapter": 8,
+      "sourceId": "src_owen_mortification_2",
+      "sourceLabel": "John Owen, Of the Mortification of Sin in Believers (1656, CCEL)",
+      "themes": [
+        "pecado",
+        "santificacao",
+        "tentacao"
+      ],
+      "theologyGuardrail": "Mortificação é obra do Espírito (Rm 8.13) baseada na união com a morte de Cristo, nunca moralismo autossuficiente.",
+      "callback": "Só o Espírito mata a raiz — regras externas apenas podam as folhas.",
+      "format": "Short 60–90s + Estudo complementar em Romanos 8"
+    },
+    {
+      "id": "ep006",
+      "code": "Backlog · Pauta 06",
+      "title": "O Demônio do Meio-Dia — Quando a Alma Cansa do Próprio Caminho",
+      "series": "Os Oito Pensamentos / Uma Palavra do Deserto",
+      "status": "planned",
+      "hook": "Por que você sente vontade de abandonar tudo justamente quando mais precisa permanecer?",
+      "bibleRef": "Sl 91.6",
+      "bookId": "psa",
+      "chapter": 91,
+      "sourceId": "src_cassian_acedia",
+      "sourceLabel": "João Cassiano, Institutas Livro X (NPNF2-11, CCEL)",
+      "themes": [
+        "acedia",
+        "tempo",
+        "vocacao",
+        "habitos"
+      ],
+      "theologyGuardrail": "Distinguir acédia espiritual de depressão clínica (não substituir cuidado médico/psicológico por devoção); fundamentar perseverança na graça.",
+      "callback": "A acédia não se vence fugindo da cela, mas permanecendo pela graça.",
+      "format": "Fábulas da Alma / Anatomia da Alma"
+    },
+    {
+      "id": "ep007",
+      "code": "Backlog · Pauta 07",
+      "title": "Por Que Não Conseguimos Ficar Sozinhos num Quarto?",
+      "series": "Cristianismo e Literatura / Anatomia da Alma",
+      "status": "planned",
+      "hook": "O que o barulho constante do celular está tentando esconder de você?",
+      "bibleRef": "Sl 139.1–12",
+      "bookId": "psa",
+      "chapter": 139,
+      "sourceId": "src_pascal_pensees_heart",
+      "sourceLabel": "Blaise Pascal, Pensées (frag. 139 sobre o divertissement)",
+      "themes": [
+        "silencio",
+        "solitude",
+        "vaidade",
+        "morte"
+      ],
+      "theologyGuardrail": "Avaliar a relação entre a análise de Pascal sobre o divertissement e o descanso de ser plenamente conhecido por Deus em Sl 139.",
+      "callback": "O silêncio deixa de ser ameaça quando sabemos que o olhar de Deus sobre nós é de graça.",
+      "format": "Ensaio visual (5–8 min)"
+    }
+  ]
+}

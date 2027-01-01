@@ -2,7 +2,7 @@
 // Schema versionado para evolução incremental sem perda de dados do usuário.
 
 const DB_NAME = 'ScriptoriumDB';
-const DB_VERSION = 1;
+const DB_VERSION = 2;
 
 export const STORES = [
   'bookStudies',
@@ -18,6 +18,9 @@ export const STORES = [
   'prayers',
   'graphNodes',
   'graphEdges',
+  'coramDeoPautas',
+  'coupleEntries',
+  'couplePrayers',
   'meta'
 ];
 
