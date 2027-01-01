@@ -75,7 +75,7 @@ async function loadStaticCatalogs() {
 }
 
 async function seedVerifiedPrimarySources(catalogs) {
-  const alreadySeeded = await getMeta('primarySourcesSeededV3', false);
+  const alreadySeeded = await getMeta('primarySourcesSeededV4', false);
   if (alreadySeeded) return;
 
   for (const work of catalogs.primarySources) {
@@ -114,7 +114,7 @@ async function seedVerifiedPrimarySources(catalogs) {
     }
   }
 
-  await setMeta('primarySourcesSeededV3', true);
+  await setMeta('primarySourcesSeededV4', true);
 }
 
 async function seedJanuary2027Starter() {
@@ -156,8 +156,9 @@ async function seedStarterStudyContent(catalogs) {
   const already = await getMeta('starterStudyContentSeededV1', false);
   if (already) return;
 
-  // 1. Guias de estudo de livros (mescla não-destrutiva: nunca sobrescreve o que o usuário já escreveu)
-  for (const guide of catalogs.bookGuides || []) {
+  // 1. Semear apenas o livro de foco de Janeiro 2027 (Romanos) no IndexedDB pessoal;
+  // os demais 65 livros exibem seu Guia Base automaticamente sob demanda sem inflar métricas de progresso.
+  for (const guide of (catalogs.bookGuides || []).filter((g) => g.id === 'rom')) {
     const existing = await dbGet('bookStudies', guide.id);
     if (!existing) {
       await dbPut('bookStudies', {

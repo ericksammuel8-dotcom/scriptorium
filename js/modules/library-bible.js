@@ -119,6 +119,10 @@ export async function renderBookStudy(container, ctx, bookId) {
     const pct = Math.round((filled / ctx.studySectionsSchema.length) * 100);
     const socraticPrompts = socraticTutor.buildLocalSocraticPrompts({ reference: book.name });
     const bookCommentaries = (ctx.biblicalCommentaries || []).filter((c) => c.bookId === book.id);
+    const refGuide = (ctx.bookGuides || []).find((g) => g.id === book.id) || null;
+    const guideCount = refGuide
+      ? ctx.studySectionsSchema.filter((s) => refGuide.sections?.[s.key]?.trim()).length
+      : 0;
 
     container.innerHTML = `
       <section class="page-header">
@@ -133,11 +137,13 @@ export async function renderBookStudy(container, ctx, bookId) {
                 `<option value="${k}" ${study.status === k ? 'selected' : ''}>${esc(label)}</option>`
               ).join('')}
             </select>
-            <span class="badge badge-neutral">${filled}/20 seções preenchidas (${pct}%)</span>
+            <span class="badge badge-neutral">${filled}/20 seções no seu estudo (${pct}%)</span>
             <span class="badge badge-neutral">${(study.pericopes || []).length} perícopes</span>
+            ${guideCount ? `<span class="badge badge-confessional">Guia Base: ${guideCount} seções prontas</span>` : ''}
           </div>
         </div>
         <div class="row">
+          <a href="#/reader/${esc(book.id)}/1" class="btn">Ler na Bíblia Offline</a>
           <button type="button" id="save-book-btn" class="btn btn-primary">Salvar estudo</button>
           <button type="button" id="export-book-md-btn" class="btn">Exportar Markdown</button>
         </div>
@@ -165,21 +171,32 @@ export async function renderBookStudy(container, ctx, bookId) {
 
     if (activeTab === 'sections') {
       panel.innerHTML = `
-        <div class="card-subtle" style="margin-bottom:1rem; font-size:0.84rem;">
-          <strong>Rigor editorial:</strong> Distinga explicitamente o que é texto bíblico, interpretação, tradição confessional, opinião acadêmica e aplicação pessoal. Cite sempre a fonte de comentários e léxicos.
+        <div class="card-subtle row-between" style="margin-bottom:1rem; font-size:0.84rem; flex-wrap:wrap; gap:0.6rem;">
+          <div>
+            <strong>Guia de Estudo Pré-Abastecido:</strong> Este livro já possui guia histórico-teológico de referência (orientação reformada) pronto para consulta. Você pode lê-lo diretamente abaixo ou importá-lo para editar e personalizar com suas próprias pesquisas.
+          </div>
+          ${refGuide ? `<button type="button" id="load-guide-btn" class="btn btn-sm btn-primary">Carregar Guia Base nas Caixas Editáveis</button>` : ''}
         </div>
         ${ctx.studySectionsSchema.map((sec, idx) => {
           const val = study.sections?.[sec.key] || '';
-          const hasContent = val.trim().length > 0;
+          const guideVal = refGuide?.sections?.[sec.key] || '';
+          const hasUserContent = val.trim().length > 0;
+          const hasGuideOnly = !hasUserContent && guideVal.trim().length > 0;
           return `
-            <details class="study-section-item" ${idx < 2 ? 'open' : ''}>
+            <details class="study-section-item" ${idx < 3 ? 'open' : ''}>
               <summary>
                 <span><strong>${sec.number}.</strong> ${esc(sec.label)}</span>
-                <span class="badge ${hasContent ? 'badge-application' : 'badge-neutral'}">
-                  ${hasContent ? 'Preenchida' : 'Em aberto'}
+                <span class="badge ${hasUserContent ? 'badge-application' : (hasGuideOnly ? 'badge-confessional' : 'badge-neutral')}">
+                  ${hasUserContent ? 'No seu estudo' : (hasGuideOnly ? 'Guia Base pronto' : 'Em aberto')}
                 </span>
               </summary>
               <div class="study-section-body">
+                ${hasGuideOnly ? `
+                  <div class="card-subtle" style="margin-bottom:0.7rem; border-left:3px solid var(--gold);">
+                    <div class="eyebrow" style="margin-bottom:0.25rem;">Guia Base Scriptorium (Referência)</div>
+                    <div class="reading-text" style="font-size:0.95rem; white-space:pre-line;">${esc(guideVal)}</div>
+                  </div>
+                ` : ''}
                 <p class="field-hint" style="margin-bottom:0.5rem;">${esc(sec.prompt)}</p>
                 <textarea class="book-section-textarea" data-sec-key="${esc(sec.key)}" rows="5" placeholder="Registre aqui sua pesquisa com fontes verificáveis…">${esc(val)}</textarea>
               </div>
@@ -187,6 +204,22 @@ export async function renderBookStudy(container, ctx, bookId) {
           `;
         }).join('')}
       `;
+
+      const loadGuideBtn = panel.querySelector('#load-guide-btn');
+      if (loadGuideBtn && refGuide) {
+        loadGuideBtn.addEventListener('click', async () => {
+          study.sections = study.sections || {};
+          for (const [k, v] of Object.entries(refGuide.sections || {})) {
+            if (!study.sections[k] || !study.sections[k].trim()) {
+              study.sections[k] = v;
+            }
+          }
+          if (study.status === 'nao_iniciado') study.status = 'em_estudo';
+          await dbPut('bookStudies', study);
+          showToast(`Guia Base de ${book.name} carregado no seu estudo pessoal.`);
+          render();
+        });
+      }
 
       panel.querySelectorAll('.book-section-textarea').forEach((ta) => {
         ta.addEventListener('input', () => {

@@ -3,6 +3,718 @@
   "description": "Guias de estudo pré-abastecidos (pesquisa histórico-gramatical e teologia bíblica de orientação reformada, totalmente editáveis pelo estudante). A seção 20 (Síntese final) permanece aberta para autoria pessoal.",
   "guides": [
     {
+      "id": "gen",
+      "status": "nao_iniciado",
+      "sections": {
+        "autoria": "Tradicionalmente atribuído a Moisés (conforme o testemunho do Pentateuco, de Jesus em Jo 5.46 e da tradição judaico-cristã). A crítica moderna propôs a Hipótese Documentária (J, E, D, P), hoje amplamente debatida e revisada; eruditos conservadores reconhecem o uso de fontes patriarcais anteriores por Moisés e eventuais atualizações editoriais menores.",
+        "datacao": "Composição mosaica situada tradicionalmente no século XV a.C. (c. 1446–1406 a.C., datação recuada do Êxodo) ou século XIII a.C. (datação tardia).",
+        "destinatarios": "Israel recém-liberto do Egito a caminho de Canaã, necessitando conhecer quem é Yahweh (o Criador soberano, não uma divindade tribal) e qual é a origem das promessas patriarcais.",
+        "proposito": "Estabelecer as origens do cosmos, da humanidade, do pecado, das nações e do povo da aliança (Abraão, Isaque, Jacó e José), mostrando que a bênção prometida a Abraão é a resposta soberana de Deus à maldição da Queda.",
+        "contexto": "Antigo Oriente Próximo (Mesopotâmia, Canaã e Egito). Gênesis 1–11 funciona também como polêmica teológica contra cosmogonias politeístas babilônicas e egípcias (ex.: Enuma Elish), afirmando um único Deus criador que cria pela Palavra.",
+        "genero": "Narrativa histórico-teológica estruturada pelas 10 fórmulas tôledôt ('estas são as gerações de...'), combinando prosa elevada (Gn 1), genealogias e relatos patriarcais.",
+        "estrutura": "• História Primordial (Gn 1–11): Criação (1–2), Queda e Protoevangelho (3), Caim e Dilúvio (4–9), Babel (11).\n• História Patriarcal (Gn 12–50): Abraão (12–25), Isaque e Jacó (25–36), José no Egito (37–50).",
+        "temas": "Criação ex nihilo e bondade original; Imago Dei; Queda e culpa; Protoevangelho (Gn 3.15); Aliança (berît) e eleição graciosa; Providência soberana sobre o mal humano (Gn 50.20).",
+        "linguas_originais": "• בָּרָא (bārāʾ, H1254) — criar soberanamente (exclusivo de Deus no Qal, Gn 1.1).\n• בְּרִית (berît, H1285) — aliança pactual (Gn 15.18).\n• רוּחַ (rûaḥ, H7307) — Espírito/sopro de Deus sobre as águas (Gn 1.2).\n• שׁוּף (shûph, H7779) — esmagar/ferir em Gn 3.15 (destacado por H. C. Leupold).",
+        "teologia_livro": "Lança o fundamento de toda a Bíblia: Deus é o Criador soberano e pactual; o mal não é eterno, mas invasor histórico; a redenção avança por promessa soberana até a descendência da mulher.",
+        "historia_redencao": "Inaugura os grandes eixos redentivos: Criação → Queda → Promessa (Gn 3.15; 12.1–3; 49.10), que culminam em Cristo como a verdadeira Semente de Abraão (Gl 3.16).",
+        "dificuldades": "Interpretação dos 'dias' de Gênesis 1 (dias literais de 24h, era-dia, estrutura literária/framework); extensão do Dilúvio; historicidade de Adão em diálogo com Rm 5.",
+        "bibliografia": "• Domínio Público (no Scriptorium): João Calvino (Commentary on Genesis, CCEL) e H. C. Leupold (Exposition of Genesis, 1942, CCEL).\n• Referências acadêmicas: Bruce K. Waltke (Gênesis — Cultura Cristã); Victor P. Hamilton (NICOT); Derek Kidner (Série Cultura Bíblica — Vida Nova).",
+        "recuperacao_ativa": "1. Como o verbo hebraico bārāʾ (Gn 1.1) sustenta a doutrina da criação ex nihilo?\n2. Por que Gn 3.15 é chamado de Protoevangelho?\n3. Como a narrativa de José (Gn 50.20) ilustra a providência soberana de Deus?",
+        "sintese_final": ""
+      },
+      "pericopes": []
+    },
+    {
+      "id": "exo",
+      "status": "nao_iniciado",
+      "sections": {
+        "autoria": "Moisés (tradição pentateuca)",
+        "datacao": "Séc. XV a.C. (c. 1446) ou XIII a.C.",
+        "destinatarios": "Israel liberto do Egito a caminho de Canaã",
+        "proposito": "Narrar a redenção do Egito, a instituição da Páscoa, a Aliança no Sinai e a habitação de Deus no Tabernáculo.",
+        "genero": "Narrativa histórico-redentiva e legislação pactual",
+        "estrutura": "1–18 Libertação e Páscoa; 19–24 Aliança e Decálogo; 25–40 Tabernáculo e Glória de Yahweh",
+        "temas": "Redenção pelo sangue do Cordeiro; soberania de Yahweh ('Eu Sou'); Lei moral; presença santa de Deus.",
+        "historia_redencao": "A Páscoa e o Tabernáculo prefiguram Cristo, o Cordeiro de Deus que tabernaculou entre nós (Jo 1.14, 29).",
+        "sintese_final": ""
+      },
+      "pericopes": []
+    },
+    {
+      "id": "lev",
+      "status": "nao_iniciado",
+      "sections": {
+        "autoria": "Moisés (instruções dadas no Sinai)",
+        "datacao": "c. 1445 a.C. (ou séc. XIII a.C.)",
+        "destinatarios": "Sacerdotes levíticos e toda a congregação de Israel",
+        "proposito": "Ensinar como um povo pecador pode aproximar-se e viver diante de um Deus santo mediante sacrifícios e pureza.",
+        "genero": "Legislação cultual, sacerdotal e ética",
+        "estrutura": "1–7 Sacrifícios; 8–10 Sacerdócio; 11–16 Pureza e Dia da Expiação; 17–27 Código de Santidade",
+        "temas": "Santidade de Deus (qāḏôš); expiação substitutiva pelo sangue (Lv 17.11); santificação cotidiana.",
+        "historia_redencao": "O Dia da Expiação (Lv 16) é a chave do sacerdócio definitivo de Cristo em Hebreus 9–10.",
+        "sintese_final": ""
+      },
+      "pericopes": []
+    },
+    {
+      "id": "num",
+      "status": "nao_iniciado",
+      "sections": {
+        "autoria": "Moisés",
+        "datacao": "c. 1406 a.C. (fim dos 40 anos no deserto)",
+        "destinatarios": "A nova geração de Israel nas planícies de Moabe",
+        "proposito": "Advertir contra a incredulidade da geração do deserto e demonstrar a fidelidade irrevogável de Deus às Suas promessas.",
+        "genero": "Narrativa histórica, censos e leis",
+        "estrutura": "1–10 Preparação no Sinai; 11–25 Rebelião e peregrinação; 26–36 Nova geração pronta para Canaã",
+        "temas": "Fidelidade divina vs. murmuração; disciplina pactual; intercessão mediadora.",
+        "historia_redencao": "Paulo aplica Números diretamente como advertência à Igreja em 1Co 10.1–12; a serpente de bronze prefigura a cruz (Jo 3.14).",
+        "sintese_final": ""
+      },
+      "pericopes": []
+    },
+    {
+      "id": "deu",
+      "status": "nao_iniciado",
+      "sections": {
+        "autoria": "Moisés (com epílogo sobre sua morte, cap. 34)",
+        "datacao": "c. 1406 a.C. (planícies de Moabe)",
+        "destinatarios": "A segunda geração de Israel antes da entrada em Canaã",
+        "proposito": "Renovar a Aliança do Sinai, conclamando Israel a amar o Senhor de todo o coração (Shemá, Dt 6.4–5).",
+        "genero": "Tratado de aliança (estrutura suserano-vassalo) e sermões",
+        "estrutura": "1–4 Prólogo histórico; 5–26 Estipulações da Aliança; 27–30 Bênçãos e maldições; 31–34 Sucessão e cântico",
+        "temas": "Monoteísmo exclusivo; amor pactual; obediência de coração; promessa do Profeta semelhante a Moisés (Dt 18.15).",
+        "historia_redencao": "Citado por Jesus nas tentações (Mt 4) e fundamento da promessa da circuncisão do coração (Dt 30.6).",
+        "sintese_final": ""
+      },
+      "pericopes": []
+    },
+    {
+      "id": "jos",
+      "status": "nao_iniciado",
+      "sections": {
+        "autoria": "Tradição atribui a Josué (com adições finais após sua morte)",
+        "datacao": "Séc. XIV–XIII a.C.",
+        "destinatarios": "Israel estabelecido na Terra Prometida",
+        "proposito": "Demonstrar que nenhuma das boas palavras que o Senhor prometera a Israel falhou (Js 21.45).",
+        "genero": "Narrativa histórico-teológica da conquista",
+        "estrutura": "1–12 Entrada e conquista de Canaã; 13–21 Repartição da terra; 22–24 Renovação da Aliança em Siquém",
+        "temas": "Fidelidade de Deus à promessa da terra; guerra santa sob juízo divino; lealdade exclusiva a Yahweh.",
+        "historia_redencao": "O descanso em Canaã aponta para o descanso escatológico maior em Jesus (Hb 4.8–11).",
+        "sintese_final": ""
+      },
+      "pericopes": []
+    },
+    {
+      "id": "jdg",
+      "status": "nao_iniciado",
+      "sections": {
+        "autoria": "Anônimo (tradição talmúdica sugere Samuel)",
+        "datacao": "Início da monarquia (c. 1050–1000 a.C.)",
+        "destinatarios": "Israel no período de transição para a monarquia",
+        "proposito": "Mostrar a espiral de apostasia quando 'cada um fazia o que parecia reto aos seus olhos' e a necessidade de um Rei justo.",
+        "genero": "Narrativa histórica cíclica",
+        "estrutura": "1–2 Introdução; 3–16 Ciclos dos 12 Juízes (pecado → opressão → clamor → libertação); 17–21 Caos moral e litúrgico",
+        "temas": "Depravação humana; paciência graciosa de Deus; necessidade do Rei messiânico.",
+        "historia_redencao": "Prepara o anseio pelo Rei segundo o coração de Deus, culminando no reinado de Cristo.",
+        "sintese_final": ""
+      },
+      "pericopes": []
+    },
+    {
+      "id": "rut",
+      "status": "nao_iniciado",
+      "sections": {
+        "autoria": "Anônimo (tradição sugere Samuel)",
+        "datacao": "Período da monarquia davídica (c. 1000 a.C.)",
+        "destinatarios": "Israel sob a casa de Davi",
+        "proposito": "Revelar a fidelidade pactual (ḥesed) de Deus na vida ordinária e a inclusão de uma moabita na linhagem de Davi.",
+        "genero": "Narrativa biográfica / novela histórica",
+        "estrutura": "1 Perda em Moabe e retorno; 2 Encontro com Boaz; 3 Pedido de resgate; 4 Resgate (gōʾēl) e genealogia de Davi",
+        "temas": "Providência silenciosa; amor leal (ḥesed); parente-resgatador (gōʾēl); inclusão dos gentios.",
+        "historia_redencao": "Boaz prefigura Cristo como nosso Resgatador; Rute entra diretamente na genealogia de Jesus (Mt 1.5).",
+        "sintese_final": ""
+      },
+      "pericopes": []
+    },
+    {
+      "id": "1sa",
+      "status": "nao_iniciado",
+      "sections": {
+        "autoria": "Anônimo (usando registros de Samuel, Natã e Gade — 1Cr 29.29)",
+        "datacao": "Séc. X a.C.",
+        "destinatarios": "Israel sob a monarquia",
+        "proposito": "Narrar a transição dos juízes para a monarquia: Samuel, o fracasso de Saul e a unção de Davi.",
+        "genero": "Narrativa histórica teológica",
+        "estrutura": "1–7 Samuel; 8–15 Reinado e rejeição de Saul; 16–31 Unção de Davi e perseguição por Saul",
+        "temas": "Soberania de Deus sobre os reis; obediência vale mais que sacrifício (1Sm 15.22); Deus olha para o coração.",
+        "historia_redencao": "Estabelece o modelo do Ungido (Messias) que sofre antes de reinar.",
+        "sintese_final": ""
+      },
+      "pericopes": []
+    },
+    {
+      "id": "2sa",
+      "status": "nao_iniciado",
+      "sections": {
+        "autoria": "Anônimo (registros proféticos da corte)",
+        "datacao": "Séc. X a.C.",
+        "destinatarios": "Israel sob a dinastia davídica",
+        "proposito": "Narrar o reinado de Davi, a Aliança Davídica (cap. 7) e as consequências devastadoras do pecado (caps. 11–20).",
+        "genero": "Narrativa histórica",
+        "estrutura": "1–10 Ascensão de Davi e Aliança Davídica (7); 11–20 Pecado com Bate-Seba e rebelião de Absalão; 21–24 Apêndice",
+        "temas": "Aliança Davídica eterna (2Sm 7.12–16); graça e disciplina no pecado; intercessão pelo povo.",
+        "historia_redencao": "2Sm 7 é o pilar messiânico do AT, cumprido em Jesus, o Filho de Davi (Lc 1.32–33).",
+        "sintese_final": ""
+      },
+      "pericopes": []
+    },
+    {
+      "id": "1ki",
+      "status": "nao_iniciado",
+      "sections": {
+        "autoria": "Anônimo (tradição sugere Jeremias ou compilador exílico)",
+        "datacao": "c. 560–550 a.C. (durante o Exílio)",
+        "destinatarios": "Exilados na Babilônia",
+        "proposito": "Explicar teologicamente a divisão do reino e a fidelidade profética de Elias em meio à apostasia.",
+        "genero": "História profética (Deuteronomista)",
+        "estrutura": "1–11 Reinado de Salomão e Templo; 12–16 Divisão do Reino; 17–22 Ministério profético de Elias",
+        "temas": "Fidelidade à Aliança vs. idolatria; centralidade do Templo; supremacia de Yahweh sobre Baal.",
+        "historia_redencao": "A sabedoria e o Templo de Salomão apontam para Cristo, 'maior que Salomão' (Mt 12.42).",
+        "sintese_final": ""
+      },
+      "pericopes": []
+    },
+    {
+      "id": "2ki",
+      "status": "nao_iniciado",
+      "sections": {
+        "autoria": "Anônimo (compilador profético no Exílio)",
+        "datacao": "c. 560–550 a.C.",
+        "destinatarios": "Exilados de Judá na Babilônia",
+        "proposito": "Mostrar que a queda de Samaria (722 a.C.) e Jerusalém (586 a.C.) foi juízo justo pela quebra da Aliança, mas preservando esperança (2Rs 25.27–30).",
+        "genero": "História profética",
+        "estrutura": "1–17 Eliseu e queda de Israel (722 a.C.); 18–25 Reformas de Ezequias e Josias, e queda de Judá (586 a.C.)",
+        "temas": "Juízo soberano; palavra profética infalível; preservação da lâmpada de Davi.",
+        "historia_redencao": "A preservação da linhagem davídica no exílio prepara a restauração messiânica.",
+        "sintese_final": ""
+      },
+      "pericopes": []
+    },
+    {
+      "id": "1ch",
+      "status": "nao_iniciado",
+      "sections": {
+        "autoria": "Tradicionalmente atribuído a Esdras (o Cronista)",
+        "datacao": "c. 450–400 a.C. (pós-exílio)",
+        "destinatarios": "Comunidade judaica retornada do exílio",
+        "proposito": "Reafirmar a continuidade do povo de Deus desde Adão, centralizando a linhagem de Davi e o culto no Templo.",
+        "genero": "História teológica e genealogias",
+        "estrutura": "1–9 Genealogias de Adão ao pós-exílio; 10–29 Reinado de Davi, Arca e preparação do Templo",
+        "temas": "Continuidade da eleição; centralidade da adoração; Aliança Davídica.",
+        "historia_redencao": "Lembra à comunidade pós-exílica que as promessas a Davi continuam vivas até Cristo.",
+        "sintese_final": ""
+      },
+      "pericopes": []
+    },
+    {
+      "id": "2ch",
+      "status": "nao_iniciado",
+      "sections": {
+        "autoria": "O Cronista (tradicionalmente Esdras)",
+        "datacao": "c. 450–400 a.C.",
+        "destinatarios": "Comunidade restaurada em Jerusalém",
+        "proposito": "Encorajar a fidelidade ao Templo e ao arrependimento (2Cr 7.14), culminando no decreto de Ciro para o retorno.",
+        "genero": "História teológica",
+        "estrutura": "1–9 Salomão e dedicação do Templo; 10–36 Reis de Judá, avivamentos, exílio e Decreto de Ciro",
+        "temas": "Busca sincera do Senhor; reforma do culto; misericórdia após o juízo.",
+        "historia_redencao": "Aponta para o verdadeiro Templo e Rei eterno que reúne o povo de Deus.",
+        "sintese_final": ""
+      },
+      "pericopes": []
+    },
+    {
+      "id": "ezr",
+      "status": "nao_iniciado",
+      "sections": {
+        "autoria": "Esdras (ou compilador utilizando as memórias de Esdras)",
+        "datacao": "c. 440 a.C.",
+        "destinatarios": "Comunidade pós-exílica em Judá",
+        "proposito": "Narrar a fidelidade de Deus em trazer o remanescente de volta, reconstruir o Templo e restaurar o ensino da Lei.",
+        "genero": "História pós-exílica e documentos oficiais",
+        "estrutura": "1–6 Retorno sob Zorobabel e reconstrução do Templo (516 a.C.); 7–10 Missão de Esdras e reforma espiritual",
+        "temas": "Soberania de Deus sobre impérios pagãos; centralidade da Escritura (Ed 7.10); santidade comunitária.",
+        "historia_redencao": "Prepara o cenário histórico do Segundo Templo onde o Messias aparecerá.",
+        "sintese_final": ""
+      },
+      "pericopes": []
+    },
+    {
+      "id": "neh",
+      "status": "nao_iniciado",
+      "sections": {
+        "autoria": "Neemias (memórias em primeira pessoa)",
+        "datacao": "c. 430–420 a.C.",
+        "destinatarios": "Comunidade de Jerusalém no período persa",
+        "proposito": "Narrar a reconstrução dos muros de Jerusalém e a renovação da aliança mediante leitura pública da Lei (cap. 8).",
+        "genero": "Memórias históricas e orações",
+        "estrutura": "1–7 Reconstrução dos muros em 52 dias; 8–10 Leitura da Lei e confissão; 11–13 Reformas civis e cultuais",
+        "temas": "Oração dependente; liderança corajosa; avivamento centrado na exposição da Palavra (Ne 8.8).",
+        "historia_redencao": "Mostra que a restauração externa precisa ser acompanhada por renovação interior pela Palavra.",
+        "sintese_final": ""
+      },
+      "pericopes": []
+    },
+    {
+      "id": "est",
+      "status": "nao_iniciado",
+      "sections": {
+        "autoria": "Anônimo (judeu familiarizado com a corte persa)",
+        "datacao": "Séc. V a.C. (após o reinado de Xerxes/Assuero)",
+        "destinatarios": "Judeus na diáspora persa",
+        "proposito": "Demonstrar a providência soberana e invisível de Deus preservando Seu povo da aniquilação (origem de Purim).",
+        "genero": "Narrativa histórica dramática",
+        "estrutura": "1–2 Ascensão de Ester; 3–4 Conspiração de Hamã; 5–7 Reviravolta providencial; 8–10 Livramento e Purim",
+        "temas": "Providência oculta de Deus (mesmo sem citar Seu nome); coragem vocacional ('para um tempo como este').",
+        "historia_redencao": "Preserva a linhagem judaica da qual viria o Salvador.",
+        "sintese_final": ""
+      },
+      "pericopes": []
+    },
+    {
+      "id": "job",
+      "status": "nao_iniciado",
+      "sections": {
+        "autoria": "Anônimo (cenário patriarcal)",
+        "datacao": "Cenário patriarcal; redação debatida (de Moisés a Salomão)",
+        "destinatarios": "Povo de Deus confrontado com o sofrimento do justo",
+        "proposito": "Desmantelar a teologia simplista da retribuição mecânica e conduzir o sofredor a descansar na sabedoria soberana de Deus.",
+        "genero": "Literatura sapiencial e poesia dramática",
+        "estrutura": "1–2 Prólogo celestial; 3–31 Diálogos com 3 amigos; 32–37 Eliú; 38–41 Discursos de Yahweh; 42 Arrependimento e restauração",
+        "temas": "Soberania insondável de Deus; fé desinteressada; crítica à teologia da prosperidade mecânica; esperança do Redentor vivo (Jó 19.25).",
+        "historia_redencao": "Aponta para o único Justo perfeitamente inocente que sofreu em nosso lugar (Cristo).",
+        "sintese_final": ""
+      },
+      "pericopes": []
+    },
+    {
+      "id": "psa",
+      "status": "nao_iniciado",
+      "sections": {
+        "autoria": "Davi (73 salmos), Asafe, filhos de Corá, Salomão, Moisés, Etã e anônimos",
+        "datacao": "De Moisés (séc. XV a.C.) ao pós-exílio (séc. V a.C.)",
+        "destinatarios": "Liturgia de Israel e oração da Igreja de todas as eras",
+        "proposito": "Fornecer a 'anatomia de todas as partes da alma' (Calvino) para adoração, lamento, confissão, confiança e esperança messiânica.",
+        "genero": "Poesia hebraica (paralelismo) — 5 Livros",
+        "estrutura": "Livro I (1–41); Livro II (42–72); Livro III (73–89); Livro IV (90–106); Livro V (107–150)",
+        "temas": "Reinado de Deus; lamento honesto; amor à Lei (Sl 1, 19, 119); Rei Messiânico (Sl 2, 22, 110); oração incessante (Sl 70.1).",
+        "historia_redencao": "O livro mais citado no NT; Jesus ora os Salmos na cruz (Sl 22; 31) e cumpre sua esperança messiânica.",
+        "sintese_final": ""
+      },
+      "pericopes": []
+    },
+    {
+      "id": "pro",
+      "status": "nao_iniciado",
+      "sections": {
+        "autoria": "Principalmente Salomão, com coleções de sábios, Agur e Lemuel",
+        "datacao": "c. 950–700 a.C. (compilação final sob Ezequias, Pv 25.1)",
+        "destinatarios": "Jovens e todos os que buscam sabedoria prática diante de Deus",
+        "proposito": "Ensinar a arte de viver com retidão, prudência e temor do Senhor (Pv 1.7) nas decisões cotidianas.",
+        "genero": "Literatura sapiencial (máximas, antíteses e poemas)",
+        "estrutura": "1–9 Discursos paternos e Sabedoria personificada; 10–29 Provérbios de Salomão; 30–31 Agur, Lemuel e a mulher virtuosa",
+        "temas": "O temor do Senhor é o princípio da sabedoria; guarda do coração (Pv 4.23); ética do trabalho, fala e família.",
+        "historia_redencao": "Cristo é a Sabedoria de Deus encarnada (1Co 1.24, 30; Cl 2.3).",
+        "sintese_final": ""
+      },
+      "pericopes": []
+    },
+    {
+      "id": "ecc",
+      "status": "nao_iniciado",
+      "sections": {
+        "autoria": "O Pregador (Qōhelet — associado à tradição salomônica)",
+        "datacao": "Séc. X a.C. (ou período pós-exílico segundo parte da crítica)",
+        "destinatarios": "Povo de Deus diante da transitoriedade da vida 'debaixo do sol'",
+        "proposito": "Expor a fugacidade (hebel — vapor/vaidade) de buscar sentido último nas coisas criadas e chamar ao temor de Deus e contentamento.",
+        "genero": "Literatura sapiencial reflexiva",
+        "estrutura": "1.1–11 Tese (hebel); 1.12–6.12 Frustração dos prazeres, riquezas e trabalho autônomo; 7–12 Sabedoria, alegria grata e conclusão (12.13–14)",
+        "temas": "Transitoriedade (hebel); soberania dos tempos de Deus (Ec 3); contentamento nos dons simples; temor de Deus.",
+        "historia_redencao": "Prepara o coração para o único bem eterno acima do sol: a vida eterna em Cristo (Rm 8.20).",
+        "sintese_final": ""
+      },
+      "pericopes": []
+    },
+    {
+      "id": "sng",
+      "status": "nao_iniciado",
+      "sections": {
+        "autoria": "Associado a Salomão (Ct 1.1)",
+        "datacao": "Séc. X a.C. (período salomônico)",
+        "destinatarios": "Israel (celebrando o amor conjugal criado por Deus)",
+        "proposito": "Celebrar a beleza, exclusividade e intensidade do amor conjugal segundo a criação (Gn 2), tradicionalmente meditado também como figura do amor entre Cristo e a Igreja.",
+        "genero": "Poesia lírica de amor",
+        "estrutura": "Diálogos poéticos entre o Amado, a Sulamita e as filhas de Jerusalém (cortejo, casamento e fidelidade)",
+        "temas": "Bondade da criação e do matrimônio; amor forte como a morte (Ct 8.6); pureza e desejo ordenado.",
+        "historia_redencao": "Ecoa o mistério do casamento como reflexo da união entre Cristo e Sua Igreja (Ef 5.31–32).",
+        "sintese_final": ""
+      },
+      "pericopes": []
+    },
+    {
+      "id": "isa",
+      "status": "nao_iniciado",
+      "sections": {
+        "autoria": "Profeta Isaías, filho de Amoz (em Jerusalém)",
+        "datacao": "c. 740–680 a.C. (reinados de Uzias a Ezequias)",
+        "destinatarios": "Reino de Judá diante das ameaças assíria e babilônica",
+        "proposito": "Confrontar a idolatria e a confiança em alianças políticas, anunciando juízo purificador e a salvação gloriosa pelo Servo Sofredor.",
+        "genero": "Profecia poética e narrativa",
+        "estrutura": "1–39 Juízo e confiança no Santo de Israel; 40–55 Consolação, retorno e Cânticos do Servo (53); 56–66 Novos Céus e Nova Terra",
+        "temas": "O Santo de Israel (qāḏôš); soberania absoluta sobre a história; o Servo Sofredor vicário (Is 53); salvação das nações.",
+        "historia_redencao": "Chamado 'o Quinto Evangelho' pelos Pais da Igreja; Is 53 fundamenta a expiação vicária no NT.",
+        "sintese_final": ""
+      },
+      "pericopes": []
+    },
+    {
+      "id": "jer",
+      "status": "nao_iniciado",
+      "sections": {
+        "autoria": "Profeta Jeremias (com auxílio do escriba Baruque)",
+        "datacao": "c. 627–580 a.C. (últimas décadas de Judá até o Exílio)",
+        "destinatarios": "Judá às vésperas da queda de Jerusalém e exilados",
+        "proposito": "Chamar ao arrependimento diante do juízo iminente da Babilônia e prometer a Nova Aliança gravada no coração (Jr 31.31–34).",
+        "genero": "Profecia, lamentos pessoais ('confissões') e narrativa",
+        "estrutura": "1–25 Juízo sobre Judá; 26–29 Conflitos; 30–33 Livro da Consolação (Nova Aliança); 34–45 Queda de Jerusalém; 46–52 Oráculos às nações",
+        "temas": "Engano do coração humano (Jr 17.9); fidelidade profética no sofrimento; Nova Aliança interior (Jr 31.31–34).",
+        "historia_redencao": "A Nova Aliança de Jr 31.31–34 é inaugurada por Jesus na Última Ceia (Lc 22.20) e exposta em Hebreus 8.",
+        "sintese_final": ""
+      },
+      "pericopes": []
+    },
+    {
+      "id": "lam",
+      "status": "nao_iniciado",
+      "sections": {
+        "autoria": "Tradicionalmente atribuído a Jeremias",
+        "datacao": "Logo após 586 a.C.",
+        "destinatarios": "Sobreviventes da destruição de Jerusalém",
+        "proposito": "Expressar lamento sincero diante do juízo divino e ancorar a esperança na fidelidade (ḥesed) que se renova a cada manhã (Lm 3.22–23).",
+        "genero": "Poesia acróstica de lamento (5 poemas)",
+        "estrutura": "Caps. 1–2 Desolação de Sião; Cap. 3 Lamento pessoal e auge de esperança (3.21–33); Caps. 4–5 Clamor por restauração",
+        "temas": "Lamento bíblico sem cinismo; justiça do juízo divino; misericórdias inesgotáveis de Deus.",
+        "historia_redencao": "Ensina a igreja a chorar com esperança sob a soberania de Deus.",
+        "sintese_final": ""
+      },
+      "pericopes": []
+    },
+    {
+      "id": "ezk",
+      "status": "nao_iniciado",
+      "sections": {
+        "autoria": "Profeta e sacerdote Ezequiel, exilado na Babilônia",
+        "datacao": "c. 593–571 a.C.",
+        "destinatarios": "Exilados de Judá junto ao rio Quebar",
+        "proposito": "Explicar por que a glória (kāḇôḏ) de Deus deixou o Templo corrupto e prometer a regeneração pelo Espírito (cap. 36–37) e o retorno da glória.",
+        "genero": "Profecia visionária e ações simbólicas",
+        "estrutura": "1–24 Juízo sobre Jerusalém e saída da glória; 25–32 Oráculos às nações; 33–48 Restauração, novo coração, ossos secos e novo Templo",
+        "temas": "Transcendência e glória de Deus; responsabilidade pessoal; novo coração e Espírito (Ez 36.26–27; 37).",
+        "historia_redencao": "Jesus aplica Ez 36.25–27 ao novo nascimento em Jo 3.5; Apocalipse retoma suas visões do trono e do rio da vida.",
+        "sintese_final": ""
+      },
+      "pericopes": []
+    },
+    {
+      "id": "dan",
+      "status": "nao_iniciado",
+      "sections": {
+        "autoria": "Profeta Daniel (na corte babilônica e persa)",
+        "datacao": "Séc. VI a.C. (c. 605–536 a.C.; datação crítica debate séc. II a.C.)",
+        "destinatarios": "Judeus exilados sob impérios pagãos",
+        "proposito": "Demonstrar que o Deus Altíssimo governa todos os reinos humanos e estabelecerá o Reino eterno do Filho do Homem (Dn 7.13–14).",
+        "genero": "Narrativa de corte e literatura apocalíptica (hebraico e aramaico)",
+        "estrutura": "1–6 Fidelidade no exílio (fornalha, cova dos leões); 7–12 Visões apocalípticas dos impérios e do Filho do Homem",
+        "temas": "Soberania absoluta de Deus sobre impérios; fidelidade inegociável em cultura hostil; Reino eterno do Messias.",
+        "historia_redencao": "O título 'Filho do Homem' (Dn 7.13) é a autodesignação favorita de Jesus nos Evangelhos.",
+        "sintese_final": ""
+      },
+      "pericopes": []
+    },
+    {
+      "id": "hos",
+      "status": "nao_iniciado",
+      "sections": {
+        "autoria": "Profeta Oseias",
+        "datacao": "c. 755–715 a.C.",
+        "destinatarios": "Reino do Norte (Israel/Efraim) antes de 722 a.C.",
+        "proposito": "Dramatizar no casamento de Oseias a infidelidade espiritual de Israel e o amor pactual (ḥesed) persistente de Deus.",
+        "genero": "Profecia poética e ação simbólica",
+        "estrutura": "1–3 Casamento simbólico com Gômer; 4–14 Acusação de idolatria e promessa final de cura e retorno",
+        "temas": "Idolatria como adultério espiritual; amor leal (ḥesed > sacrifício, Os 6.6); misericórdia redentora.",
+        "historia_redencao": "Citado por Jesus (Mt 9.13) e por Paulo sobre a inclusão dos gentios em Rm 9.25–26.",
+        "sintese_final": ""
+      },
+      "pericopes": []
+    },
+    {
+      "id": "jol",
+      "status": "nao_iniciado",
+      "sections": {
+        "autoria": "Profeta Joel",
+        "datacao": "Datação debatida (séc. IX a.C. ou pós-exílio)",
+        "destinatarios": "Judá após devastadora praga de gafanhotos",
+        "proposito": "Interpretar a praga como prenúncio do Dia do Senhor, chamar ao arrependimento de coração (Jl 2.12–13) e prometer o derramamento do Espírito (Jl 2.28).",
+        "genero": "Profecia poética",
+        "estrutura": "1–2.17 Praga e clamor por arrependimento; 2.18–3.21 Restauração, derramamento do Espírito e juízo das nações",
+        "temas": "Dia do Senhor; arrependimento autêntico ('rasgai o coração'); promessa do Espírito sobre toda carne.",
+        "historia_redencao": "Pedro proclama o cumprimento de Joel 2.28–32 no Pentecostes (At 2.16–21).",
+        "sintese_final": ""
+      },
+      "pericopes": []
+    },
+    {
+      "id": "amo",
+      "status": "nao_iniciado",
+      "sections": {
+        "autoria": "Profeta Amós (pastor de Tecoa)",
+        "datacao": "c. 760–750 a.C.",
+        "destinatarios": "Reino do Norte (Israel) em época de prosperidade econômica e corrupção",
+        "proposito": "Denunciar a injustiça social, o culto hipócrita e a falsa segurança religiosa, anunciando juízo e a futura restauração da tenda de Davi.",
+        "genero": "Profecia social e visões",
+        "estrutura": "1–2 Juízo sobre nações e Israel; 3–6 Sermões contra opressão e culto vazio; 7–9 Cinco visões e restauração (9.11–15)",
+        "temas": "Justiça e retidão pactual (Am 5.24); rejeição de religião sem ética; restauração do tabernáculo de Davi.",
+        "historia_redencao": "Tiago cita Am 9.11–12 no Concílio de Jerusalém (At 15.16–17) para validar a inclusão dos gentios.",
+        "sintese_final": ""
+      },
+      "pericopes": []
+    },
+    {
+      "id": "oba",
+      "status": "nao_iniciado",
+      "sections": {
+        "autoria": "Profeta Obadias",
+        "datacao": "Provavelmente logo após 586 a.C. (ou séc. IX a.C.)",
+        "destinatarios": "Judá humilhado e oráculo contra Edom",
+        "proposito": "Anunciar o juízo de Deus sobre o orgulho e a traição de Edom e assegurar que 'o reino será do Senhor' (v. 21).",
+        "genero": "Oráculo profético breve (1 capítulo)",
+        "estrutura": "1–9 Orgulho e queda de Edom; 10–14 Crime contra Judá; 15–21 Dia do Senhor e triunfo do Reino",
+        "temas": "Orgulho humano abatido; justiça retributiva; soberania universal do Reino de Deus.",
+        "historia_redencao": "Reafirma que Deus defende Seu povo pactual e consumará Seu Reino.",
+        "sintese_final": ""
+      },
+      "pericopes": []
+    },
+    {
+      "id": "jon",
+      "status": "nao_iniciado",
+      "sections": {
+        "autoria": "Relato sobre o profeta Jonas, filho de Amitai (2Rs 14.25)",
+        "datacao": "Cenário c. 780–760 a.C.",
+        "destinatarios": "Israel (confrontando o nacionalismo estreito)",
+        "proposito": "Expor a compaixão soberana de Deus até pelos inimigos assírios de Nínive e confrontar o coração ressentido do profeta.",
+        "genero": "Narrativa profética irônica",
+        "estrutura": "1 Fuga e tempestade; 2 Oração no peixe ('do Senhor vem a salvação'); 3 Pregação e arrependimento de Nínive; 4 Ira de Jonas e compaixão divina",
+        "temas": "Soberania criadora e salvífica (Jn 2.9); graça universal às nações; confronto à justiça própria.",
+        "historia_redencao": "Jesus cita o 'sinal de Jonas' como tipo de Sua morte e ressurreição ao terceiro dia (Mt 12.40).",
+        "sintese_final": ""
+      },
+      "pericopes": []
+    },
+    {
+      "id": "mic",
+      "status": "nao_iniciado",
+      "sections": {
+        "autoria": "Profeta Miqueias de Moresete",
+        "datacao": "c. 735–700 a.C. (contemporâneo de Isaías)",
+        "destinatarios": "Judá e Samaria",
+        "proposito": "Denunciar líderes corruptos e falsos profetas, anunciando o nascimento do Governante em Belém (Mq 5.2) e o perdão incomparável de Deus (Mq 7.18–20).",
+        "genero": "Profecia em três ciclos de juízo e esperança",
+        "estrutura": "1–2 Juízo; 3–5 Liderança corrupta vs. Messias de Belém; 6–7 Processo pactual (Mq 6.8) e perdão final",
+        "temas": "Justiça, misericórdia e humildade diante de Deus (Mq 6.8); Messias de Belém; perdão pactual.",
+        "historia_redencao": "Mq 5.2 é citado em Mt 2.5–6 sobre o nascimento de Jesus em Belém.",
+        "sintese_final": ""
+      },
+      "pericopes": []
+    },
+    {
+      "id": "nam",
+      "status": "nao_iniciado",
+      "sections": {
+        "autoria": "Profeta Naum de Elcos",
+        "datacao": "Entre 663 e 612 a.C.",
+        "destinatarios": "Judá oprimido pela Assíria",
+        "proposito": "Anunciar a queda certa de Nínive (ocorrida em 612 a.C.), consolando o povo de Deus com a justiça soberana do Senhor.",
+        "genero": "Poesia profética",
+        "estrutura": "1 Salmo acróstico sobre a majestade e bondade de Deus (1.7); 2–3 Cerco e queda total de Nínive",
+        "temas": "Zelo santo de Deus; refúgio para os que confiam nEle (Na 1.7); fim dos impérios tirânicos.",
+        "historia_redencao": "Complementa Jonas: a paciência de Deus não anula Sua justiça definitiva contra a violência impenitente.",
+        "sintese_final": ""
+      },
+      "pericopes": []
+    },
+    {
+      "id": "hab",
+      "status": "nao_iniciado",
+      "sections": {
+        "autoria": "Profeta Habacuque",
+        "datacao": "c. 609–605 a.C. (vésperas da invasão babilônica)",
+        "destinatarios": "Judá em crise espiritual",
+        "proposito": "Lidar honestamente com o problema do mal e ensinar que, em meio ao caos histórico, 'o justo viverá pela sua fé' (Hc 2.4).",
+        "genero": "Diálogo profético e salmo de oração",
+        "estrutura": "1–2 Dois lamentos de Habacuque e duas respostas de Deus; 3 Oração teofânica e alegria inabalável (3.17–19)",
+        "temas": "Fé perseverante; soberania misteriosa de Deus sobre o mal; alegria em Deus mesmo na escassez.",
+        "historia_redencao": "Hc 2.4 é o versículo-chave de Romanos 1.17, Gálatas 3.11 e Hebreus 10.38.",
+        "sintese_final": ""
+      },
+      "pericopes": []
+    },
+    {
+      "id": "zep",
+      "status": "nao_iniciado",
+      "sections": {
+        "autoria": "Profeta Sofonias",
+        "datacao": "c. 640–622 a.C. (reinado de Josias)",
+        "destinatarios": "Judá antes da reforma de Josias",
+        "proposito": "Alertar sobre o grande Dia do Senhor contra toda idolatria e consolar o remanescente humilde com o canto de amor de Deus (Sf 3.17).",
+        "genero": "Profecia escatológica",
+        "estrutura": "1–2.3 Juízo universal; 2.4–3.8 Oráculos contra nações e Jerusalém; 3.9–20 Remanescente purificado e júbilo de Deus",
+        "temas": "Dia do Senhor; humildade do remanescente; Deus que se alegra com cânticos sobre Seu povo (Sf 3.17).",
+        "historia_redencao": "Aponta para a purificação final das nações e o descanso eterno do povo de Deus.",
+        "sintese_final": ""
+      },
+      "pericopes": []
+    },
+    {
+      "id": "hag",
+      "status": "nao_iniciado",
+      "sections": {
+        "autoria": "Profeta Ageu",
+        "datacao": "520 a.C. (datas exatas registradas)",
+        "destinatarios": "Retornados do exílio em Jerusalém",
+        "proposito": "Despertar o povo apático para priorizar a reconstrução do Templo, prometendo que a glória da segunda casa superaria a primeira.",
+        "genero": "Quatro oráculos datados",
+        "estrutura": "1 Chamado à reconstrução; 2.1–9 Glória futura; 2.10–19 Pureza; 2.20–23 Promessa messiânica a Zorobabel",
+        "temas": "Prioridade do Reino de Deus; presença do Espírito; esperança davídica renovada.",
+        "historia_redencao": "A glória maior da segunda casa cumpre-se na entrada do próprio Cristo no Templo (Lc 2) e na Igreja.",
+        "sintese_final": ""
+      },
+      "pericopes": []
+    },
+    {
+      "id": "zec",
+      "status": "nao_iniciado",
+      "sections": {
+        "autoria": "Profeta Zacarias",
+        "datacao": "520–480 a.C.",
+        "destinatarios": "Comunidade pós-exílica em Jerusalém",
+        "proposito": "Encorajar a reconstrução e revelar visões messiânicas extraordinárias: o Rei humilde montado num jumento (9.9), o traspassado (12.10) e a fonte purificadora (13.1).",
+        "genero": "Visões apocalípticas e oráculos messiânicos",
+        "estrutura": "1–6 Oito visões noturnas; 7–8 Jejum e fidelidade; 9–14 Dois oráculos messiânicos e escatológicos",
+        "temas": "Salvação 'não por força nem por violência, mas pelo meu Espírito' (4.6); Rei-Sacerdote humilde; purificação do pecado.",
+        "historia_redencao": "Um dos profetas mais citados na narrativa da Paixão de Jesus nos Evangelhos.",
+        "sintese_final": ""
+      },
+      "pericopes": []
+    },
+    {
+      "id": "mal",
+      "status": "nao_iniciado",
+      "sections": {
+        "autoria": "Profeta Malaquias",
+        "datacao": "c. 450–430 a.C.",
+        "destinatarios": "Comunidade pós-exílica em apatia espiritual",
+        "proposito": "Confrontar o cinismo litúrgico, o divórcio infiel e a negligência espiritual, anunciando o mensageiro preparador e o 'Sol da Justiça' (Ml 4.2).",
+        "genero": "Seis disputas proféticas (diálogo)",
+        "estrutura": "1–2 Amor de Deus, culto defeituoso e infidelidade conjugal; 3–4 Mensageiro da aliança, dízimos e retorno de Elias",
+        "temas": "Reverência no culto; fidelidade pactual no casamento; vinda purificadora do Senhor.",
+        "historia_redencao": "Fecha o Antigo Testamento apontando diretamente para João Batista (Mt 11.10) e Cristo.",
+        "sintese_final": ""
+      },
+      "pericopes": []
+    },
+    {
+      "id": "mat",
+      "status": "nao_iniciado",
+      "sections": {
+        "autoria": "Apóstolo Mateus (Levi, cobrador de impostos)",
+        "datacao": "c. 50–70 d.C.",
+        "destinatarios": "Igrejas com forte presença judaico-cristã",
+        "proposito": "Provar que Jesus é o Messias prometido (Filho de Davi e de Abraão), o novo Moisés e o Rei cujo Reino se estende a todas as nações (Mt 28.18–20).",
+        "genero": "Evangelho estruturado em 5 grandes discursos",
+        "estrutura": "1–4 Infância e início; 5–7 Sermão do Monte; 8–10 Milagres e missão; 11–13 Parábolas; 14–20 Igreja; 21–25 Juízo; 26–28 Cruz e Grande Comissão",
+        "temas": "Cumprimento das Escrituras; Reino dos Céus; justiça superior do coração; autoridade universal de Cristo.",
+        "historia_redencao": "Faz a ponte direta entre o AT e o NT (mais de 60 citações do AT) e entrega a Grande Comissão.",
+        "sintese_final": ""
+      },
+      "pericopes": []
+    },
+    {
+      "id": "mrk",
+      "status": "nao_iniciado",
+      "sections": {
+        "autoria": "João Marcos (associado ao testemunho de Pedro em Roma)",
+        "datacao": "c. 55–65 d.C. (provavelmente o primeiro Evangelho escrito)",
+        "destinatarios": "Cristãos gentios em Roma sob ameaça de perseguição",
+        "proposito": "Apresentar Jesus como o Filho de Deus poderoso que cumpre Sua missão messiânica sofrendo como Servo (Mc 10.45) e chama discípulos a tomar a cruz.",
+        "genero": "Evangelho narrativo ágil e vívido",
+        "estrutura": "1.1–8.26 Autoridade do Messias na Galileia; 8.27–10.52 Confissão de Pedro e caminho da cruz; 11–16 Jerusalém, Paixão e Túmulo Vazio",
+        "temas": "Identidade do Messias; discipulado sob a cruz; resgate vicário (Mc 10.45).",
+        "historia_redencao": "Ensina que o caminho da glória passa inevitavelmente pela cruz e serviço humilde.",
+        "sintese_final": ""
+      },
+      "pericopes": []
+    },
+    {
+      "id": "luk",
+      "status": "nao_iniciado",
+      "sections": {
+        "autoria": "Lucas, médico e companheiro de Paulo (Cl 4.14)",
+        "datacao": "c. 60–62 d.C.",
+        "destinatarios": "Teófilo e leitores gentios cultos do mundo greco-romano",
+        "proposito": "Apresentar relato histórico ordenado para dar 'plena certeza das verdades' (Lc 1.4), destacando a compaixão de Jesus pelos marginalizados, mulheres e gentios.",
+        "genero": "Historiografia greco-romana / Evangelho",
+        "estrutura": "1–2 Infância e cânticos; 3–9 Galileia; 9.51–19.27 Viagem a Jerusalém (parábolas exclusivas: Bom Samaritano, Filho Pródigo); 19–24 Paixão e Ascensão",
+        "temas": "Salvação para todos os povos; obra do Espírito Santo; oração constante; alegria e inversão do Reino.",
+        "historia_redencao": "Junto com Atos, forma uma obra em 2 volumes narrando a obra contínua de Cristo pelo Espírito.",
+        "sintese_final": ""
+      },
+      "pericopes": []
+    },
+    {
+      "id": "jhn",
+      "status": "nao_iniciado",
+      "sections": {
+        "autoria": "Tradicionalmente atribuído ao apóstolo João, filho de Zebedeu ('o discípulo a quem Jesus amava', Jo 21.20–24), testemunhado por Irineu de Lyon (discípulo de Policarpo, que conheceu João).",
+        "datacao": "Entre 80 e 95 d.C. (em Éfeso), sendo o último dos quatro Evangelhos canônicos a ser redigido.",
+        "destinatarios": "Igrejas da Ásia Menor (judeus da diáspora e gentios tementes a Deus), em contexto de crescente separação entre sinagoga e igreja após a destruição do Templo (70 d.C.).",
+        "proposito": "Declarado explicitamente em Jo 20.31: 'Estes, porém, foram registrados para que creiais que Jesus é o Cristo, o Filho de Deus, e para que, crendo, tenhais vida em seu nome.'",
+        "genero": "Evangelho teológico-narrativo altamente simbólico e reflexivo, estruturado ao redor de 7 sinais (sēmeia) e 7 declarações 'Eu Sou' (Egō Eimi).",
+        "estrutura": "• Prólogo (1.1–18): o Verbo eterno encarnado.\n• Livro dos Sinais (1.19–12.50): 7 sinais públicos e discursos nas festas judaicas.\n• Livro da Glória (13.1–20.31): Discurso do Cenáculo, Oração Sacerdotal (cap. 17), Paixão e Ressurreição.\n• Epílogo (21.1–25): restauração de Pedro.",
+        "temas": "Divindade e preexistência do Logos; encarnação; novo nascimento; vida eterna já inaugurada; o Espírito Paracleto; unidade dos crentes no amor trinitário.",
+        "linguas_originais": "• λόγος (logos, G3056) — Verbo eterno e pessoal (Jo 1.1, 14).\n• παράκλητος (paraklētos, G3875) — Advogado/Consolador (Jo 14–16).\n• ἀγάπη (agapē, G26) — amor sacrificial trinitário (Jo 3.16; 13.34).",
+        "bibliografia": "• Domínio Público (no Scriptorium): João Crisóstomo (Homilies on John, NPNF1-14, CCEL).\n• Referências acadêmicas: D. A. Carson (O Comentário de João — Shedd/Vida Nova); Andreas J. Köstenberger (BECNT); Leon Morris (NICNT).",
+        "recuperacao_ativa": "1. Como João Crisóstomo distingue eternidade e coeternidade em Jo 1.1?\n2. Qual a função teológica dos 7 sinais no Evangelho de João?",
+        "sintese_final": ""
+      },
+      "pericopes": []
+    },
+    {
+      "id": "act",
+      "status": "nao_iniciado",
+      "sections": {
+        "autoria": "Lucas (segundo volume dedicado a Teófilo)",
+        "datacao": "c. 62–64 d.C.",
+        "destinatarios": "Teófilo e a Igreja gentílica",
+        "proposito": "Narrar como o Cristo ressurreto, pelo Espírito Santo, expande a Igreja de Jerusalém até Roma (At 1.8), validando a missão aos gentios.",
+        "genero": "História teológica da Igreja primitiva",
+        "estrutura": "1–7 Jerusalém e Pentecostes; 8–12 Judeia, Samaria e conversão de Paulo/Cornélio; 13–28 Viagens missionárias de Paulo até Roma",
+        "temas": "Soberania do Espírito Santo; pregação apostólica da ressurreição; Concílio de Jerusalém (At 15); imparabilidade da Palavra.",
+        "historia_redencao": "Fornece o esqueleto histórico exato para datar e contextualizar todas as Epístolas Paulinas.",
+        "sintese_final": ""
+      },
+      "pericopes": []
+    },
+    {
       "id": "rom",
       "status": "em_estudo",
       "sections": {
@@ -63,41 +775,49 @@
       ]
     },
     {
-      "id": "gen",
+      "id": "1co",
       "status": "nao_iniciado",
       "sections": {
-        "autoria": "Tradicionalmente atribuído a Moisés (conforme o testemunho do Pentateuco, de Jesus em Jo 5.46 e da tradição judaico-cristã). A crítica moderna propôs a Hipótese Documentária (J, E, D, P), hoje amplamente debatida e revisada; eruditos conservadores reconhecem o uso de fontes patriarcais anteriores por Moisés e eventuais atualizações editoriais menores.",
-        "datacao": "Composição mosaica situada tradicionalmente no século XV a.C. (c. 1446–1406 a.C., datação recuada do Êxodo) ou século XIII a.C. (datação tardia).",
-        "destinatarios": "Israel recém-liberto do Egito a caminho de Canaã, necessitando conhecer quem é Yahweh (o Criador soberano, não uma divindade tribal) e qual é a origem das promessas patriarcais.",
-        "proposito": "Estabelecer as origens do cosmos, da humanidade, do pecado, das nações e do povo da aliança (Abraão, Isaque, Jacó e José), mostrando que a bênção prometida a Abraão é a resposta soberana de Deus à maldição da Queda.",
-        "contexto": "Antigo Oriente Próximo (Mesopotâmia, Canaã e Egito). Gênesis 1–11 funciona também como polêmica teológica contra cosmogonias politeístas babilônicas e egípcias (ex.: Enuma Elish), afirmando um único Deus criador que cria pela Palavra.",
-        "genero": "Narrativa histórico-teológica estruturada pelas 10 fórmulas tôledôt ('estas são as gerações de...'), combinando prosa elevada (Gn 1), genealogias e relatos patriarcais.",
-        "estrutura": "• História Primordial (Gn 1–11): Criação (1–2), Queda e Protoevangelho (3), Caim e Dilúvio (4–9), Babel (11).\n• História Patriarcal (Gn 12–50): Abraão (12–25), Isaque e Jacó (25–36), José no Egito (37–50).",
-        "temas": "Criação ex nihilo e bondade original; Imago Dei; Queda e culpa; Protoevangelho (Gn 3.15); Aliança (berît) e eleição graciosa; Providência soberana sobre o mal humano (Gn 50.20).",
-        "linguas_originais": "• בָּרָא (bārāʾ, H1254) — criar soberanamente (exclusivo de Deus no Qal, Gn 1.1).\n• בְּרִית (berît, H1285) — aliança pactual (Gn 15.18).\n• רוּחַ (rûaḥ, H7307) — Espírito/sopro de Deus sobre as águas (Gn 1.2).\n• שׁוּף (shûph, H7779) — esmagar/ferir em Gn 3.15 (destacado por H. C. Leupold).",
-        "teologia_livro": "Lança o fundamento de toda a Bíblia: Deus é o Criador soberano e pactual; o mal não é eterno, mas invasor histórico; a redenção avança por promessa soberana até a descendência da mulher.",
-        "historia_redencao": "Inaugura os grandes eixos redentivos: Criação → Queda → Promessa (Gn 3.15; 12.1–3; 49.10), que culminam em Cristo como a verdadeira Semente de Abraão (Gl 3.16).",
-        "dificuldades": "Interpretação dos 'dias' de Gênesis 1 (dias literais de 24h, era-dia, estrutura literária/framework); extensão do Dilúvio; historicidade de Adão em diálogo com Rm 5.",
-        "bibliografia": "• Domínio Público (no Scriptorium): João Calvino (Commentary on Genesis, CCEL) e H. C. Leupold (Exposition of Genesis, 1942, CCEL).\n• Referências acadêmicas: Bruce K. Waltke (Gênesis — Cultura Cristã); Victor P. Hamilton (NICOT); Derek Kidner (Série Cultura Bíblica — Vida Nova).",
-        "recuperacao_ativa": "1. Como o verbo hebraico bārāʾ (Gn 1.1) sustenta a doutrina da criação ex nihilo?\n2. Por que Gn 3.15 é chamado de Protoevangelho?\n3. Como a narrativa de José (Gn 50.20) ilustra a providência soberana de Deus?",
+        "autoria": "Apóstolo Paulo (com Sóstenes)",
+        "datacao": "c. 55 d.C. (de Éfeso, durante a 3ª viagem)",
+        "destinatarios": "Igreja em Corinto (cidade portuária cosmopolita)",
+        "proposito": "Corrigir divisões partidárias, imoralidade, processos entre irmãos, abusos na Ceia e dons espirituais, e defender a ressurreição corporal (cap. 15).",
+        "genero": "Epístola pastoral corretiva",
+        "estrutura": "1–4 Sabedoria da cruz vs. facções; 5–7 Ética sexual e casamento; 8–10 Liberdade cristã; 11–14 Culto, Ceia e amor (13); 15 Ressurreição; 16 Coleta",
+        "temas": "Teologia da cruz (1.18–25); santidade do corpo; amor (agapē) acima dos dons; ressurreição corporal como fundamento da fé.",
+        "historia_redencao": "Guia indispensável para eclesiologia, disciplina eclesiástica e discernimento dos dons (veja comentário de Calvino em 1Co 15 no Scriptorium).",
         "sintese_final": ""
       },
       "pericopes": []
     },
     {
-      "id": "jhn",
+      "id": "2co",
       "status": "nao_iniciado",
       "sections": {
-        "autoria": "Tradicionalmente atribuído ao apóstolo João, filho de Zebedeu ('o discípulo a quem Jesus amava', Jo 21.20–24), testemunhado por Irineu de Lyon (discípulo de Policarpo, que conheceu João).",
-        "datacao": "Entre 80 e 95 d.C. (em Éfeso), sendo o último dos quatro Evangelhos canônicos a ser redigido.",
-        "destinatarios": "Igrejas da Ásia Menor (judeus da diáspora e gentios tementes a Deus), em contexto de crescente separação entre sinagoga e igreja após a destruição do Templo (70 d.C.).",
-        "proposito": "Declarado explicitamente em Jo 20.31: 'Estes, porém, foram registrados para que creiais que Jesus é o Cristo, o Filho de Deus, e para que, crendo, tenhais vida em seu nome.'",
-        "genero": "Evangelho teológico-narrativo altamente simbólico e reflexivo, estruturado ao redor de 7 sinais (sēmeia) e 7 declarações 'Eu Sou' (Egō Eimi).",
-        "estrutura": "• Prólogo (1.1–18): o Verbo eterno encarnado.\n• Livro dos Sinais (1.19–12.50): 7 sinais públicos e discursos nas festas judaicas.\n• Livro da Glória (13.1–20.31): Discurso do Cenáculo, Oração Sacerdotal (cap. 17), Paixão e Ressurreição.\n• Epílogo (21.1–25): restauração de Pedro.",
-        "temas": "Divindade e preexistência do Logos; encarnação; novo nascimento; vida eterna já inaugurada; o Espírito Paracleto; unidade dos crentes no amor trinitário.",
-        "linguas_originais": "• λόγος (logos, G3056) — Verbo eterno e pessoal (Jo 1.1, 14).\n• παράκλητος (paraklētos, G3875) — Advogado/Consolador (Jo 14–16).\n• ἀγάπη (agapē, G26) — amor sacrificial trinitário (Jo 3.16; 13.34).",
-        "bibliografia": "• Domínio Público (no Scriptorium): João Crisóstomo (Homilies on John, NPNF1-14, CCEL).\n• Referências acadêmicas: D. A. Carson (O Comentário de João — Shedd/Vida Nova); Andreas J. Köstenberger (BECNT); Leon Morris (NICNT).",
-        "recuperacao_ativa": "1. Como João Crisóstomo distingue eternidade e coeternidade em Jo 1.1?\n2. Qual a função teológica dos 7 sinais no Evangelho de João?",
+        "autoria": "Apóstolo Paulo (com Timóteo)",
+        "datacao": "c. 55–56 d.C. (da Macedônia)",
+        "destinatarios": "Igreja em Corinto (reconciliada, mas assediada por 'superapóstolos')",
+        "proposito": "Defender a autenticidade do ministério apostólico marcado pela fraqueza ('meu poder se aperfeiçoa na fraqueza', 12.9) e concluir a coleta pelos pobres de Jerusalém.",
+        "genero": "Epístola apologética e pastoral íntima",
+        "estrutura": "1–7 Consolação, ministério da Nova Aliança e reconciliação (5.17–21); 8–9 Generosidade; 10–13 Defesa apostólica na fraqueza",
+        "temas": "Ministério da Nova Aliança; reconciliação e dupla imputação (2Co 5.21); poder na fraqueza.",
+        "historia_redencao": "Revela o coração pastoral de Paulo e refuta diretamente qualquer teologia triunfalista da prosperidade.",
+        "sintese_final": ""
+      },
+      "pericopes": []
+    },
+    {
+      "id": "gal",
+      "status": "nao_iniciado",
+      "sections": {
+        "autoria": "Apóstolo Paulo",
+        "datacao": "c. 48–49 d.C. (antes do Concílio de Jerusalém) ou c. 53–55 d.C.",
+        "destinatarios": "Igrejas da Galácia (Ásia Menor) seduzidas por judaizantes",
+        "proposito": "Defender apaixonadamente que a justificação é somente pela fé em Cristo, sem acréscimo da circuncisão ou obras da Lei, e que a liberdade cristã frutifica pelo Espírito.",
+        "genero": "Epístola polêmica e apologética",
+        "estrutura": "1–2 Defesa da autoridade apostólica e do evangelho; 3–4 Argumento bíblico (Abraão, Lei como aio); 5–6 Liberdade cristã e fruto do Espírito",
+        "temas": "Sola Fide (Gl 2.16); Cristo feito maldição por nós (Gl 3.13); liberdade vs. legalismo; andar no Espírito (Gl 5.22–23).",
+        "historia_redencao": "A 'Carta Magna da liberdade cristã' — comentários de Lutero e Calvino já integrados no Scriptorium.",
         "sintese_final": ""
       },
       "pericopes": []
@@ -114,6 +834,278 @@
         "temas": "Eleição em Cristo; união com Cristo ('em Cristo' ocorre mais de 30 vezes); salvação pela graça mediante a fé; eclesiologia (Igreja como corpo, templo e noiva); batalha espiritual.",
         "bibliografia": "• Domínio Público (no Scriptorium): João Calvino (Commentary on Ephesians, CCEL).\n• Referências acadêmicas: Peter T. O'Brien (Pillar — Vida Nova); Frank Thielman (BECNT); John Stott (A Mensagem de Efésios).",
         "recuperacao_ativa": "1. Como Paulo articula o indicativo (caps. 1–3) e o imperativo (caps. 4–6) em Efésios?\n2. Em Ef 2.8–10, qual é a relação exata entre graça, fé e boas obras?",
+        "sintese_final": ""
+      },
+      "pericopes": []
+    },
+    {
+      "id": "php",
+      "status": "nao_iniciado",
+      "sections": {
+        "autoria": "Apóstolo Paulo (com Timóteo)",
+        "datacao": "c. 60–62 d.C. (prisão em Roma)",
+        "destinatarios": "Igreja em Filipos (primeira igreja europeia, parceira fiel de Paulo)",
+        "proposito": "Agradecer o sustento generoso, exortar à unidade humilde segundo a mente de Cristo (Fp 2.5–11) e cultivar alegria e contentamento em toda circunstância.",
+        "genero": "Epístola de amizade e exortação",
+        "estrutura": "1 Alegria nas prisões; 2 Hino Cristológico (2.5–11); 3 Justiça em Cristo vs. confiança na carne; 4 Paz, contentamento e gratidão",
+        "temas": "Alegria no Senhor; humildade e kenosis de Cristo (Fp 2); contentamento em Cristo (Fp 4.11–13).",
+        "historia_redencao": "Modelo de espiritualidade alegre sob sofrimento (comentário de Calvino em Fp 2.5–8 já no Scriptorium).",
+        "sintese_final": ""
+      },
+      "pericopes": []
+    },
+    {
+      "id": "col",
+      "status": "nao_iniciado",
+      "sections": {
+        "autoria": "Apóstolo Paulo (com Timóteo)",
+        "datacao": "c. 60–62 d.C. (prisão em Roma)",
+        "destinatarios": "Igreja em Colossos (fundada por Epafras)",
+        "proposito": "Refutar o sincretismo místico/legalista ('filosofia vã', culto de anjos, ascetismo rígido) proclamando a supremacia cósmica e suficiência absoluta de Cristo.",
+        "genero": "Epístola cristológica",
+        "estrutura": "1.1–2.5 Hino da supremacia de Cristo (1.15–20); 2.6–23 Alerta contra heresias; 3–4 Nova vida em Cristo e relações domésticas",
+        "temas": "Cristo como Imagem do Deus invisível e Cabeça da criação e da Igreja; plenitude em Cristo; mortificação do pecado (Cl 3.5).",
+        "historia_redencao": "Homilia III de João Crisóstomo sobre Cl 1.15–20 já integrada no Scriptorium.",
+        "sintese_final": ""
+      },
+      "pericopes": []
+    },
+    {
+      "id": "1th",
+      "status": "nao_iniciado",
+      "sections": {
+        "autoria": "Apóstolo Paulo (com Silvano e Timóteo)",
+        "datacao": "c. 50–51 d.C. (uma das primeiras epístolas do NT)",
+        "destinatarios": "Jovem igreja em Tessalônica sob perseguição",
+        "proposito": "Encorajar a perseverança na aflição, exortar à pureza sexual e trabalho honesto, e consolar quanto aos crentes que já morreram antes da volta de Cristo.",
+        "genero": "Epístola pastoral e escatológica",
+        "estrutura": "1–3 Gratidão pela fidelidade; 4.1–12 Santificação e trabalho; 4.13–5.11 A vinda do Senhor (Parousia); 5.12–28 Exortações finais ('orai sem cessar')",
+        "temas": "Fé, amor e esperança; santificação; volta certa de Cristo; vida de oração incessante (1Ts 5.17).",
+        "historia_redencao": "Mostra como a esperança escatológica fortalece a ética cotidiana.",
+        "sintese_final": ""
+      },
+      "pericopes": []
+    },
+    {
+      "id": "2th",
+      "status": "nao_iniciado",
+      "sections": {
+        "autoria": "Apóstolo Paulo (com Silvano e Timóteo)",
+        "datacao": "c. 51 d.C. (meses após 1Ts)",
+        "destinatarios": "Igreja em Tessalônica",
+        "proposito": "Corrigir a falsa ideia de que o Dia do Senhor já havia chegado, instruir sobre o 'homem da iniquidade' e corrigir a ociosidade.",
+        "genero": "Epístola escatológica e corretiva",
+        "estrutura": "1 Consolo na perseguição e juízo justo; 2 Sinais antes do Dia do Senhor; 3 Oração e disciplina contra a ociosidade",
+        "temas": "Justiça escatológica de Deus; sobriedade diante de especulações apocalípticas; dignidade do trabalho.",
+        "historia_redencao": "Antídoto clássico contra sensacionalismo profético e preguiça espiritual.",
+        "sintese_final": ""
+      },
+      "pericopes": []
+    },
+    {
+      "id": "1ti",
+      "status": "nao_iniciado",
+      "sections": {
+        "autoria": "Apóstolo Paulo",
+        "datacao": "c. 62–65 d.C. (entre a 1ª e 2ª prisões romanas)",
+        "destinatarios": "Timóteo, encarregado da igreja em Éfeso",
+        "proposito": "Instruir sobre como proceder na casa de Deus (1Tm 3.15): combater falsos mestres, ordenar o culto público e qualificar presbíteros e diáconos.",
+        "genero": "Epístola Pastoral",
+        "estrutura": "1 Combate a falsas doutrinas; 2 Oração e ordem no culto; 3 Qualificações de líderes; 4–6 Piedade, cuidado de viúvas e alerta contra o amor ao dinheiro",
+        "temas": "Sã doutrina ligada à piedade; governo eclesiástico bíblico; contentamento com piedade (1Tm 6.6–10).",
+        "historia_redencao": "Refuta diretamente a teologia da prosperidade em 1Tm 6.5–10.",
+        "sintese_final": ""
+      },
+      "pericopes": []
+    },
+    {
+      "id": "2ti",
+      "status": "nao_iniciado",
+      "sections": {
+        "autoria": "Apóstolo Paulo (testamento final no cárcere em Roma)",
+        "datacao": "c. 66–67 d.C.",
+        "destinatarios": "Timóteo",
+        "proposito": "Passar a tocha da fidelidade ao evangelho em meio à perseguição, afirmando a inspiração plenária da Escritura (2Tm 3.16–17) e ordenando: 'prega a Palavra' (4.2).",
+        "genero": "Testamento espiritual / Epístola Pastoral",
+        "estrutura": "1 Coragem no Espírito; 2 Soldado, atleta, lavrador e manejo reto da Palavra; 3 Últimos dias e inspiração da Escritura; 4 Despedida de Paulo",
+        "temas": "Suficiência e inspiração da Escritura (theopneustos, 3.16); perseverança no sofrimento; fidelidade até o fim.",
+        "historia_redencao": "Texto-âncora da doutrina da Sola Scriptura.",
+        "sintese_final": ""
+      },
+      "pericopes": []
+    },
+    {
+      "id": "tit",
+      "status": "nao_iniciado",
+      "sections": {
+        "autoria": "Apóstolo Paulo",
+        "datacao": "c. 63–65 d.C.",
+        "destinatarios": "Tito, na ilha de Creta",
+        "proposito": "Estabelecer presbíteros em cada cidade e ensinar como a graça salvadora educa os crentes para uma vida de boas obras e testemunho íntegro.",
+        "genero": "Epístola Pastoral",
+        "estrutura": "1 Qualificações de presbíteros e refutação de enganadores; 2 Ética comunitária e pedagogia da graça (2.11–14); 3 Regeneração pelo Espírito (3.4–7)",
+        "temas": "União entre sã doutrina e boas obras; graça pedagógica; regeneração trinitária.",
+        "historia_redencao": "Resumo cristalino da teologia da graça transformadora em Tt 2.11–14 e 3.4–7.",
+        "sintese_final": ""
+      },
+      "pericopes": []
+    },
+    {
+      "id": "phm",
+      "status": "nao_iniciado",
+      "sections": {
+        "autoria": "Apóstolo Paulo (prisioneiro em Roma)",
+        "datacao": "c. 60–62 d.C.",
+        "destinatarios": "Filemom (e a igreja em sua casa, em Colossos)",
+        "proposito": "Interceder em favor de Onésimo (escravo fugitivo convertido por meio de Paulo), pedindo que seja recebido 'não mais como escravo, mas como irmão amado'.",
+        "genero": "Carta pessoal de intercessão",
+        "estrutura": "1–7 Gratidão; 8–20 Intercessão por Onésimo ('lança isso na minha conta', v. 18); 21–25 Confiança e saudações",
+        "temas": "Reconciliação fraterna; imputação/substituição ilustrada no v. 18; transformação social pelo evangelho.",
+        "historia_redencao": "Retrato vivo do evangelho derrubando barreiras sociais e ilustrando Cristo assumindo nossa dívida.",
+        "sintese_final": ""
+      },
+      "pericopes": []
+    },
+    {
+      "id": "heb",
+      "status": "nao_iniciado",
+      "sections": {
+        "autoria": "Anônimo (conhecido dos leitores; tradição antiga sugeriu Paulo, Barnabé, Lucas ou Apolo — 'só Deus sabe', Orígenes)",
+        "datacao": "Antes de 70 d.C. (o culto no Templo ainda está ativo)",
+        "destinatarios": "Cristãos judeus tentados a recuar para o judaísmo sob pressão",
+        "proposito": "Demonstrar a supremacia absoluta de Cristo sobre anjos, Moisés, sacerdócio levítico e sacrifícios antigos, exortando à perseverança na fé.",
+        "genero": "Sermão exortativo em forma epistolar",
+        "estrutura": "1–4 Cristo superior aos anjos e a Moisés; 5–10 Sacerdócio de Melquisedeque e sacrifício único; 11 Galeria da fé; 12–13 Perseverança e culto",
+        "temas": "Supremacia de Cristo; Nova Aliança definitiva; alertas contra apostasia; fé como hypostasis (Hb 11.1).",
+        "historia_redencao": "Chave hermenêutica do NT para ler Levítico e o sacerdócio do AT (comentário de Calvino em Hb 11.1 já no Scriptorium).",
+        "sintese_final": ""
+      },
+      "pericopes": []
+    },
+    {
+      "id": "jas",
+      "status": "nao_iniciado",
+      "sections": {
+        "autoria": "Tiago, irmão do Senhor e líder da igreja em Jerusalém",
+        "datacao": "c. 45–49 d.C. (provavelmente o escrito mais antigo do NT)",
+        "destinatarios": "Judeus cristãos na diáspora ('às doze tribos na dispersão')",
+        "proposito": "Ensinar sabedoria prática e fé genuína que se comprova em obras de misericórdia, controle da língua e resistência ao mundanismo.",
+        "genero": "Sabedoria cristã / Epístola Geral",
+        "estrutura": "1 Provações e prática da Palavra; 2 Imparcialidade e fé viva; 3 Domínio da língua e sabedoria do alto; 4 Humildade; 5 Paciência e oração",
+        "temas": "Fé viva que opera em obras (complementar a Paulo, não contraditória); ética da fala; cuidado dos pobres.",
+        "historia_redencao": "É o 'Livro de Provérbios do Novo Testamento', testando a autenticidade da profissão de fé.",
+        "sintese_final": ""
+      },
+      "pericopes": []
+    },
+    {
+      "id": "1pe",
+      "status": "nao_iniciado",
+      "sections": {
+        "autoria": "Apóstolo Pedro (com auxílio de Silvano, em 'Babilônia'/Roma)",
+        "datacao": "c. 62–64 d.C.",
+        "destinatarios": "Cristãos 'peregrinos e forasteiros' espalhados pela Ásia Menor",
+        "proposito": "Fortalecer igrejas que sofrem hostilidade social e perseguição com a 'viva esperança' da ressurreição e o exemplo do Cristo sofredor.",
+        "genero": "Epístola pastoral de encorajamento",
+        "estrutura": "1.1–2.10 Nova identidade (sacerdócio real); 2.11–4.11 Vida santa sob hostilidade; 4.12–5.14 Sofrimento, pastoreio humilde e vigilância",
+        "temas": "Esperança viva; santidade de peregrinos; sofrimento injusto à luz da cruz (Is 53); humildade pastoral.",
+        "historia_redencao": "Guia prático de fidelidade cristã como minoria numa cultura pós-cristã.",
+        "sintese_final": ""
+      },
+      "pericopes": []
+    },
+    {
+      "id": "2pe",
+      "status": "nao_iniciado",
+      "sections": {
+        "autoria": "Apóstolo Pedro (próximo ao martírio, 1.14)",
+        "datacao": "c. 64–67 d.C.",
+        "destinatarios": "Mesmas igrejas de 1 Pedro",
+        "proposito": "Exortar ao crescimento nas virtudes cristãs, refutar falsos mestres libertinos que negam a volta de Cristo e reafirmar a inspiração profética das Escrituras.",
+        "genero": "Testamento apostólico / Epístola polêmica",
+        "estrutura": "1 Crescimento na graça e certeza da Palavra profética (1.19–21); 2 Juízo sobre falsos mestres; 3 Paciência de Deus e Novos Céus e Nova Terra",
+        "temas": "Conhecimento verdadeiro de Cristo; inspiração da Escritura; certeza da Parousia e renovação cósmica.",
+        "historia_redencao": "Conecta ética santa à esperança escatológica (2Pe 3.11–14).",
+        "sintese_final": ""
+      },
+      "pericopes": []
+    },
+    {
+      "id": "1jn",
+      "status": "nao_iniciado",
+      "sections": {
+        "autoria": "Apóstolo João",
+        "datacao": "c. 85–95 d.C. (de Éfeso)",
+        "destinatarios": "Igrejas da Ásia Menor abaladas por secessionistas pré-gnósticos",
+        "proposito": "Dar segurança de salvação (1Jo 5.13) por meio de três testes inseparáveis: doutrina (Cristo veio em carne), obediência (andar na luz) e amor fraternal.",
+        "genero": "Carta-sermão circular em espiral",
+        "estrutura": "Ciclos recorrentes de Luz (1.5–2.29), Justiça/Filiação (3.1–4.6) e Amor/Fé (4.7–5.21)",
+        "temas": "Comunhão com Deus; Cristo como propiciação (hilasmos, 2.2) e Advogado (paraklētos, 2.1); amor como prova do novo nascimento.",
+        "historia_redencao": "Manual clássico de segurança espiritual e discernimento doutrinário.",
+        "sintese_final": ""
+      },
+      "pericopes": []
+    },
+    {
+      "id": "2jn",
+      "status": "nao_iniciado",
+      "sections": {
+        "autoria": "O Presbítero (Apóstolo João)",
+        "datacao": "c. 85–95 d.C.",
+        "destinatarios": "'À senhora eleita e aos seus filhos' (igreja local ou família cristã)",
+        "proposito": "Exortar a andar na verdade e no amor, e advertir contra dar apoio ou hospedagem a falsos mestres que negam a encarnação de Cristo.",
+        "genero": "Epístola breve",
+        "estrutura": "1–6 Verdade e amor; 7–11 Discernimento contra enganadores; 12–13 Saudações",
+        "temas": "Equilíbrio entre amor cristão e fronteira doutrinária clara (cristologia).",
+        "historia_redencao": "Mostra que o verdadeiro amor jamais sacrifica a verdade sobre a pessoa de Cristo.",
+        "sintese_final": ""
+      },
+      "pericopes": []
+    },
+    {
+      "id": "3jn",
+      "status": "nao_iniciado",
+      "sections": {
+        "autoria": "O Presbítero (Apóstolo João)",
+        "datacao": "c. 85–95 d.C.",
+        "destinatarios": "Gaio (líder cristão hospitaleiro)",
+        "proposito": "Elogiar a hospitalidade de Gaio para com missionários fiéis, repreender o autoritarismo de Diótrefes e recomendar Demétrio.",
+        "genero": "Carta pessoal",
+        "estrutura": "1–8 Elogio a Gaio; 9–10 Repreensão a Diótrefes; 11–15 Demétrio e saudações",
+        "temas": "Hospitalidade missionária; alerta contra ambição de poder na igreja; integridade.",
+        "historia_redencao": "Retrato realista da liderança saudável vs. liderança autocrática na igreja primitiva.",
+        "sintese_final": ""
+      },
+      "pericopes": []
+    },
+    {
+      "id": "jud",
+      "status": "nao_iniciado",
+      "sections": {
+        "autoria": "Judas, servo de Jesus Cristo e irmão de Tiago (e do Senhor)",
+        "datacao": "c. 65–80 d.C.",
+        "destinatarios": "Igrejas ameaçadas por falsos mestres libertinos infiltrados",
+        "proposito": "Conclamar os crentes a 'batalhar pela fé que de uma vez por todas foi entregue aos santos' (v. 3) e perseverar no amor de Deus.",
+        "genero": "Epístola polêmica e doxológica (1 capítulo)",
+        "estrutura": "1–4 Propósito; 5–16 Exemplos de juízo do AT e perfil dos falsos mestres; 17–23 Edificação e misericórdia; 24–25 Doxologia",
+        "temas": "Fé apostólica definitiva; discernimento contra graça barata; preservação soberana de Deus (v. 24–25).",
+        "historia_redencao": "Aliança entre firmeza doutrinária e misericórdia pastoral.",
+        "sintese_final": ""
+      },
+      "pericopes": []
+    },
+    {
+      "id": "rev",
+      "status": "nao_iniciado",
+      "sections": {
+        "autoria": "Apóstolo João, exilado na ilha de Patmos",
+        "datacao": "c. 95 d.C. (reinado de Domiciano; alguns defendem c. 68–69 d.C.)",
+        "destinatarios": "As sete igrejas da província romana da Ásia (e toda a Igreja militante)",
+        "proposito": "Desvelar o Cristo glorificado no trono, confortar igrejas perseguidas e assegurar a vitória definitiva do Cordeiro e a Nova Jerusalém.",
+        "genero": "Apocalíptica, profecia e epístola (altamente simbólica)",
+        "estrutura": "1–3 Visão de Cristo e cartas às 7 igrejas; 4–5 Trono e Cordeiro; 6–16 Selos, trombetas e taças; 17–20 Queda de Babilônia e juízo; 21–22 Nova Criação",
+        "temas": "Soberania do Cordeiro imolado; resistência fiel à idolatria imperial/cultural; consumação da história da redenção.",
+        "historia_redencao": "Fecha o cânon respondendo diretamente a Gênesis 1–3: a árvore da vida restaurada e Deus habitando com Seu povo para sempre.",
         "sintese_final": ""
       },
       "pericopes": []

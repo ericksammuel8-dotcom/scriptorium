@@ -7,25 +7,25 @@ const FORMATION_TRACKS = [
     id: 'deserto',
     label: 'Pais do Deserto & Vigilância do Coração',
     eyebrow: 'Séc. IV–V · Egito, Síria e Gália',
-    summary: 'O combate interior contra a acédia, a dispersão mental e os pensamentos invasivos; a oração incessante enraizada nos Salmos (Sl 70.1) e a sobriedade do coração.',
+    summary: 'O combate interior contra a acédia, a dispersão mental e os pensamentos invasivos; o exame escrito da alma (Antão do Deserto), a oração incessante enraizada nos Salmos (Sl 70.1) e a sobriedade do coração.',
     discernment: 'Perspectiva Reformada: Acolhemos a profundidade psicológica e a disciplina de oração dos Pais do Deserto, rejeitando qualquer tendência semipelagiana de autossuficiência e fundamentando toda mortificação na graça soberana em Cristo.',
-    workIds: ['src_cassian_acedia', 'src_cassian_conferences_prayer']
+    workIds: ['src_athanasius_life_antony', 'src_cassian_acedia', 'src_cassian_conferences_prayer']
   },
   {
     id: 'monastica',
-    label: 'Espiritualidade Monástica & Presença de Deus',
-    eyebrow: 'Séc. VI–XVII · Regra, Humildade e Cotidiano',
-    summary: 'Ritmo sustentável de oração, leitura das Escrituras e trabalho (ora et labora), humildade intelectual diante do estudo e prática contínua da presença de Deus nas tarefas ordinárias.',
-    discernment: 'Perspectiva Reformada: A vida monástica histórica lembra a importância de regra de vida, silêncio e humildade, enquanto a Reforma resgata que toda vocação secular legítima é lugar santo de serviço Coram Deo.',
-    workIds: ['src_benedict_rule_prologue', 'src_anselm_proslogion_1', 'src_kempis_imitation_1', 'src_lawrence_presence_letters']
+    label: 'Patrística, Monasticismo & Presença de Deus',
+    eyebrow: 'Séc. IV–XVII · Graça Soberana, Regra e Cotidiano',
+    summary: 'Dependência radical da graça em Agostinho ("Dá o que ordenas"), ritmo sustentável de oração e trabalho (Bento), humildade intelectual (Kempis) e comunhão contínua com Deus nas tarefas ordinárias (Irmão Lourenço).',
+    discernment: 'Perspectiva Reformada: A espiritualidade patrística e monástica lembra a importância de regra de vida, silêncio e humildade, enquanto a Reforma resgata que toda vocação legítima é lugar santo de serviço Coram Deo.',
+    workIds: ['src_augustine_confessions_x29', 'src_benedict_rule_prologue', 'src_anselm_proslogion_1', 'src_kempis_imitation_1', 'src_lawrence_presence_letters']
   },
   {
     id: 'puritana',
     label: 'Piedade Reformada & Puritanismo',
-    eyebrow: 'Séc. XVI–XVIII · Genebra, Inglaterra e Nova Inglaterra',
-    summary: 'União inseparável entre exegese rigorosa e piedade ardente: conhecimento de Deus e de si mesmo, mortificação diária do pecado residente, meditação celestial e discernimento das santas afeições.',
+    eyebrow: 'Séc. XVI–XVIII · Wittenberg, Genebra, Inglaterra e Nova Inglaterra',
+    summary: 'União inseparável entre exegese rigorosa e piedade ardente: fé viva em Lutero (Prefácio a Romanos), conhecimento de Deus em Calvino, mortificação do pecado em Owen, meditação celestial em Baxter e santas afeições em Edwards.',
     discernment: 'Perspectiva Reformada: Mostra o equilíbrio maduro entre doutrina sólida (cabeça), afeições ordenadas pela Palavra (coração) e obediência concreta (mãos).',
-    workIds: ['src_calvin_institutes_1_1', 'src_owen_mortification_1', 'src_baxter_saints_rest_meditation', 'src_edwards_affections_1']
+    workIds: ['src_luther_preface_romans', 'src_calvin_institutes_1_1', 'src_owen_mortification_1', 'src_baxter_saints_rest_meditation', 'src_edwards_affections_1']
   }
 ];
 
